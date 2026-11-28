@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T18:25:27.457Z",
-  "crawlDurationMs": 25042,
+  "updatedAt": "2026-11-28T23:58:23.594Z",
+  "crawlDurationMs": 25060,
   "stats": {
     "total": 500,
     "tenders": 182,
@@ -8,7 +8,7 @@
     "news": 196,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 56,
+    "newThisCrawl": 57,
     "withCompany": 145
   },
   "sources": [
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 67,
+      "count": 66,
       "error": null
     },
     {
