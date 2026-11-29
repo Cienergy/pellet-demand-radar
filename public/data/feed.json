@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T23:58:23.594Z",
-  "crawlDurationMs": 25060,
+  "updatedAt": "2026-11-29T07:11:44.150Z",
+  "crawlDurationMs": 25059,
   "stats": {
     "total": 500,
     "tenders": 182,
@@ -90,18 +90,18 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
       "count": 0,
-      "error": null
+      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "Bing · NTPC / GeM",
       "query": "(NTPC OR GeM OR eprocure OR PSPCL OR Mahagenco) (\"biomass pellet\" OR \"agro residue pellet\" OR torrefied) (tender OR bid OR EOI)",
       "count": 0,
-      "error": null
+      "error": "Feed not recognized as RSS 1 or 2."
     },
     {
       "ok": true,
