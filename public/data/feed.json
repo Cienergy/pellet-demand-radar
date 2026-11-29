@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T07:11:44.150Z",
-  "crawlDurationMs": 25059,
+  "updatedAt": "2026-11-29T16:29:17.507Z",
+  "crawlDurationMs": 25057,
   "stats": {
     "total": 500,
     "tenders": 182,
@@ -8,7 +8,7 @@
     "news": 196,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 57,
+    "newThisCrawl": 62,
     "withCompany": 145
   },
   "sources": [
@@ -90,18 +90,18 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
       "count": 0,
-      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
+      "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Bing · NTPC / GeM",
       "query": "(NTPC OR GeM OR eprocure OR PSPCL OR Mahagenco) (\"biomass pellet\" OR \"agro residue pellet\" OR torrefied) (tender OR bid OR EOI)",
       "count": 0,
-      "error": "Feed not recognized as RSS 1 or 2."
+      "error": null
     },
     {
       "ok": true,
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 47,
+      "count": 55,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 30,
+      "count": 37,
       "error": null
     },
     {
@@ -3698,7 +3698,7 @@
       "summary": "Yesterday, 9th January, I had the opportunity to attend a seminar organized by the Samarth Mission and the Ministry of Power, where I was invited as a guest speaker to share insights on co-firing of torrefied biomass and torrefied charcoal derived from MSW. T LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2RlalZuaHRkcEJOUnhNbnRlWTRhSzU0REhUNXpidmM1dUtkTXJ4ZjQ0SmZKeWtqb2hIczlpY2R5eGd3d1plU01uRm05clJGcGVKY1VkcUgza1lHYlVDRVk5VnlVa1FDUGpSaGJDeDZJYmFxeUlLQjM5MTBBNTdmc1dKUmxSbUdGUEUwbWpscEdrU2lOSUhxeHdIOEJmMUpWZW1WdHdJMERwZ1oycWlSWmNQRUhXd05UZnNFc3J5TGI2UUFTZk1Cb20yOGlGbzg?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "purchase",
       "companies": [],
       "score": 93,
