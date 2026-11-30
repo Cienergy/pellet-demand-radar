@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T04:08:17.074Z",
-  "crawlDurationMs": 25056,
+  "updatedAt": "2026-11-30T16:06:10.797Z",
+  "crawlDurationMs": 25070,
   "stats": {
     "total": 500,
     "tenders": 182,
@@ -8,7 +8,7 @@
     "news": 196,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 54,
+    "newThisCrawl": 59,
     "withCompany": 145
   },
   "sources": [
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 7,
+      "count": 25,
       "error": null
     },
     {
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 47,
+      "count": 59,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 38,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 47,
+      "count": 48,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -1436,7 +1436,7 @@
       "summary": "India Biomass Market Analysis 2026–2034: Key Growth Drivers, Emerging Opportunities & Outlook LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVA0REJxamRpQXp5M0Rvbld0YnVGaU1IamFyY2NRMWJfUF9vM2tHLXRZWHpXVnZLSEJjeVFLYlFHT1E1OGMzLW5wLVE1bHEySDdvQjRkTjJXXzY1bGhjdGJ3SkVpdHdKbHRqb1l6blFHUWJ2d1ZPRWdOWllQYXpMREIwc3lFbWFSYlB6ZEFhUDI2Z05wTGJaSTNUQ0dSRFNXNkhF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -5578,6 +5578,21 @@
       "isNew": false
     },
     {
+      "id": "2bf5f59b15b",
+      "title": "Why Biomass Pellets Crack After Production: 9 Common Causes - LinkedIn",
+      "summary": "Why Biomass Pellets Crack After Production: 9 Common Causes LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUEpPRVVHdDhaUlZyN3p3WGlMZ2NKU05XM29FcUxLUW55cDRObDRiRmNUcmdjT2M3bmVLblg5OURDR3FHemkzYXRLbnhsaG8zR185SG5Ya0VYZk0ycHRZRXhRYXJzSjI2YlJMcmcwaDU3b3J5M1ppX2hnM0FIMjNlczR0NUpsVWdSbjZOMlJQWnVfZFVnckFGeGJYbjV5bkFLcEpwQ3Y5Sm1MUQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-11-30T07:21:39.000Z",
+      "discoveredAt": "2026-11-30T16:05:47.964Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "3271804c144",
       "title": "Ring Die Pellet Machine Market: Global Size, Growth, and Competitive Intelligence for Investors - LinkedIn",
       "summary": "Ring Die Pellet Machine Market: Global Size, Growth, and Competitive Intelligence for Investors LinkedIn",
@@ -6318,7 +6333,7 @@
       "summary": "𝐀 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐦𝐚𝐜𝐡𝐢𝐧𝐞𝐫𝐲. 𝐀 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞. We first shared the inauguration of the 80 TPD Biomass Pellet Plant in Rewari, Haryana. Then, we showed you the plant in operation. LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOERUUDFjcUNMSzF4SXRZNnRfbU9vbE9fcC1EcUFkRVBOQmxDVFVCOWFLNUxFUGktQlVjaDM4VmV3b2laV3VhSEQ5N0hZNkI5N0ZvRVBzaWVyam90bkVkZjZPVGg1YmN4ZW01S25URDRCTVpxYklfelNUMGtxd3pyaFdGWFJuRFp3enk4dkY1dVd5aWFxNjV1LTlzaDZ0bXBOSEJTSjNnOEdPSlZMUGl0bklTd2lPeXRKUV9xQm5CZkpaXy1pWHU4a1hJeGlMdw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-06-21T07:00:00.000Z",
       "discoveredAt": "2026-09-19T15:47:30.430Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2d780986150",
-      "title": "Why Cattle Feed Pellets Are Better Than Traditional Feed - LinkedIn",
-      "summary": "Why Cattle Feed Pellets Are Better Than Traditional Feed LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVFZQ0tIMnR3bU5QTVl6dUliZWNZWFB1NnhrTXdCYWJwdkh1QzIzajJzemJOU21DMVhUVDRYeHRCSTRlSFA5NEMtM2hHU29IZmZyUGlZeENQM3BuVG9RcVl5dlZwUlM3M1JYbi1hWk43ZmZmYjdXS2s0RHdlOHhMMXA4emRSZ3JyLW5pTTJLVnZyelFoNGdrR0UwTnUtbWpNZHlRbQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-06-19T07:00:00.000Z",
-      "discoveredAt": "2026-11-27T00:31:43.173Z",
       "channel": "linkedin",
       "isNew": false
     }
