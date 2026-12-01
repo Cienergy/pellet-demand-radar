@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T16:06:10.797Z",
-  "crawlDurationMs": 25070,
+  "updatedAt": "2026-12-01T07:14:45.208Z",
+  "crawlDurationMs": 25045,
   "stats": {
     "total": 500,
     "tenders": 182,
-    "purchase": 122,
-    "news": 196,
+    "purchase": 123,
+    "news": 195,
     "portals": 95,
     "linkedin": 359,
     "newThisCrawl": 59,
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 25,
+      "count": 24,
       "error": null
     },
     {
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 59,
+      "count": 55,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 48,
+      "count": 45,
       "error": null
     },
     {
@@ -4654,6 +4654,21 @@
       "isNew": false
     },
     {
+      "id": "00a61b52155",
+      "title": "Vaibhav Gill - Biomass Pellet Manufacturer & Supplier | Continuously Supplying to Thermal Power Plants since 2023 | Director – Gill Buildcon Pvt. Ltd. - LinkedIn India",
+      "summary": "Vaibhav Gill - Biomass Pellet Manufacturer & Supplier | Continuously Supplying to Thermal Power Plants since 2023 | Director – Gill Buildcon Pvt. Ltd. LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XdDd1TXE2WTdmYy1LQVJMMnZPQTU4YnZpTHVrRjZ0Y2xMaHpRaEVubEI4RTVEREhiS29lZE16U05wc2ttdUR5QkFtdW1lOWFkeG1qUE01NFRvcmEwR0E?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [],
+      "score": 73,
+      "publishedAt": "2022-09-16T23:57:58.000Z",
+      "discoveredAt": "2026-12-01T07:14:22.130Z",
+      "channel": "linkedin",
+      "isNew": false
+    },
+    {
       "id": "810229737676b9e5",
       "title": "Pb’s state-run power plants will continue buying biomass pellets - The Times of India",
       "summary": "Pb’s state-run power plants will continue buying biomass pellets The Times of India",
@@ -5590,7 +5605,7 @@
       "publishedAt": "2026-11-30T07:21:39.000Z",
       "discoveredAt": "2026-11-30T16:05:47.964Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3271804c144",
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-06-21T07:00:00.000Z",
       "discoveredAt": "2026-09-19T06:10:27.216Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "7529e353198",
-      "title": "GST on Biomass Pellets in India: Tax Rate, HSN Code & Input Credit Guide (2026) - linkedin.com",
-      "summary": "GST on Biomass Pellets in India: Tax Rate, HSN Code & Input Credit Guide (2026) linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkw5c2JoUDQ3STVWQXNFU1FOdFM3SFRpbkduM3dVRUNoblVHV3UxckdNTERnenJ0VERGbHExbEE0c3FiWG5lMVRVWUlENlREUUJQc2hYQnp4Si1lT0RMU2RvZUpVd3E3N1I1bkFKM3cta2ludDlJTDRFYVZhVTctX2NVYjlYcDY0b05hT0Z0UVFZMXZhQjlHYkYyMUVIQ2tGbE5hU2RHbDExUXo4cGFXV3FpSnc5NTN3RnlJbWN3a1lFdmdGUlE?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-06-21T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T15:47:30.430Z",
       "channel": "linkedin",
       "isNew": false
     }
