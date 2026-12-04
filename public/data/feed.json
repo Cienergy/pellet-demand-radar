@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T14:41:27.018Z",
-  "crawlDurationMs": 25042,
+  "updatedAt": "2026-12-04T22:27:18.451Z",
+  "crawlDurationMs": 25045,
   "stats": {
     "total": 500,
-    "tenders": 183,
+    "tenders": 184,
     "purchase": 124,
-    "news": 193,
+    "news": 192,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 57,
+    "newThisCrawl": 68,
     "withCompany": 145
   },
   "sources": [
@@ -41,18 +41,18 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "GSECL tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "The operation was aborted due to timeout"
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "Tata Power tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 47,
+      "count": 55,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 46,
+      "count": 63,
       "error": null
     },
     {
@@ -167,11 +167,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Cement / power buyers",
       "query": "(\"Tata Power\" OR \"Adani Power\" OR \"JSW Energy\" OR UltraTech OR Dalmia) (pellet OR biomass) (tender OR purchase OR procure OR requirement)",
       "count": 0,
-      "error": "Status code 429"
+      "error": null
     },
     {
       "ok": true,
@@ -1436,7 +1436,7 @@
       "summary": "India Biomass Market Analysis 2026–2034: Key Growth Drivers, Emerging Opportunities & Outlook LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVA0REJxamRpQXp5M0Rvbld0YnVGaU1IamFyY2NRMWJfUF9vM2tHLXRZWHpXVnZLSEJjeVFLYlFHT1E1OGMzLW5wLVE1bHEySDdvQjRkTjJXXzY1bGhjdGJ3SkVpdHdKbHRqb1l6blFHUWJ2d1ZPRWdOWllQYXpMREIwc3lFbWFSYlB6ZEFhUDI2Z05wTGJaSTNUQ0dSRFNXNkhF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -2124,6 +2124,21 @@
       "isNew": false
     },
     {
+      "id": "469591ea173",
+      "title": "Lakshman Kumar - Senior Executive – Rural Sales & Operations | Biomass Procurement & Supply Chain | Farmer, Vendor & Field Operations | CBG Feedstock & Renewable Energy | Agriculture & Agronomy - LinkedIn India",
+      "summary": "Lakshman Kumar - Senior Executive – Rural Sales & Operations | Biomass Procurement & Supply Chain | Farmer, Vendor & Field Operations | CBG Feedstock & Renewable Energy | Agriculture & Agronomy LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IbWw2S3U1WkdPMDJjV2Q4dFlMbFVwT0NKUTR2M09TaW1NYXNDMnRUamV1UXlhS0RwQTJ0ODZjSEdjWTExVXFoSkd2dFVNYnkwak1kRQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 83,
+      "publishedAt": "2026-02-03T04:13:34.000Z",
+      "discoveredAt": "2026-12-04T22:26:55.669Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "4fbc79ad108",
       "title": "FAREED JEELANI - Biomass fuel Procurement & Sourcing (Boiler operations) - LinkedIn India",
       "summary": "FAREED JEELANI - Biomass fuel Procurement & Sourcing (Boiler operations) LinkedIn India",
@@ -2191,7 +2206,7 @@
       "summary": "After nearly 2 years, the biomass industry expected a NTPC tender aligned with the Government's 5% co-firing target. Instead, the tender quantity appears to be only a fraction of the actual requirement, creating serious concern among pellet manufacturers who LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjhtbmhnYXVKYlVzcUVlbVdrWDdBTzVrVzdSNmR6WDNFZk1iTUo4cVpGdGxzeEs4c01MOGF0RmxXWV9ubXhUZ0xBdzA0VXV1RXBicllSaHBJQWQ4cXEzMXRlV19fZ3hlRGZyNEVDYmt2RWljYkdjOC1UQm1fNUJ5dkFZQjJYV0E4VHN0eURfWFNVdlUwM0xxNGlkZTI1VWlsbEs1R0x3VXo4MkRzeFRyYnk0WQ?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -2668,7 +2683,7 @@
       "summary": "Dharmesh Kumar kewat - Energy Transition and Sustainability| Power Utilities | Public & Climate Policy| Biofuels & Biomass Markets |Biomass Cofiring | ESG | Industrial Decarbonization | Stakeholder Engagement | Government Advisory LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VWVVoMHl5V3I5dkJIN3J0UDZ5SWlxU2ZGTkRIektoS1hRWDNQVkZQNHlkd0xjMHlfLUJIUzhfWFBHSmd4UHRleEpoampuZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 77,
@@ -4299,7 +4314,7 @@
       "summary": "Before You Invest in Biomass Pellet Manufacturing: A Practical Guide for Farmers and B2B Buyers LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlBHYlU3SmxrYzJSUExTNWI2UVVCWTV4N0I2amthRnpWMzUwNVFHZDRUenowZkZybkJEbXN5c3d1TmJkeHI0Z0RZZTYyNmEtenZSY1pfUURfcTVyQlFCUjFDNUFBMkFNWlBEa3hUUkhOcDg2NDhCTmFhdnVVWi1SVU03Tlp5S0lLRUY2UVhxbFowaTZxNGFSMA?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "purchase",
       "companies": [],
       "score": 73,
@@ -7760,7 +7775,7 @@
       "summary": "CEO - Stellaris Metmin Pvt Ltd | Founder | RISM Solutions — Consultancy for Solid Fuel, Biomass & Pellet Plant Projects LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LUHItdmFJX2k0c1VwS28yQTNsWjc5LUtjdWk3MDRadDVrREZoT0ZfWjVjMkMydUpIZFBEcTctNURFcGNpTUpQejg2aUVWUHB6WkgxbDZZYw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-07-11T07:00:00.000Z",
       "discoveredAt": "2026-10-02T06:07:51.640Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "591a43081ad",
-      "title": "Khushi Jayswal - Plant HR & HRBP |Biofuel/ Biomass Industry &FMCG |End-to-End HR Operations |Recruitment • Payroll • Labor Compliance • Employee Relations |Training & Development |Exhibitions For BusinessGrow |PMS | China Import/Export - LinkedIn India",
-      "summary": "Khushi Jayswal - Plant HR & HRBP |Biofuel/ Biomass Industry &FMCG |End-to-End HR Operations |Recruitment • Payroll • Labor Compliance • Employee Relations |Training & Development |Exhibitions For BusinessGrow |PMS | China Import/Export LinkedIn India",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52STFtdG5QZmYzaXVkT1JrcWxxRkVYX2FDQ3lYS2N6WVgySnkwS1l2TTN0bUdfQzdsdTl5WHlzd0RoZXRTN1o5dWp1RUtjMUJEbHdOY0g5SG9WT3BEYklCRA?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-06-22T21:25:44.000Z",
-      "discoveredAt": "2026-09-19T20:24:36.306Z",
       "channel": "linkedin",
       "isNew": false
     }
