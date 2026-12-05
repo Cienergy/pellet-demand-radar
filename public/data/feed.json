@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T22:27:18.451Z",
-  "crawlDurationMs": 25045,
+  "updatedAt": "2026-12-05T03:48:05.428Z",
+  "crawlDurationMs": 25060,
   "stats": {
     "total": 500,
     "tenders": 184,
@@ -8,7 +8,7 @@
     "news": 192,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 68,
+    "newThisCrawl": 69,
     "withCompany": 145
   },
   "sources": [
@@ -48,11 +48,11 @@
       "error": "The operation was aborted due to timeout"
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Tata Power tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 25,
       "error": null
     },
     {
@@ -2136,7 +2136,7 @@
       "publishedAt": "2026-02-03T04:13:34.000Z",
       "discoveredAt": "2026-12-04T22:26:55.669Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4fbc79ad108",
