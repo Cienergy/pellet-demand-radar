@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T13:13:39.806Z",
-  "crawlDurationMs": 25059,
+  "updatedAt": "2026-12-05T21:28:22.773Z",
+  "crawlDurationMs": 25060,
   "stats": {
     "total": 500,
-    "tenders": 184,
+    "tenders": 185,
     "purchase": 124,
-    "news": 192,
+    "news": 191,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 68,
+    "newThisCrawl": 71,
     "withCompany": 145
   },
   "sources": [
@@ -135,7 +135,7 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 38,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -2278,6 +2278,21 @@
       "isNew": false
     },
     {
+      "id": "052fc36515d",
+      "title": "Anshar Syah Geuvarra - Business Development & Procurement | Founder & CEO @ Sevaka — Commodity Trading (Spices, Cocoa Powder, Biomass, Poultry, coffee) - LinkedIn",
+      "summary": "Anshar Syah Geuvarra - Business Development & Procurement | Founder & CEO @ Sevaka — Commodity Trading (Spices, Cocoa Powder, Biomass, Poultry, coffee) LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZ0NPYUV2ZFNKeFg3M05mZUtlMkxPMDd4TUw5RnF6d1FCYXBXX2x4dDRtSC1MekM2SmpLVFotWlRPU3cwUUFWRm9SYmVWRDB1dGp4cHJNdVFmMWlpOFZ5bEZVY0Y4bzhh?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "tender",
+      "companies": [],
+      "score": 80,
+      "publishedAt": "2021-03-06T15:38:56.000Z",
+      "discoveredAt": "2026-12-05T21:27:59.008Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "3589a0e6264",
       "title": "Efficient Crop Residue Management Begins in the Field. 🌾 Agricultural residues hold significant potential for biomass utilisation, but efficient collection and handling remain essential. Introducing the TRIO AGRO X 1900 Square Baler by Trio Renewable Engine - LinkedIn",
       "summary": "Efficient Crop Residue Management Begins in the Field. 🌾 Agricultural residues hold significant potential for biomass utilisation, but efficient collection and handling remain essential. Introducing the TRIO AGRO X 1900 Square Baler by Trio Renewable Engine LinkedIn",
@@ -4190,7 +4205,7 @@
       "summary": "Biomass is not a commodity problem. It is a consistency problem. The more we work with industrial fuel buyers, the more we realise that the first question should not be “What is your price per MT?” The better questions are What is the GCV? What is the moistur LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTdkclprb2h3M2F1NzhDd2Vnb3FkQVV6YmVJVEhVWTRDM2hQd3kwU0RMekhvV0FYNXJQUlN4cWZHUnBHX1B0RmZ1cy1wUGdVV1JXYlZQLVZFTXJCUXhoaXpielNBVHp5NGdtdUhoZkV1WEl4V3YwMm1vTUxCYXV2RWQyZTFTNmR1OF9yUmtGZmhkU3RxVXBRQ3RmUXpNWkZyZFBQaHB3bE1BU25CSXNVeXFMdVlxZ05HNG85UV9R?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "purchase",
       "companies": [],
       "score": 73,
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-07-11T07:00:00.000Z",
       "discoveredAt": "2026-09-29T21:01:09.643Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "764666fe24d",
-      "title": "Biomass and biofuel marketplace BiofuelCircle has raised Rs 35 crore in a funding round led by Pooja Unichem LLP, with participation from Varanium Venture, Rajeev Kumar, Karma Capital Advisors Private Limited and other investors. Founded in 2020, the c - linkedin.com",
-      "summary": "Biomass and biofuel marketplace BiofuelCircle has raised Rs 35 crore in a funding round led by Pooja Unichem LLP, with participation from Varanium Venture, Rajeev Kumar, Karma Capital Advisors Private Limited and other investors. Founded in 2020, the c linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjdaaGxLbC0tQXp0TTdJOUJaczlsajg1dWtPYlNLVzZLbmtvS2NETjByMm5HcTE4dkFFT2lSQ3ZGQUxyVHhDMF9XcGxtUV9xOTR5US1vVnI0MENNVWJrdloxeXBVcVQyUlctMXN2WW1nbFZHZE9lVWl2TEo4R01aZGpyNXZPYTJBeUdfLXQ1ZWwyUE9mejdsRWE4N1E1STVyZ1pkT2ZwOEQ1YlNLOTN6ODVVRG5RUXVsNk9HdlJmT2NGenFRNFU4dXV3Vnk?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-11T07:00:00.000Z",
-      "discoveredAt": "2026-10-02T06:07:51.640Z",
       "channel": "linkedin",
       "isNew": false
     }
