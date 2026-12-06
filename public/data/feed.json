@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T21:28:22.773Z",
-  "crawlDurationMs": 25060,
+  "updatedAt": "2026-12-06T02:42:01.491Z",
+  "crawlDurationMs": 25051,
   "stats": {
     "total": 500,
     "tenders": 185,
@@ -8,7 +8,7 @@
     "news": 191,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 71,
+    "newThisCrawl": 70,
     "withCompany": 145
   },
   "sources": [
@@ -2290,7 +2290,7 @@
       "publishedAt": "2021-03-06T15:38:56.000Z",
       "discoveredAt": "2026-12-05T21:27:59.008Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3589a0e6264",
