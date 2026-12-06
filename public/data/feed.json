@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T02:42:01.491Z",
-  "crawlDurationMs": 25051,
+  "updatedAt": "2026-12-06T11:44:17.283Z",
+  "crawlDurationMs": 25042,
   "stats": {
     "total": 500,
     "tenders": 185,
@@ -8,7 +8,7 @@
     "news": 191,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 70,
+    "newThisCrawl": 71,
     "withCompany": 145
   },
   "sources": [
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 55,
+      "count": 53,
       "error": null
     },
     {
@@ -149,7 +149,7 @@
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
