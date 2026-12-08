@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T00:45:29.106Z",
-  "crawlDurationMs": 25042,
+  "updatedAt": "2026-12-08T11:49:20.486Z",
+  "crawlDurationMs": 25052,
   "stats": {
     "total": 500,
     "tenders": 185,
@@ -8,7 +8,7 @@
     "news": 191,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 70,
+    "newThisCrawl": 71,
     "withCompany": 145
   },
   "sources": [
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 51,
+      "count": 52,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
