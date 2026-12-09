@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T07:54:02.501Z",
-  "crawlDurationMs": 25044,
+  "updatedAt": "2026-12-09T23:22:43.403Z",
+  "crawlDurationMs": 25050,
   "stats": {
     "total": 500,
     "tenders": 186,
@@ -8,7 +8,7 @@
     "news": 189,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 75,
+    "newThisCrawl": 74,
     "withCompany": 145
   },
   "sources": [
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 25,
+      "count": 24,
       "error": null
     },
     {
@@ -128,28 +128,28 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 53,
+      "count": 56,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 35,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 63,
+      "count": 61,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -2114,7 +2114,7 @@
       "summary": "Sameer Bhagat - Biomass Procurement & Supply Chain | Pan-India Sourcing | Pellets & Briquettes | Vendor Development | Renewable Energy LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nM1dvNV9reHR6Zjhsc3NLcGxCMVlMSnRlalpmLVFSZ0NHblFYS2VucklzUy1ZNC1KSjlxR2FCYU50WWRZaWo0ck5jZGNMOGtxemR1a1R3?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 84,
@@ -2589,7 +2589,7 @@
       "summary": "1 Lakh MT Biomass Pellet Tender in Chhattisgarh — Are You Eligible to Participate? LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzNJZXRUN3lYYU9QNFNfVzREZjN6bmpBMlpwR0dNSDZTWXdOa2hoZUZTWmdIaUZZX1k3cEJRMGlUbDN2Z2NnUW1rUmVpLXNpeEVZS3B1MzdZOFUySU1XM0tFWTdjR2hDMXVObDRmeGJQLXFQbERweFNDTExtWkFoSjJLQi1SbzlW?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [],
       "score": 74,
@@ -3435,7 +3435,7 @@
       "publishedAt": "2015-12-01T14:19:25.000Z",
       "discoveredAt": "2026-12-09T07:53:38.808Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2ba680b71b1",
@@ -4494,7 +4494,7 @@
       "summary": "Want to Start a Biomass Pellet Plant in India? Here's What You Need to Know. The government just issued ₹61.85 crore in penalties to power plants for missing co-firing targets. With mandatory 7% co-firing and a 12+ million tonne supply gap, biomass pellet m LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXdfbU8yMnhZYmV1U21md1hycXFSbWtidEhrVVk3NVREMU4weFRGOUl0YXh4dnpGLXVrdEJ6T2JaVlVvSF9kT213Z0hBSUxxVFFMWFNYMGJ2aHZra21tVlFvcW40Tk9Da1JzeFE3YjlVR2lxV0p1c1VsWnJKTHlJNkNGZ1BkS1JRUjNCa1ptNGNZZG9zUFFOaXdhQ0I0bTJHSTZwLXZpN2ZHTnMxbXlleWY2dUlLQWpjNkdzOXJicw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "purchase",
       "companies": [],
       "score": 73,
@@ -5681,6 +5681,21 @@
       "discoveredAt": "2026-10-19T17:44:33.519Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "6a588a8a186",
+      "title": "Tracking Emerging Trends in the Biomass Pellet Mill Machine Market: Projected Growth and a CAGR of 4.7% from 2026 to 2033 - LinkedIn",
+      "summary": "Tracking Emerging Trends in the Biomass Pellet Mill Machine Market: Projected Growth and a CAGR of 4.7% from 2026 to 2033 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFBvZDQ5SHozdzZPTkE1dHRIdzVhY2hkTWZ0LXNMeTBjSFVWS1dwV080S0ZSSWtIamZ6Nlg0b2w3UFlPRW9sZUp6TjhWM0hNemMySzNid2JKdmp3V2RmaVVON1BJNmkxSXlKZnRKNVJ1c0FNSk5hcDlIeFNrM3NwdzZwWWRWOXpiWXIzRzRpcjVaOTZUOG5PVDVsZVY?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-07T14:00:17.000Z",
+      "discoveredAt": "2026-12-09T23:22:20.043Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "6b9299c3179",
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-07-24T07:00:00.000Z",
       "discoveredAt": "2026-10-18T16:52:34.414Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "60aaded820d",
-      "title": "FarmWatt Innovations Pvt. Limited has raised ₹32.5 Cr to expand its biomass collection network for clean energy production 👇 Delhi NCR-based biotech startup Farm Watt Innovations has raised ₹32.5 Cr in a funding round co-led by IAN Alpha Fund and Rain - LinkedIn",
-      "summary": "FarmWatt Innovations Pvt. Limited has raised ₹32.5 Cr to expand its biomass collection network for clean energy production 👇 Delhi NCR-based biotech startup Farm Watt Innovations has raised ₹32.5 Cr in a funding round co-led by IAN Alpha Fund and Rain LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3gyalJuUFFZMlV6V2thdEUzdUI5eW1peWN1TVlXR1J6c2NMc2JTT2NRVWNIV0ZSMGRkTl9kM250bENiMGRzMzhscUVkTG05aHpaaHU4b240MmRuX2tYWjByWTBrak1Ja29jdHRjRXBqbGp6OE9xVmJzRHN4UWlMSlhObURUR0Uxem1KbVIwTkVoamhqLWxULUVnVG5Ha2c?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-23T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.814Z",
       "channel": "linkedin",
       "isNew": false
     }
