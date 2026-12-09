@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T23:28:48.001Z",
-  "crawlDurationMs": 19409,
+  "updatedAt": "2026-12-09T07:54:02.501Z",
+  "crawlDurationMs": 25044,
   "stats": {
     "total": 500,
-    "tenders": 185,
+    "tenders": 186,
     "purchase": 125,
-    "news": 190,
+    "news": 189,
     "portals": 95,
     "linkedin": 359,
-    "newThisCrawl": 73,
+    "newThisCrawl": 75,
     "withCompany": 145
   },
   "sources": [
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 52,
+      "count": 53,
       "error": null
     },
     {
@@ -3423,6 +3423,21 @@
       "isNew": false
     },
     {
+      "id": "046c87e2f5",
+      "title": "Rickard NILSSON – Project Management Biomass & Feed - LinkedIn Sverige",
+      "summary": "Rickard NILSSON – Project Management Biomass & Feed LinkedIn Sverige",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qNEJTVUpfN0NpWHZqMEk0WjY3UzllWGhrb052c2pDRmFQNE8zcTNqbWNFQWVlS0p2aWJoSnZzYUhvU0hWVFNxeGR3ZkllOXkzZzlTUUp3RlN3OVdDTjhV?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "tender",
+      "companies": [],
+      "score": 74,
+      "publishedAt": "2015-12-01T14:19:25.000Z",
+      "discoveredAt": "2026-12-09T07:53:38.808Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "2ba680b71b1",
       "title": "Pravesh Kumar Jhamb - Executive Engineer at NTPC Limited | Ex- ISGEC | Ex- Jaiprakash Power Ventures Ltd | Engineering BOP Packages | Biomass Infra | Solar Project | Project Management | Project Execution | B.tech (Mechanical Engg) - LinkedIn India",
       "summary": "Pravesh Kumar Jhamb - Executive Engineer at NTPC Limited | Ex- ISGEC | Ex- Jaiprakash Power Ventures Ltd | Engineering BOP Packages | Biomass Infra | Solar Project | Project Management | Project Execution | B.tech (Mechanical Engg) LinkedIn India",
@@ -3668,14 +3683,14 @@
       "summary": "The cost of \"later\" is the opportunity you lose. Every month you delay, someone else books the machine, starts production and closes the orders you could have won. Demand for biomass pellets is growing quickly as industries move away from coal and toward LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLUxKNjBrS0VuSklGX1hTZ1BTZ1ZtNTlkUGQtOF9OMWFlNGRuUnJTTDVWWm92aVZfRDgxNjhhWW93WTZ1WkhzMW9WMGktQm9oYWdrS1ZEVTl4RW1hWGtTUmdHX24tdmRod3lWTU1xb0pVU0NUZzRDSW10SW9ZSDRJM0ZiUGJWVGtuck5Zb21lUnBpbXpyaXpZTTVpT1pLbUROempfLUltVE5LMUt2alV6OU1KZllwTnluUmZkdmlPM2tOZjhpZV9rdXFnZFNZN0ww?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "purchase",
       "companies": [],
       "score": 96,
       "publishedAt": "2026-11-26T08:00:00.000Z",
       "discoveredAt": "2026-12-08T23:28:30.154Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5c739b4a223",
@@ -8021,21 +8036,6 @@
       "score": 70,
       "publishedAt": "2026-07-23T07:00:00.000Z",
       "discoveredAt": "2026-09-19T06:10:28.814Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "13098885211",
-      "title": "FarmWatt Innovations Pvt. Limited has raised ₹32.5 Cr to expand its biomass collection network for clean energy production 👇 Delhi NCR-based biotech startup Farm Watt Innovations has raised ₹32.5 Cr in a funding round co-led by IAN Alpha Fund and Rain - linkedin.com",
-      "summary": "FarmWatt Innovations Pvt. Limited has raised ₹32.5 Cr to expand its biomass collection network for clean energy production 👇 Delhi NCR-based biotech startup Farm Watt Innovations has raised ₹32.5 Cr in a funding round co-led by IAN Alpha Fund and Rain linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3gyalJuUFFZMlV6V2thdEUzdUI5eW1peWN1TVlXR1J6c2NMc2JTT2NRVWNIV0ZSMGRkTl9kM250bENiMGRzMzhscUVkTG05aHpaaHU4b240MmRuX2tYWjByWTBrak1Ja29jdHRjRXBqbGp6OE9xVmJzRHN4UWlMSlhObURUR0Uxem1KbVIwTkVoamhqLWxULUVnVG5Ha2c?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-23T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.354Z",
       "channel": "linkedin",
       "isNew": false
     }
