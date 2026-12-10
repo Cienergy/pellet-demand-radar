@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T23:22:43.403Z",
-  "crawlDurationMs": 25050,
+  "updatedAt": "2026-12-10T11:31:37.729Z",
+  "crawlDurationMs": 25061,
   "stats": {
     "total": 500,
-    "tenders": 186,
+    "tenders": 189,
     "purchase": 125,
-    "news": 189,
+    "news": 186,
     "portals": 95,
     "linkedin": 359,
     "newThisCrawl": 74,
-    "withCompany": 145
+    "withCompany": 146
   },
   "sources": [
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 56,
+      "count": 57,
       "error": null
     },
     {
@@ -142,22 +142,22 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 61,
+      "count": 62,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "ok": true,
@@ -1716,6 +1716,21 @@
       "isNew": false
     },
     {
+      "id": "3ea18408249",
+      "title": "🌱 BioSteam – Coming Soon We are pleased to announce BioSteam, an upcoming initiative delivering Green Steam / Heat & Utility Solutions for Industry — exclusively from renewable biomass, not fossil fuels. From biomass (agricultural waste) aggregation to - LinkedIn",
+      "summary": "🌱 BioSteam – Coming Soon We are pleased to announce BioSteam, an upcoming initiative delivering Green Steam / Heat & Utility Solutions for Industry — exclusively from renewable biomass, not fossil fuels. From biomass (agricultural waste) aggregation to LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM2IxRGh4bmlyaElSV0xFM1RsQWNLaUZ2aHM2TWE0aklSQ0pjcFp6cnZRTUtycDJkQWtPOXJlNFhoMlVFMHdxcUlYQlc2T3A5SzBkOWo5YXlQX3QyN2tVQWxMUzFqbV9URGtWYkhLVld2YldpeUxzb01BVU9CTkk4dTJNb2ZGT3U4a0hnT3pCZFdmaGxsXzRnQ29YVjhUcnUzREh6SFdyZUtOWktnaTVYaEtQclVJdldteXFVSy1fX1pqLVdCMHBoMlcyQQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "tender",
+      "companies": [],
+      "score": 90,
+      "publishedAt": "2026-01-14T08:00:00.000Z",
+      "discoveredAt": "2026-12-10T11:31:14.165Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "5f212944242",
       "title": "\"A skill development program was successfully conducted for the workforce driving biomass pallet production at M/S Gill Buildcon Pvt. Ltd., Shamli, UP by Power Sector Skill Council under SAMARTH Mission Biomass Initiative. This training program is funded b - LinkedIn",
       "summary": "\"A skill development program was successfully conducted for the workforce driving biomass pallet production at M/S Gill Buildcon Pvt. Ltd., Shamli, UP by Power Sector Skill Council under SAMARTH Mission Biomass Initiative. This training program is funded b LinkedIn",
@@ -2614,6 +2629,21 @@
       "isNew": false
     },
     {
+      "id": "44e05d71179",
+      "title": "Nkechi Rita - Managing Director, Lushlife Investment Ltd. | Agricultural Residue Export for Furfural, Biomass & Renewable Energy | Commodity Trading & Trade Facilitation | Project Development & Management - LinkedIn Nigeria",
+      "summary": "Nkechi Rita - Managing Director, Lushlife Investment Ltd. | Agricultural Residue Export for Furfural, Biomass & Renewable Energy | Commodity Trading & Trade Facilitation | Project Development & Management LinkedIn Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkYWM5aFNjTkFrUTVZMENrZmpUVXVSZnFfYmZGRU9UcFJuWXoydlFscGlxcE9COEJOWWZrR3BXSWF6OWNNeFdSZEx4cThKVHc?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 74,
+      "publishedAt": "2026-09-18T11:18:14.000Z",
+      "discoveredAt": "2026-12-10T11:31:15.048Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "6a2b088b1aa",
       "title": "NTPC Issues Major Tender for Agro-Residue Biomass Pellets Across 7 Thermal Power Stations - LinkedIn",
       "summary": "NTPC Issues Major Tender for Agro-Residue Biomass Pellets Across 7 Thermal Power Stations LinkedIn",
@@ -3188,6 +3218,21 @@
       "isNew": false
     },
     {
+      "id": "629b8ad9199",
+      "title": "Sangharsh Negi - Senior Manager | Energy Transition & Sustainable Infrastructure | Waste-to-Energy | Biomass & Bioenergy | Project Development | Commercial & Project Structuring | Government & Stakeholder Engagement - LinkedIn India",
+      "summary": "Sangharsh Negi - Senior Manager | Energy Transition & Sustainable Infrastructure | Waste-to-Energy | Biomass & Bioenergy | Project Development | Commercial & Project Structuring | Government & Stakeholder Engagement LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KdlJneThXQmw1c19DcHRnOGowYy14TkVOR2hjaFhLcGNpVkdXWVRneXZVM2NNa0QwZW5Mdjd6UnJVUkJ2WEctS0pPNWo4MUNib0xVbW9xZHA2UFFTaVJ5VQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "tender",
+      "companies": [],
+      "score": 74,
+      "publishedAt": "2020-08-04T06:30:42.000Z",
+      "discoveredAt": "2026-12-10T11:31:14.661Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "708c49672d3",
       "title": "Govt temporarily eases mandate on biomass pellet co-firing in thermal power plants - Moneycontrol.com",
       "summary": "Govt temporarily eases mandate on biomass pellet co-firing in thermal power plants Moneycontrol.com",
@@ -3575,8 +3620,8 @@
       "summary": "NTPC Invites EOI To Produce Torrefied Biomass Pellets From Startups Sarkaritel.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV1FlS3lPU2U2OEVLbXBScmJHcE5VcUJwUmZqN1AzZGVxWFBYQkZwWC1VRGp6OThUajVoWnE2enhXOEZqeVlyb1NVUEpiOUh0ZFh0MXBzMUdHWGpWRUFlbkFVc2JRNW1kV0dSckNDaFRUSVhxOVB6VHBWSXpFVzZGWTlKUzdIQld6dktOYVM4VDM3dHVDRUFsX3Byaw?oc=5",
       "source": "google_news",
-      "sourceLabel": "Cofiring / NTPC",
-      "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
+      "sourceLabel": "Pellet NITs IN",
+      "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -5683,6 +5728,23 @@
       "isNew": false
     },
     {
+      "id": "57c51bed25e",
+      "title": "𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗕𝗶𝗼𝗺𝗮𝘀𝘀 𝗗𝗲𝗻𝘀𝗶𝗳𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗪𝗼𝗿𝗸𝘀𝗵𝗼𝗽 - 𝗣𝗮𝗿𝘁 𝟮𝟱 How can biomass become a stronger pillar of Asia’s clean energy transition? In this session, Mr. Dharmesh Kumar Kewat, Executive, NTPC Limited, brings his presentat - L",
+      "summary": "𝗛𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗕𝗶𝗼𝗺𝗮𝘀𝘀 𝗗𝗲𝗻𝘀𝗶𝗳𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗪𝗼𝗿𝗸𝘀𝗵𝗼𝗽 - 𝗣𝗮𝗿𝘁 𝟮𝟱 How can biomass become a stronger pillar of Asia’s clean energy transition? In this session, Mr. Dharmesh Kumar Kewat, Executive, NTPC Limited, brings his presentat LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWmgtOWFUeXloVXBXYmRXbDlDenNWUjNqMEFLb0dfX1R6ampVQmw3LXVDd01BaVhZODE3aHlIYmNNcmZmekRTZkVVeVZmZUZyeU5aeHl5Y1BOdkYzYWZsYk5ndzN5N3Q1RGNiRU5wUVhXUDJWbTZqd0YwRkRHSE9pVGlPY3pkZFYyT2FFV0QyYzhyWjc5Z2dsclZ4dHR4ejBXcWNZb0FoTE9nR2RVam1iLVg1RUtZaGp4d0lpNm9vclBCWlp1ZUlpRTZn?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "news",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 70,
+      "publishedAt": "2026-12-09T04:50:44.000Z",
+      "discoveredAt": "2026-12-10T11:31:14.660Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "6a588a8a186",
       "title": "Tracking Emerging Trends in the Biomass Pellet Mill Machine Market: Projected Growth and a CAGR of 4.7% from 2026 to 2033 - LinkedIn",
       "summary": "Tracking Emerging Trends in the Biomass Pellet Mill Machine Market: Projected Growth and a CAGR of 4.7% from 2026 to 2033 LinkedIn",
@@ -5695,7 +5757,7 @@
       "publishedAt": "2026-12-07T14:00:17.000Z",
       "discoveredAt": "2026-12-09T23:22:20.043Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6b9299c3179",
@@ -7976,66 +8038,6 @@
       "score": 70,
       "publishedAt": "2026-08-07T07:00:00.000Z",
       "discoveredAt": "2026-09-19T15:47:31.355Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1f596fdb188",
-      "title": "Smart Napier Grass Dewatering Machine: Cut Dryer Fuel Cost, Increase Pellet Output and Power the Bio-CNG Revolution - LinkedIn",
-      "summary": "Smart Napier Grass Dewatering Machine: Cut Dryer Fuel Cost, Increase Pellet Output and Power the Bio-CNG Revolution LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhGYjhDMVpFTkZPS3Y0am1zN0IzZGNPR2RFRVB1c2lDUGhNbkFNQmQyNUJyM19MaHVYdjRGME14QVNsUktadjFXZlpUYXprZG54QjdrWXd6cGlUckgzVEFmVkx6eHhMQm1PMWIyRXREWnh0UVp5djlpby1wOHUyTDJtLWZoT0lESzFRTUNSaWFLWHJaN3E0QnJJVWhVbG9IOHc?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-26T07:00:00.000Z",
-      "discoveredAt": "2026-10-03T23:18:43.973Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "39ce1ff818c",
-      "title": "Smart Napier Grass Dewatering Machine: Cut Dryer Fuel Cost, Increase Pellet Output and Power the Bio-CNG Revolution - linkedin.com",
-      "summary": "Smart Napier Grass Dewatering Machine: Cut Dryer Fuel Cost, Increase Pellet Output and Power the Bio-CNG Revolution linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUhGYjhDMVpFTkZPS3Y0am1zN0IzZGNPR2RFRVB1c2lDUGhNbkFNQmQyNUJyM19MaHVYdjRGME14QVNsUktadjFXZlpUYXprZG54QjdrWXd6cGlUckgzVEFmVkx6eHhMQm1PMWIyRXREWnh0UVp5djlpby1wOHUyTDJtLWZoT0lESzFRTUNSaWFLWHJaN3E0QnJJVWhVbG9IOHc?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-26T07:00:00.000Z",
-      "discoveredAt": "2026-10-05T07:39:15.759Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5e527d991ac",
-      "title": "Srinidhi Mallick - Manufacturer | Exporter | Business Head at Siri Overseas Services | Coco peat substrates | Coco Coir Plug Pellets for Seed Germination | Grow Bags | SpillClean Oil Absorbents | Areca Plates | Coir Fibre products - LinkedIn India",
-      "summary": "Srinidhi Mallick - Manufacturer | Exporter | Business Head at Siri Overseas Services | Coco peat substrates | Coco Coir Plug Pellets for Seed Germination | Grow Bags | SpillClean Oil Absorbents | Areca Plates | Coir Fibre products LinkedIn India",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44QkIyRV9uYUI2XzlOX2lySnh1VXc0RHZHSzREdEJYbXpocjFSS1NqY0Vfck5EV2NKUnYxVUxFRWg1clNYeU5aVVgtOWRCdVdUdHVwejAyZFl3MGJWd19wdDRZdw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-24T08:30:37.000Z",
-      "discoveredAt": "2026-11-02T07:36:58.662Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "30b58242254",
-      "title": "Climate-focused agribusiness startup Farm Watt Innovations has raised Rs 32.5 crore ($3.36 million) in a funding round co-led by IAN Alpha Fund and Rainmatter. Founded by Kumar Neelendu, the startup will use the fresh capital to strengthen its biomass sup - LinkedIn",
-      "summary": "Climate-focused agribusiness startup Farm Watt Innovations has raised Rs 32.5 crore ($3.36 million) in a funding round co-led by IAN Alpha Fund and Rainmatter. Founded by Kumar Neelendu, the startup will use the fresh capital to strengthen its biomass sup LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlZaUS13dzdUdFdtQWcyclg4V2VnZkZYWXhkLTl3bTdyVVp0aWN1ZGllVVhFdUUxcllnck9SN09HY21sZHZFWG1PYUViMmYzRVFNYjhrTTA0UHVJdkRUaE4wRnlPaVNVbGZNT1Zhc3JWVEplT0RHWFFFdFFBOWFYZ3AzVkxsaDlWVWRGdF9iWUVLUGM0ZTFMMXRBMjJDN3NrZHZ4a212ck5YLXA3TXdna1NTU0NReUJ2OTRqSDNXODZXVlE1Mm1FbE9tMExVZnl4c3c?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-07-24T07:00:00.000Z",
-      "discoveredAt": "2026-10-18T16:52:34.414Z",
       "channel": "linkedin",
       "isNew": false
     }
