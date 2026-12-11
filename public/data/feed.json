@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-11T04:43:05.502Z",
-  "crawlDurationMs": 25035,
+  "updatedAt": "2026-12-11T21:53:45.442Z",
+  "crawlDurationMs": 25150,
   "stats": {
     "total": 500,
-    "tenders": 189,
+    "tenders": 190,
     "purchase": 126,
-    "news": 185,
-    "portals": 95,
-    "linkedin": 359,
-    "newThisCrawl": 76,
-    "withCompany": 146
+    "news": 184,
+    "portals": 96,
+    "linkedin": 358,
+    "newThisCrawl": 62,
+    "withCompany": 147
   },
   "sources": [
     {
       "ok": true,
       "label": "NTPC tender portal",
       "query": null,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 22,
       "error": null
     },
     {
@@ -128,28 +128,28 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 57,
+      "count": 23,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 61,
+      "count": 59,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 10,
+      "count": 13,
       "error": null
     },
     {
@@ -333,6 +333,23 @@
       "discoveredAt": "2026-10-28T05:30:04.799Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "150b86eea3",
+      "title": "Construction of PQC Road from Solar Gate to Biomass Area of Phase-2 (opens in a new tab) NTPC EOC, Secunderabad",
+      "summary": "Matched NTPC search “biomass”",
+      "url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30615",
+      "source": "ntpc_portal",
+      "sourceLabel": "NTPC tender portal",
+      "type": "tender",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 92,
+      "publishedAt": null,
+      "discoveredAt": "2026-12-11T21:53:24.218Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "2e04ae86c0",
@@ -921,7 +938,7 @@
       "summary": "Upcoming Big Opportunity for the Biomass Pellet Industry 🌱🔥 The biomass pellet sector in India is entering an important growth phase. Large biomass pellet procurement tenders are expected from NTPC and various State Power Plants, creating significant op LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTEdqc25DeHNYYUVSaHY4eDdSY245bFlUUXdOVjhKamQ5M1V2ZXFia01sTWhQNE9fZU9vcUo3TkF0MS1PRXlaaVdUR1h3OXE4WjVhV1VHOEdGYjZ1OHcwRGZHM0pfRnBJS1ZBY1dfc3JHblgxcUlJOU1hcVpHS0Z1cUlqcVVxY3doaERYMWN3cGUyWFZac0paYzlTZURIbzdVN3RlY1Z0UU90dTVvb1oyMXRmUUxLOVZ2RjBTNXRLTzg?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -4016,23 +4033,6 @@
       "isNew": false
     },
     {
-      "id": "2ed2524a216",
-      "title": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 - LinkedIn",
-      "summary": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObURuZ0FrU2lCTTdZOHVxNnZRZkF6cUZmbzZmUTZhQ19FeGFOZ3JEMjVuYlRhZWE5cjFLM2pLUkdWR3FYY2VYcVFqN2RicV9WUndUWXp1YzVXR3ItXy15WkJ4QzhMLTZqTDNTN09hTlFwYUhWbDFvN2hnd05mRXdVU01fNk1NMS1KM2RyczhQVjY4cFVlaGV5OWJZM2xKVkFTX2dpN3RB?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "purchase",
-      "companies": [
-        "NTPC"
-      ],
-      "score": 76,
-      "publishedAt": "2026-10-05T08:49:23.000Z",
-      "discoveredAt": "2026-10-06T03:18:32.067Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
       "id": "2a52479d21a",
       "title": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 - linkedin.com",
       "summary": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 linkedin.com",
@@ -4046,6 +4046,23 @@
       "score": 76,
       "publishedAt": "2026-10-05T08:49:23.000Z",
       "discoveredAt": "2026-10-06T10:44:54.806Z",
+      "channel": "linkedin",
+      "isNew": false
+    },
+    {
+      "id": "2ed2524a216",
+      "title": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 - LinkedIn",
+      "summary": "India has created a market for biomass. The harder problem is making that supply reliable. Policy has steadily created demand for biomass co-firing in thermal power. NTPC Limited alone used more than 700,000 tons of biomass in FY2024-25, and by June, 7 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObURuZ0FrU2lCTTdZOHVxNnZRZkF6cUZmbzZmUTZhQ19FeGFOZ3JEMjVuYlRhZWE5cjFLM2pLUkdWR3FYY2VYcVFqN2RicV9WUndUWXp1YzVXR3ItXy15WkJ4QzhMLTZqTDNTN09hTlFwYUhWbDFvN2hnd05mRXdVU01fNk1NMS1KM2RyczhQVjY4cFVlaGV5OWJZM2xKVkFTX2dpN3RB?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 76,
+      "publishedAt": "2026-10-05T07:00:00.000Z",
+      "discoveredAt": "2026-10-06T03:18:32.067Z",
       "channel": "linkedin",
       "isNew": false
     },
@@ -4336,7 +4353,7 @@
       "publishedAt": "2026-08-09T07:00:00.000Z",
       "discoveredAt": "2026-12-11T04:42:42.409Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "00e1a38123e",
@@ -5607,6 +5624,23 @@
       "isNew": false
     },
     {
+      "id": "65d01ab42b5",
+      "title": "NTPC to use biomass to co-fire coal-based power plants, cut emissions - ET EnergyWorld",
+      "summary": "NTPC to use biomass to co-fire coal-based power plants, cut emissions ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2g2ZWxRVXRRWUJIMjJTTHo0YTB2VXJ3LW40Ylk1MWdBTWZPMDdsSkhnU0dzeGV2MGVVSS1XWWFSREJ4U3Y1M3Q5SlJiZnpoR2kta3ZERzExdUNVWDB3MFpHSjZiQ3ZsZnhJS3k3ZUFhYUNvQWxLRlMtVHp5azBiWG9SVTMtYjM2MWlyQXhOTl9KQktyOHcxajZ4ejJqYzZMdmlJTEpiQ1R4dDAwWVFVNUt0SVVhZTllMmNaU0dya2ZCN1l1alVrZGlmWjjSAdIBQVVfeXFMTUlpajFsY29ENHBIZVRSSzhLVjJsSW9hcEFEX25xUU92ZTUxNUR3NlFNTGFlV04yUVNpTnlQTzZYcDB6UUhLWm9uX01FdTFmMWxxZndGUVZjV29EWk5HN2J0cFRTU09RMzZYM24ySXNVNFJkdEpLWU5kSXBCQnVLZFFRYlozV29UNThBbTQ4V1J3NndCV0p6VmtNaGk4VnBtZjVyTklaR3pvblFnY19PazFQUjFYYU51SWVTU0hxaVFUdE9mSmZlNTZpSnpkdk5iSHhR?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "news",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 70,
+      "publishedAt": "2018-10-22T07:00:00.000Z",
+      "discoveredAt": "2026-09-24T00:51:22.211Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
       "id": "36f3dd57285",
       "title": "NTPC to use biomass to co-fire coal-based power plants, cut emissions - The Indian Express",
       "summary": "NTPC to use biomass to co-fire coal-based power plants, cut emissions The Indian Express",
@@ -5692,23 +5726,6 @@
       "isNew": false
     },
     {
-      "id": "65d01ab42b5",
-      "title": "NTPC to use biomass to co-fire coal-based power plants, cut emissions - ET EnergyWorld",
-      "summary": "NTPC to use biomass to co-fire coal-based power plants, cut emissions ET EnergyWorld",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2g2ZWxRVXRRWUJIMjJTTHo0YTB2VXJ3LW40Ylk1MWdBTWZPMDdsSkhnU0dzeGV2MGVVSS1XWWFSREJ4U3Y1M3Q5SlJiZnpoR2kta3ZERzExdUNVWDB3MFpHSjZiQ3ZsZnhJS3k3ZUFhYUNvQWxLRlMtVHp5azBiWG9SVTMtYjM2MWlyQXhOTl9KQktyOHcxajZ4ejJqYzZMdmlJTEpiQ1R4dDAwWVFVNUt0SVVhZTllMmNaU0dya2ZCN1l1alVrZGlmWjjSAdIBQVVfeXFMTUlpajFsY29ENHBIZVRSSzhLVjJsSW9hcEFEX25xUU92ZTUxNUR3NlFNTGFlV04yUVNpTnlQTzZYcDB6UUhLWm9uX01FdTFmMWxxZndGUVZjV29EWk5HN2J0cFRTU09RMzZYM24ySXNVNFJkdEpLWU5kSXBCQnVLZFFRYlozV29UNThBbTQ4V1J3NndCV0p6VmtNaGk4VnBtZjVyTklaR3pvblFnY19PazFQUjFYYU51SWVTU0hxaVFUdE9mSmZlNTZpSnpkdk5iSHhR?oc=5",
-      "source": "google_tender_news",
-      "sourceLabel": "Google · utility buys",
-      "type": "news",
-      "companies": [
-        "NTPC"
-      ],
-      "score": 70,
-      "publishedAt": "2018-10-21T07:00:00.000Z",
-      "discoveredAt": "2026-09-24T00:51:22.211Z",
-      "channel": "portal",
-      "isNew": false
-    },
-    {
       "id": "540a574e2ca",
       "title": "NTPC to use biomass to co-fire coal-based power plants, cut emissions - energy.economictimes.indiatimes.com",
       "summary": "NTPC to use biomass to co-fire coal-based power plants, cut emissions energy.economictimes.indiatimes.com",
@@ -5755,7 +5772,7 @@
       "publishedAt": "2026-12-10T08:02:55.000Z",
       "discoveredAt": "2026-12-11T04:42:41.990Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "57c51bed25e",
@@ -8023,21 +8040,6 @@
       "score": 70,
       "publishedAt": "2026-08-10T19:30:13.000Z",
       "discoveredAt": "2026-09-19T06:10:28.816Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "077d65a7221",
-      "title": "I’m pleased to share that our paper （collaborated with Dr. Truong Nguyen at Umeå University) on heat, electricity, and biochar polygeneration has now been published in Biomass and Bioenergy. The key question behind this work was: Can existing biomass di - linkedin.com",
-      "summary": "I’m pleased to share that our paper （collaborated with Dr. Truong Nguyen at Umeå University) on heat, electricity, and biochar polygeneration has now been published in Biomass and Bioenergy. The key question behind this work was: Can existing biomass di linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFFLbWVUczdEM3NJdkhIMjZBZlZ4S1FObUtSYlF5WXlNaW00MlVFcVBEZTRjdzREZmZJdkVCOEw4LUFTWllxMlZxYTRBb1c1Wm5fc2s1UXV1eXFmenpvYmQtcmdYemFTZkl1RksxemF0bE1ZTWJlWjhISXNqLWwydjBEekc4SEFYbG83Q29GcDhQcks1aG9oXzg1REdzeXIzaFJJSlVVdldHUQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-10T19:30:13.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.356Z",
       "channel": "linkedin",
       "isNew": false
     }
