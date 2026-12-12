@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T21:53:45.442Z",
-  "crawlDurationMs": 25150,
+  "updatedAt": "2026-12-12T11:49:21.731Z",
+  "crawlDurationMs": 25041,
   "stats": {
     "total": 500,
     "tenders": 190,
-    "purchase": 126,
-    "news": 184,
+    "purchase": 127,
+    "news": 183,
     "portals": 96,
     "linkedin": 358,
-    "newThisCrawl": 62,
+    "newThisCrawl": 55,
     "withCompany": 147
   },
   "sources": [
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 22,
+      "count": 21,
       "error": null
     },
     {
@@ -125,31 +125,31 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 23,
-      "error": null
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 36,
+      "count": 32,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 59,
+      "count": 62,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "publishedAt": null,
       "discoveredAt": "2026-12-11T21:53:24.218Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2e04ae86c0",
@@ -4941,6 +4941,21 @@
       "isNew": false
     },
     {
+      "id": "4fc6b124169",
+      "title": "Nishant Gupta - Proprietor at S.R. Industries | Manufacturer of Biomass Pellets & Briquettes | Renewable Energy | Industrial Biofuel Solutions | Sustainable Fuel Supplier - LinkedIn India",
+      "summary": "Nishant Gupta - Proprietor at S.R. Industries | Manufacturer of Biomass Pellets & Briquettes | Renewable Energy | Industrial Biofuel Solutions | Sustainable Fuel Supplier LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LWjcycF9tZDBXMFd5QW9OdTA1ejJxb0NGWnBKaFpwNi14U3NNM3FKMmYtT0gxNWNCUFdxdE1EN3ZoY2tDVXpWNXI1RzVVbmlYbmxTWTF0d0JieXp4Nnc?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [],
+      "score": 73,
+      "publishedAt": "2015-11-14T05:08:09.000Z",
+      "discoveredAt": "2026-12-12T11:48:58.844Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "14d0c88828ff2232",
       "title": "NTPC places order for 9.3 lakh tonne biomass pellets for co-firing in power plants - Construction Week India",
       "summary": "NTPC places order for 9.3 lakh tonne biomass pellets for co-firing in power plants Construction Week India",
@@ -8025,21 +8040,6 @@
       "score": 70,
       "publishedAt": "2026-08-13T07:00:00.000Z",
       "discoveredAt": "2026-10-05T07:39:15.395Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5f7dfaac21d",
-      "title": "I’m pleased to share that our paper （collaborated with Dr. Truong Nguyen at Umeå University) on heat, electricity, and biochar polygeneration has now been published in Biomass and Bioenergy. The key question behind this work was: Can existing biomass di - LinkedIn",
-      "summary": "I’m pleased to share that our paper （collaborated with Dr. Truong Nguyen at Umeå University) on heat, electricity, and biochar polygeneration has now been published in Biomass and Bioenergy. The key question behind this work was: Can existing biomass di LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFFLbWVUczdEM3NJdkhIMjZBZlZ4S1FObUtSYlF5WXlNaW00MlVFcVBEZTRjdzREZmZJdkVCOEw4LUFTWllxMlZxYTRBb1c1Wm5fc2s1UXV1eXFmenpvYmQtcmdYemFTZkl1RksxemF0bE1ZTWJlWjhISXNqLWwydjBEekc4SEFYbG83Q29GcDhQcks1aG9oXzg1REdzeXIzaFJJSlVVdldHUQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-10T19:30:13.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.816Z",
       "channel": "linkedin",
       "isNew": false
     }
