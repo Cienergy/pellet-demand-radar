@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-13T04:18:33.561Z",
-  "crawlDurationMs": 25053,
+  "updatedAt": "2026-12-13T19:28:20.264Z",
+  "crawlDurationMs": 23480,
   "stats": {
     "total": 500,
-    "tenders": 190,
-    "purchase": 127,
-    "news": 183,
-    "portals": 96,
-    "linkedin": 358,
-    "newThisCrawl": 76,
-    "withCompany": 147
+    "tenders": 191,
+    "purchase": 128,
+    "news": 181,
+    "portals": 97,
+    "linkedin": 357,
+    "newThisCrawl": 59,
+    "withCompany": 148
   },
   "sources": [
     {
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -79,14 +79,14 @@
       "ok": true,
       "label": "Google · live NITs",
       "query": "(\"biomass pellet\" OR \"agro residue based pellet\" OR \"torrefied biomass\") (NIT OR \"Notice Inviting Tender\" OR \"e-Tender\" OR \"GeM bid\" OR EOI) India -market -forecast -\"market size\"",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 21,
+      "count": 23,
       "error": null
     },
     {
@@ -128,28 +128,28 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 55,
+      "count": 25,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 34,
+      "count": 17,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 59,
+      "count": 60,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
@@ -938,7 +938,7 @@
       "summary": "Upcoming Big Opportunity for the Biomass Pellet Industry 🌱🔥 The biomass pellet sector in India is entering an important growth phase. Large biomass pellet procurement tenders are expected from NTPC and various State Power Plants, creating significant op LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTEdqc25DeHNYYUVSaHY4eDdSY245bFlUUXdOVjhKamQ5M1V2ZXFia01sTWhQNE9fZU9vcUo3TkF0MS1PRXlaaVdUR1h3OXE4WjVhV1VHOEdGYjZ1OHcwRGZHM0pfRnBJS1ZBY1dfc3JHblgxcUlJOU1hcVpHS0Z1cUlqcVVxY3doaERYMWN3cGUyWFZac0paYzlTZURIbzdVN3RlY1Z0UU90dTVvb1oyMXRmUUxLOVZ2RjBTNXRLTzg?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -972,7 +972,7 @@
       "summary": "🌾 Biomass demand is creating new opportunities across India. NTPC has invited biomass pellet procurement bids across Chhattisgarh, Odisha, Madhya Pradesh, Maharashtra and Jharkhand supporting cleaner energy generation and greater biomass utilizati LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJ3cTVaSmh6TVZVM1BUMkFlMmV0U1JONVdhN0RBb0h5VWJQZHRhUDIxOURQcjZySW9Ub0FhVEw4TDJ5Ymo4MkU4UEM0eWtkQmhsOU1BTUdWYUNQVGdUc0w2OUZfZ2Z4Z18tZlNiZURpYUl6cENrUC1yTXVtdWhteGxXVEZZbkNZRW9CV2VYamt3LXJIR2JBMDBFWk5nbUlYeEUyVmdjemNoWFRDaWVWMDJVdWJpVnhvcFkwdUxPTG9OeVZ3cXE0djBn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1836,6 +1836,23 @@
       "discoveredAt": "2026-09-20T23:11:31.366Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "127b93ef23b",
+      "title": "Shree Cement’s Guntur unit is designed to utilise 30% Alternate Fuel and Raw (AFR) materials such as municipal waste and biomass. The plant operates as a zero-waste water discharge facility and is entirely water positive. That’s not all—a large part of the pl - LinkedIn",
+      "summary": "Shree Cement’s Guntur unit is designed to utilise 30% Alternate Fuel and Raw (AFR) materials such as municipal waste and biomass. The plant operates as a zero-waste water discharge facility and is entirely water positive. That’s not all—a large part of the pl LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVpsWEV0WjRKTXBWV28yQWMxd21uWG1HbjMxRmVPRTZQanZHUy05Z0x6QUxNd0FEMlZjc0haVnJIc21WbHNnRi1LdWkxMW9QVnVkYVNZb1B3bEVUQkg3THZrWm1raGg3dXRkdlFOMU9FMzVkZV95d2xJLWtfT3F0NzdHZ25BUnA0eWg4QkdPZVZseDhjdnNYZHQ5RHJub3Z3Z05ISnFwTXhUVVdPQVJTanBScUlhQ21USHZjOA?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "tender",
+      "companies": [
+        "Shree Cement"
+      ],
+      "score": 90,
+      "publishedAt": "2024-08-22T07:00:00.000Z",
+      "discoveredAt": "2026-12-13T19:27:58.844Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "6950ab9713a",
@@ -4431,6 +4448,21 @@
       "isNew": false
     },
     {
+      "id": "02e40d87192",
+      "title": "Biomass Pellets: Why Raw Material Sourcing Will Decide the Success of MSME Manufacturers - LinkedIn",
+      "summary": "Biomass Pellets: Why Raw Material Sourcing Will Decide the Success of MSME Manufacturers LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMTVUVFptNFFuX1diSVptX0I2V0pjTHIzYWFXNkw0MUcxYkNLWlV5X0Q4MWJDbkpHa3I0NW0wcG1pLVkxcFFUVHI4RzhTVVN2am41eG5taDNCMnJ4bXVKcFZPZGc2LTc1eU9oV1FEWmFUS1VjWDBJdFJNdzhlTncyMTAydzB0OXo4SmpoQVhreFdObnFTalBka2pERHB6NEhSTm9aR3RwVjRqTlN5dTJWbGM4T2pBbjY2VVp0RzJR?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [],
+      "score": 73,
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "discoveredAt": "2026-12-13T19:27:59.237Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "759e6416167",
       "title": "Before You Invest in Biomass Pellet Manufacturing: A Practical Guide for Farmers and B2B Buyers - LinkedIn",
       "summary": "Before You Invest in Biomass Pellet Manufacturing: A Practical Guide for Farmers and B2B Buyers LinkedIn",
@@ -5592,6 +5624,21 @@
       "isNew": false
     },
     {
+      "id": "1cc45011155",
+      "title": "Power Secy reviews status of biomass utilisation in thermal plants - Kalinga TV",
+      "summary": "Power Secy reviews status of biomass utilisation in thermal plants Kalinga TV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTgtaS1PMmlaWnFXTGRWRlE1V19JZHVnMDlYNUU1Z0w5VHFSbmlNS1BUaHVGMDdCMGNRUGVyNGVKNE9sbDc3bGx4SEppYzZxOVZQd3FhbUtYS19iNDV2TV82RWk3N1JqX1BjNFVpSndwUXRDbjJqT3RRMlgwWlpJTU9XREhmQ2dINUpyMDlWVHB0RkxaSVFWNTA3eTRzUzQ?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2021-10-31T07:00:00.000Z",
+      "discoveredAt": "2026-12-13T19:27:58.054Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "23f6df59228",
       "title": "Can biomass pellets reduce emissions in coal plants? - downtoearth.org.in",
       "summary": "Can biomass pellets reduce emissions in coal plants? downtoearth.org.in",
@@ -6044,7 +6091,7 @@
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "discoveredAt": "2026-12-13T04:18:10.042Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4160483c215",
@@ -6419,7 +6466,7 @@
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "discoveredAt": "2026-12-13T04:18:10.042Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1096a1e2188",
@@ -7772,6 +7819,21 @@
       "isNew": false
     },
     {
+      "id": "4bbcdd8821d",
+      "title": "Biomass-to-Energy: Technology Is Not Enough. Feedstock Is the Foundation. Whether you are planning a CBG Plant, Biochar Plant, Torrefied Pellet Plant or Biomass Pellet Plant, one question should come before machinery selection: “Is this project actually vi - LinkedIn",
+      "summary": "Biomass-to-Energy: Technology Is Not Enough. Feedstock Is the Foundation. Whether you are planning a CBG Plant, Biochar Plant, Torrefied Pellet Plant or Biomass Pellet Plant, one question should come before machinery selection: “Is this project actually vi LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFgxaU5LRVFMcy0ybjU4eEZEdDB1Rnd2aWZfWXhJakdwN19jRE1YREFzbVpETUFNR0E1S1QtekxHME1VWjk4bTVUb0c5ckcxX25BWUNTZ3cwV2hYZzVjV0dPYXVwNkwtak1EckJXX3Y2cVFSMnZ3dURFN3ItNDV3NkVKRmxsWWI1Rnktc0Q1S3hoSTg3V0hzUjR3elpYUUVNbS1mQ09pZDI?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-09-08T07:00:00.000Z",
+      "discoveredAt": "2026-12-13T19:27:58.843Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "5eea6938236",
       "title": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer - LinkedIn",
       "summary": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer LinkedIn",
@@ -7980,66 +8042,6 @@
       "score": 70,
       "publishedAt": "2026-08-27T07:00:00.000Z",
       "discoveredAt": "2026-09-20T23:11:30.714Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5e5a2c1e12d",
-      "title": "CEO - Stellaris Metmin Pvt Ltd | Founder | RISM Solutions — Consultancy for Solid Fuel, Biomass & Pellet Plant Projects - LinkedIn India",
-      "summary": "CEO - Stellaris Metmin Pvt Ltd | Founder | RISM Solutions — Consultancy for Solid Fuel, Biomass & Pellet Plant Projects LinkedIn India",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LUHItdmFJX2k0c1VwS28yQTNsWjc5LUtjdWk3MDRadDVrREZoT0ZfWjVjMkMydUpIZFBEcTctNURFcGNpTUpQejg2aUVWUHB6WkgxbDZZYw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-25T02:03:37.000Z",
-      "discoveredAt": "2026-11-20T01:12:32.015Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "7c6eb35822e",
-      "title": "Most people think the hardest part of clean energy is making a better fuel. These four 21-year-old COEP students discovered the real challenge comes after the fuel is made. Across India, thousands of industries are switching to biomass pellets and briquettes - LinkedIn",
-      "summary": "Most people think the hardest part of clean energy is making a better fuel. These four 21-year-old COEP students discovered the real challenge comes after the fuel is made. Across India, thousands of industries are switching to biomass pellets and briquettes LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFRhd3dvLUVKeldKRGRDS2M4UEFORzFYZXh0NkNmWEcxY19nOVRGdThjM29VZlNlcXlBSV8zRTdEV0dTY1ZJVTV1Y1V3aExXbG1mLVlVODFXMUItQ3lmZ0FqREtRZm5kOXFaS2p4V01RVVJVM1U3OGZtVkgzOU8tOE1aMHpGZ2ttaDZudDdMOGlKbDVuRC0zWTVHemVPQnpBbFlQOGpsbnh5cFNVM0Y5bnlXWQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-17T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.814Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "47cf1d05232",
-      "title": "Most people think the hardest part of clean energy is making a better fuel. These four 21-year-old COEP students discovered the real challenge comes after the fuel is made. Across India, thousands of industries are switching to biomass pellets and briquettes - linkedin.com",
-      "summary": "Most people think the hardest part of clean energy is making a better fuel. These four 21-year-old COEP students discovered the real challenge comes after the fuel is made. Across India, thousands of industries are switching to biomass pellets and briquettes linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFRhd3dvLUVKeldKRGRDS2M4UEFORzFYZXh0NkNmWEcxY19nOVRGdThjM29VZlNlcXlBSV8zRTdEV0dTY1ZJVTV1Y1V3aExXbG1mLVlVODFXMUItQ3lmZ0FqREtRZm5kOXFaS2p4V01RVVJVM1U3OGZtVkgzOU8tOE1aMHpGZ2ttaDZudDdMOGlKbDVuRC0zWTVHemVPQnpBbFlQOGpsbnh5cFNVM0Y5bnlXWQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-17T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.354Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "06bc3a9a189",
-      "title": "COEP Students Fix Biomass Fuel Supply Chain | Jaideep Chowdhry posted on the topic | LinkedIn - LinkedIn",
-      "summary": "COEP Students Fix Biomass Fuel Supply Chain | Jaideep Chowdhry posted on the topic | LinkedIn LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFRhd3dvLUVKeldKRGRDS2M4UEFORzFYZXh0NkNmWEcxY19nOVRGdThjM29VZlNlcXlBSV8zRTdEV0dTY1ZJVTV1Y1V3aExXbG1mLVlVODFXMUItQ3lmZ0FqREtRZm5kOXFaS2p4V01RVVJVM1U3OGZtVkgzOU8tOE1aMHpGZ2ttaDZudDdMOGlKbDVuRC0zWTVHemVPQnpBbFlQOGpsbnh5cFNVM0Y5bnlXWQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-17T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T17:39:47.680Z",
       "channel": "linkedin",
       "isNew": false
     }
