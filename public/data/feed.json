@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:49:21.731Z",
-  "crawlDurationMs": 25041,
+  "updatedAt": "2026-12-13T04:18:33.561Z",
+  "crawlDurationMs": 25053,
   "stats": {
     "total": 500,
     "tenders": 190,
@@ -8,7 +8,7 @@
     "news": 183,
     "portals": 96,
     "linkedin": 358,
-    "newThisCrawl": 55,
+    "newThisCrawl": 76,
     "withCompany": 147
   },
   "sources": [
@@ -125,24 +125,24 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 0,
-      "error": "Status code 429"
+      "count": 55,
+      "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 32,
+      "count": 34,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 62,
+      "count": 59,
       "error": null
     },
     {
@@ -1453,7 +1453,7 @@
       "summary": "India Biomass Market Analysis 2026–2034: Key Growth Drivers, Emerging Opportunities & Outlook LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVA0REJxamRpQXp5M0Rvbld0YnVGaU1IamFyY2NRMWJfUF9vM2tHLXRZWHpXVnZLSEJjeVFLYlFHT1E1OGMzLW5wLVE1bHEySDdvQjRkTjJXXzY1bGhjdGJ3SkVpdHdKbHRqb1l6blFHUWJ2d1ZPRWdOWllQYXpMREIwc3lFbWFSYlB6ZEFhUDI2Z05wTGJaSTNUQ0dSRFNXNkhF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -4541,7 +4541,7 @@
       "summary": "India’s biomass pellet exports are still small — but the potential is real. Despite approx. 2.5 million tonnes of annual production capacity, most biomass pellets are currently absorbed by domestic co-firing mandates. Exports remain limited (~100–200k tonnes/ye LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmdoOHYyei1pd1VOQjZfOFUyWmlEM2U4RFd3aV9tbzlUTzI0YjdYVHRHR2JqdHlnME55WHFkZXd1VHU3U3dwMVhNU2YwUU1aVE41LU84V1NldHM1aERhaVJneHFBUkxZaG1RVHZFdi0yQVV4UU1PZnptTnpuUGZlZ203c2R5MENwQWlLeENIVUowNW5kS05GX2RDVy00Vzk1cXNuRnIya1NNTWowWVM4TVRDUV9KcFJneDdMdGdod2tuQ0t2UnR3elp3?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "purchase",
       "companies": [],
       "score": 73,
@@ -4571,7 +4571,7 @@
       "summary": "Want to Start a Biomass Pellet Plant in India? Here's What You Need to Know. The government just issued ₹61.85 crore in penalties to power plants for missing co-firing targets. With mandatory 7% co-firing and a 12+ million tonne supply gap, biomass pellet m LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXdfbU8yMnhZYmV1U21md1hycXFSbWtidEhrVVk3NVREMU4weFRGOUl0YXh4dnpGLXVrdEJ6T2JaVlVvSF9kT213Z0hBSUxxVFFMWFNYMGJ2aHZra21tVlFvcW40Tk9Da1JzeFE3YjlVR2lxV0p1c1VsWnJKTHlJNkNGZ1BkS1JRUjNCa1ptNGNZZG9zUFFOaXdhQ0I0bTJHSTZwLXZpN2ZHTnMxbXlleWY2dUlLQWpjNkdzOXJicw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "purchase",
       "companies": [],
       "score": 73,
@@ -4953,7 +4953,7 @@
       "publishedAt": "2015-11-14T05:08:09.000Z",
       "discoveredAt": "2026-12-12T11:48:58.844Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14d0c88828ff2232",
@@ -6032,6 +6032,21 @@
       "isNew": false
     },
     {
+      "id": "0781258a169",
+      "title": "North America Wood Pellet Stoves Market Share, Competitive Landscape, and Industry Developments - LinkedIn",
+      "summary": "North America Wood Pellet Stoves Market Share, Competitive Landscape, and Industry Developments LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmUxS3ZYWUYzejNCNWJ6X1VFRjFJNEw5NXFIQTNubUk2T19fajBUXzV3WUNzVnV2SDY2Q2ZWaVEtblNMeEQxMzhQQmhoYmZMNWkxcUZpSHlSd25paGd6VXlJd0I0WUplb2plWXlDeTlJTE5CWUg5UUdwRVBrU1lLeUtrVkk2RXBpUjJvQXhqaE5rVm50bVNYajdn?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "discoveredAt": "2026-12-13T04:18:10.042Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "4160483c215",
       "title": "Jivanta Global on Instagram: \"Jivanta Global Pvt Ltd at Boilers India Expo 2026, CIDCO Exhibition Centre, Navi Mumbai. It was a memorable one. 🙏✨🌎🇮🇳 #boilersindia2026 #biomasspellets #viralreels #expo #exhibition\" - LinkedIn",
       "summary": "Jivanta Global on Instagram: \"Jivanta Global Pvt Ltd at Boilers India Expo 2026, CIDCO Exhibition Centre, Navi Mumbai. It was a memorable one. 🙏✨🌎🇮🇳 #boilersindia2026 #biomasspellets #viralreels #expo #exhibition\" LinkedIn",
@@ -6390,6 +6405,21 @@
       "discoveredAt": "2026-10-28T22:49:46.098Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "48dc6ee215d",
+      "title": "Technological Innovations Driving Growth in the Biomass Pellet Fuel Pelletizer Market - LinkedIn",
+      "summary": "Technological Innovations Driving Growth in the Biomass Pellet Fuel Pelletizer Market LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEoydE9Vbk5TRkg2OUlUemlxX1VqLWZPRkE0UGs5bXNzWFZ2c1JUMW1JTEFzT2xfNkZZUzUtWGZQLThFeGduNWdWUUJKR2taUkdhV3ktS2RnSEdOQmRkWXdXcTBlR0tmbHZaa1VybzExUmQ5V1VfUU1YRDY0bDNIc0wzTUkwMTRQSS1jWTVSTXgxLW1UV2p0TA?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-10-09T07:00:00.000Z",
+      "discoveredAt": "2026-12-13T04:18:10.042Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "1096a1e2188",
@@ -8010,36 +8040,6 @@
       "score": 70,
       "publishedAt": "2026-08-17T07:00:00.000Z",
       "discoveredAt": "2026-09-19T17:39:47.680Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "62cc962f1b7",
-      "title": "IIT Guwahati Develops Two-Stage Cultivation Process To Improve Carbon Capture, Microalgal Biomass Production And Bioenergy Generation - LinkedIn",
-      "summary": "IIT Guwahati Develops Two-Stage Cultivation Process To Improve Carbon Capture, Microalgal Biomass Production And Bioenergy Generation LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNYaFhtTG1KQ2hPR0hSVmQyWHU4MEwyZTdWZTVaZDk1NTBscWVMUE9HaXpoWFRYbVZBdjZaLV9OLUhuR0dPbjJpdEtNdkRJQmE4QjNkVS1WcV81S25QNVNtRGNIbVBqTGlSbFJfU2ZZVFFWbDRrRlViYTlKN2I3MmZYWVUteVlKNTV3RFVYZm5KeG9sWU5JZ3drajVsRWVtd1FtdW9NeUREaFZmSlFrZGVQRTlHckEt?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-13T07:00:00.000Z",
-      "discoveredAt": "2026-10-04T09:38:23.343Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "71f1eefe1bb",
-      "title": "IIT Guwahati Develops Two-Stage Cultivation Process To Improve Carbon Capture, Microalgal Biomass Production And Bioenergy Generation - linkedin.com",
-      "summary": "IIT Guwahati Develops Two-Stage Cultivation Process To Improve Carbon Capture, Microalgal Biomass Production And Bioenergy Generation linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNYaFhtTG1KQ2hPR0hSVmQyWHU4MEwyZTdWZTVaZDk1NTBscWVMUE9HaXpoWFRYbVZBdjZaLV9OLUhuR0dPbjJpdEtNdkRJQmE4QjNkVS1WcV81S25QNVNtRGNIbVBqTGlSbFJfU2ZZVFFWbDRrRlViYTlKN2I3MmZYWVUteVlKNTV3RFVYZm5KeG9sWU5JZ3drajVsRWVtd1FtdW9NeUREaFZmSlFrZGVQRTlHckEt?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-13T07:00:00.000Z",
-      "discoveredAt": "2026-10-05T07:39:15.395Z",
       "channel": "linkedin",
       "isNew": false
     }
