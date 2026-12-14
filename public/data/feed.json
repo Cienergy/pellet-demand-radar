@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-13T19:28:20.264Z",
-  "crawlDurationMs": 23480,
+  "updatedAt": "2026-12-14T08:44:09.558Z",
+  "crawlDurationMs": 25046,
   "stats": {
     "total": 500,
     "tenders": 191,
-    "purchase": 128,
-    "news": 181,
-    "portals": 97,
-    "linkedin": 357,
-    "newThisCrawl": 59,
-    "withCompany": 148
+    "purchase": 129,
+    "news": 180,
+    "portals": 98,
+    "linkedin": 356,
+    "newThisCrawl": 73,
+    "withCompany": 149
   },
   "sources": [
     {
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 23,
+      "count": 24,
       "error": null
     },
     {
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 25,
+      "count": 47,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 17,
+      "count": 36,
       "error": null
     },
     {
@@ -149,7 +149,7 @@
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
@@ -938,7 +938,7 @@
       "summary": "Upcoming Big Opportunity for the Biomass Pellet Industry 🌱🔥 The biomass pellet sector in India is entering an important growth phase. Large biomass pellet procurement tenders are expected from NTPC and various State Power Plants, creating significant op LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTEdqc25DeHNYYUVSaHY4eDdSY245bFlUUXdOVjhKamQ5M1V2ZXFia01sTWhQNE9fZU9vcUo3TkF0MS1PRXlaaVdUR1h3OXE4WjVhV1VHOEdGYjZ1OHcwRGZHM0pfRnBJS1ZBY1dfc3JHblgxcUlJOU1hcVpHS0Z1cUlqcVVxY3doaERYMWN3cGUyWFZac0paYzlTZURIbzdVN3RlY1Z0UU90dTVvb1oyMXRmUUxLOVZ2RjBTNXRLTzg?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -972,7 +972,7 @@
       "summary": "🌾 Biomass demand is creating new opportunities across India. NTPC has invited biomass pellet procurement bids across Chhattisgarh, Odisha, Madhya Pradesh, Maharashtra and Jharkhand supporting cleaner energy generation and greater biomass utilizati LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJ3cTVaSmh6TVZVM1BUMkFlMmV0U1JONVdhN0RBb0h5VWJQZHRhUDIxOURQcjZySW9Ub0FhVEw4TDJ5Ymo4MkU4UEM0eWtkQmhsOU1BTUdWYUNQVGdUc0w2OUZfZ2Z4Z18tZlNiZURpYUl6cENrUC1yTXVtdWhteGxXVEZZbkNZRW9CV2VYamt3LXJIR2JBMDBFWk5nbUlYeEUyVmdjemNoWFRDaWVWMDJVdWJpVnhvcFkwdUxPTG9OeVZ3cXE0djBn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1852,7 +1852,7 @@
       "publishedAt": "2024-08-22T07:00:00.000Z",
       "discoveredAt": "2026-12-13T19:27:58.844Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6950ab9713a",
@@ -3126,6 +3126,23 @@
       "discoveredAt": "2026-11-24T00:17:54.631Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "7a31b59112f",
+      "title": "NTPC's Solapur project will purchase bamboo biomass to mix with coal for power generation - Press Information Bureau",
+      "summary": "NTPC's Solapur project will purchase bamboo biomass to mix with coal for power generation Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYjJlQTZyTG00ZEkzTGRkWFB4ZzJJYkwxZVBQZlhHa1liU25ac0NYRmhoQVZJamFyeWVJbjcxZjRKcmFfVFdGTjBBNDZ2dURzc3RXLV9EWEcyTlc0RTdPcWc0bXpLcDMt?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "purchase",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 73,
+      "publishedAt": "2025-01-06T08:00:00.000Z",
+      "discoveredAt": "2026-12-14T08:43:45.807Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "2daf859217a",
@@ -4460,7 +4477,7 @@
       "publishedAt": "2026-07-14T07:00:00.000Z",
       "discoveredAt": "2026-12-13T19:27:59.237Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "759e6416167",
@@ -5636,7 +5653,7 @@
       "publishedAt": "2021-10-31T07:00:00.000Z",
       "discoveredAt": "2026-12-13T19:27:58.054Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "23f6df59228",
@@ -5852,6 +5869,21 @@
       "discoveredAt": "2026-12-10T11:31:14.660Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "6d1077f6247",
+      "title": "Industry Insight: Laboratory Results vs. Delivered Pellet Quality Do laboratory test results always match the quality of wood pellets received by customers? Not necessarily. Some variation between factory testing and destination inspection is normal, especially f - LinkedIn",
+      "summary": "Industry Insight: Laboratory Results vs. Delivered Pellet Quality Do laboratory test results always match the quality of wood pellets received by customers? Not necessarily. Some variation between factory testing and destination inspection is normal, especially f LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWxWbkF5cElrSkJQTF9tRW9jRXU4M2FRTXpQYmEtNlF6OUxWZUMxcm0wSXlhbEYwRTBjSFVTTnFoLVRraHc3cmEwdm5DVzdmNjZ2cXV5TENiSS03TE1ocjVjbHN5cGwwakNVMmF6ZXZpYjNFMkF4a1BVTXdmSGRGaGJ5eGd1ZU9EZlRCdzZyMmdHOTJCb0M5OGFyUVNiTVA3RFdwQ2xqLTJXRldhdnpBc3hBTi0zUXo5VXI4ZGhVVnRhUQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-08T02:54:58.000Z",
+      "discoveredAt": "2026-12-14T08:43:45.750Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "6a588a8a186",
@@ -7831,7 +7863,7 @@
       "publishedAt": "2026-09-08T07:00:00.000Z",
       "discoveredAt": "2026-12-13T19:27:58.843Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5eea6938236",
@@ -8012,36 +8044,6 @@
       "score": 70,
       "publishedAt": "2026-09-01T07:00:00.000Z",
       "discoveredAt": "2026-09-22T23:47:15.294Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "46e29c47238",
-      "title": "Top 10 Biomass Boiler Manufacturers in India: 1. Thermax Ltd. 2. Isgec Heavy Engineering Ltd. 3. Cheema Boilers Ltd. 4. TKIL Industries Pvt. Ltd. 5. Uttamenergy Ltd. 6. Industrial Boilers Ltd. 7. Walchandnagar Industries Ltd. 8. Rakhoh Industries Pvt. Ltd. 9. Sit - LinkedIn",
-      "summary": "Top 10 Biomass Boiler Manufacturers in India: 1. Thermax Ltd. 2. Isgec Heavy Engineering Ltd. 3. Cheema Boilers Ltd. 4. TKIL Industries Pvt. Ltd. 5. Uttamenergy Ltd. 6. Industrial Boilers Ltd. 7. Walchandnagar Industries Ltd. 8. Rakhoh Industries Pvt. Ltd. 9. Sit LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUlvcFFuRGF2ekVVMkZqOEpzQTUyTUFaQWN5M25zdnE0Ym1tWFpvV3U3UFBLa2tkak1zTm5ueDVYMzRYSm1sbHBtZWJQNDBsLXA0d3ZiMzR0Z20xRm9Ca1VJaDZKT01zY3hzRHlNMFRUUFBpX25VUWpjSlBKcDRGWlh0ck9sOUdGQ0NBUW9FTHM3QXh4dGo2U19uQ1VGTDk2YktJZmpzSEtCekZvQnlQMHZBR3NOdTQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-27T07:00:00.000Z",
-      "discoveredAt": "2026-09-20T00:54:13.740Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "32fcb4e623c",
-      "title": "Top 10 Biomass Boiler Manufacturers in India: 1. Thermax Ltd. 2. Isgec Heavy Engineering Ltd. 3. Cheema Boilers Ltd. 4. TKIL Industries Pvt. Ltd. 5. Uttamenergy Ltd. 6. Industrial Boilers Ltd. 7. Walchandnagar Industries Ltd. 8. Rakhoh Industries Pvt. Ltd. 9. Sit - linkedin.com",
-      "summary": "Top 10 Biomass Boiler Manufacturers in India: 1. Thermax Ltd. 2. Isgec Heavy Engineering Ltd. 3. Cheema Boilers Ltd. 4. TKIL Industries Pvt. Ltd. 5. Uttamenergy Ltd. 6. Industrial Boilers Ltd. 7. Walchandnagar Industries Ltd. 8. Rakhoh Industries Pvt. Ltd. 9. Sit linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUlvcFFuRGF2ekVVMkZqOEpzQTUyTUFaQWN5M25zdnE0Ym1tWFpvV3U3UFBLa2tkak1zTm5ueDVYMzRYSm1sbHBtZWJQNDBsLXA0d3ZiMzR0Z20xRm9Ca1VJaDZKT01zY3hzRHlNMFRUUFBpX25VUWpjSlBKcDRGWlh0ck9sOUdGQ0NBUW9FTHM3QXh4dGo2U19uQ1VGTDk2YktJZmpzSEtCekZvQnlQMHZBR3NOdTQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-08-27T07:00:00.000Z",
-      "discoveredAt": "2026-09-20T23:11:30.714Z",
       "channel": "linkedin",
       "isNew": false
     }
