@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-14T08:44:09.558Z",
-  "crawlDurationMs": 25046,
+  "updatedAt": "2026-12-15T06:30:42.053Z",
+  "crawlDurationMs": 10897,
   "stats": {
     "total": 500,
-    "tenders": 191,
+    "tenders": 192,
     "purchase": 129,
-    "news": 180,
+    "news": 179,
     "portals": 98,
     "linkedin": 356,
-    "newThisCrawl": 73,
-    "withCompany": 149
+    "newThisCrawl": 51,
+    "withCompany": 148
   },
   "sources": [
     {
@@ -24,7 +24,7 @@
       "label": "PSPCL tenders",
       "query": null,
       "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "error": "fetch failed"
     },
     {
       "ok": true,
@@ -79,14 +79,14 @@
       "ok": true,
       "label": "Google · live NITs",
       "query": "(\"biomass pellet\" OR \"agro residue based pellet\" OR \"torrefied biomass\") (NIT OR \"Notice Inviting Tender\" OR \"e-Tender\" OR \"GeM bid\" OR EOI) India -market -forecast -\"market size\"",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 23,
       "error": null
     },
     {
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 47,
+      "count": 16,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 36,
+      "count": 23,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 60,
+      "count": 46,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -938,7 +938,7 @@
       "summary": "Upcoming Big Opportunity for the Biomass Pellet Industry 🌱🔥 The biomass pellet sector in India is entering an important growth phase. Large biomass pellet procurement tenders are expected from NTPC and various State Power Plants, creating significant op LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTEdqc25DeHNYYUVSaHY4eDdSY245bFlUUXdOVjhKamQ5M1V2ZXFia01sTWhQNE9fZU9vcUo3TkF0MS1PRXlaaVdUR1h3OXE4WjVhV1VHOEdGYjZ1OHcwRGZHM0pfRnBJS1ZBY1dfc3JHblgxcUlJOU1hcVpHS0Z1cUlqcVVxY3doaERYMWN3cGUyWFZac0paYzlTZURIbzdVN3RlY1Z0UU90dTVvb1oyMXRmUUxLOVZ2RjBTNXRLTzg?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -2008,6 +2008,21 @@
       "discoveredAt": "2026-10-01T07:47:21.658Z",
       "channel": "news",
       "isNew": false
+    },
+    {
+      "id": "58693c7311b",
+      "title": "Faradillah Raynita Yusuf - Lecturer | Dr student | Sustainability, Biomass, & Bioenergy Specialist - LinkedIn",
+      "summary": "Faradillah Raynita Yusuf - Lecturer | Dr student | Sustainability, Biomass, & Bioenergy Specialist LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rRng1c05LUHRTM09LclRLbk9Od3VpMDZYMDFaeWVvV2l1MXBkWmJRVi1KUTdHWXU0V212RE10UFBiT0lGNTd5ZElsRVh5eHRwTGdUenZjNmRxejZfRGc?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 90,
+      "publishedAt": "2022-10-13T09:59:53.000Z",
+      "discoveredAt": "2026-12-15T06:30:33.849Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "11c870db16d",
@@ -3142,7 +3157,7 @@
       "publishedAt": "2025-01-06T08:00:00.000Z",
       "discoveredAt": "2026-12-14T08:43:45.807Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2daf859217a",
@@ -5839,6 +5854,36 @@
       "isNew": false
     },
     {
+      "id": "2e91e4bb171",
+      "title": "Market Trends in the Woody Biomass Fuel Industry: Current Size, Share and Forecast with a 5.4% CAGR from 2026 to 2033 - LinkedIn",
+      "summary": "Market Trends in the Woody Biomass Fuel Industry: Current Size, Share and Forecast with a 5.4% CAGR from 2026 to 2033 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUFBa3B3SmtnTTl2dkF2LW90RVRrTDNmaE9tTTk4Q1N5Y3dlcWlDUkljU3haTXBBZWZHelhwQk1WcTAtMGxyNXRjZEk3VVdmc1FxVlJ3MGJGLTBXOFBrTlNsS0tGX0VXRkpvS2xPYjlKdWtNempjdmltb2hLTlVyYUNlcjMwZ2F4WEpuNVpoaw?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-13T14:00:58.000Z",
+      "discoveredAt": "2026-12-15T06:30:33.849Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
+      "id": "703f1312161",
+      "title": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages - LinkedIn",
+      "summary": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGx1NWNTRkg3RmxvWW12MmxzaXN3T0NMYm5CZ0NqVzF2eVNMVjRuX1JIcGR2VlNVQWFVN2lVY0R6elRELWctang5aWo3TXgweGVZZ1FIRElmUTVwUURlZFZpVjdRY1hGeGpMTTQ5N1dUdTN5U2ZJdWdWRWRNNUxIdXlXSkRFRjJWajNkSzhueHVldTRRZU44UHhSckI4eFdRenhHdFE5RUc?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-12T08:46:47.000Z",
+      "discoveredAt": "2026-12-15T06:30:32.912Z",
+      "channel": "linkedin",
+      "isNew": false
+    },
+    {
       "id": "6d351d4917f",
       "title": "Strong Growth Anticipated in the Global Biomass Pellet Burners Market With a 4.6% CAGR Disruptions in Forecated trends from 2026 - 2033 - LinkedIn",
       "summary": "Strong Growth Anticipated in the Global Biomass Pellet Burners Market With a 4.6% CAGR Disruptions in Forecated trends from 2026 - 2033 LinkedIn",
@@ -5852,6 +5897,21 @@
       "discoveredAt": "2026-12-11T04:42:41.990Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "5ba1a48c176",
+      "title": "Navigating the Biomass Briquette Fuel Market: Expert Analysis and Market Forecast for period from 2026 to 2033 - LinkedIn",
+      "summary": "Navigating the Biomass Briquette Fuel Market: Expert Analysis and Market Forecast for period from 2026 to 2033 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2FUWVp0dDRrZlBzalhkbnZpTXVwTVZLMDgxWi1MX1RYc1phaV85aGE2czBaRmNlMHo5TXBPUGIyM2ZQOVRIS243d1R5aW05Tmx2MVEzRmpQcGhzd1hKSmFiU2hGclo3T0hmZXhzZFdEbE1OU0xLVnFMLW94SHNMUmN5UGhmaUhqZmNGdUg1RWFVbFhLYWhTTA?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-09T22:00:22.000Z",
+      "discoveredAt": "2026-12-15T06:30:33.849Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "57c51bed25e",
@@ -5883,7 +5943,7 @@
       "publishedAt": "2026-12-08T02:54:58.000Z",
       "discoveredAt": "2026-12-14T08:43:45.750Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6a588a8a186",
@@ -6454,6 +6514,21 @@
       "discoveredAt": "2026-10-12T19:17:14.971Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "7cfda52123e",
+      "title": "🌱 BIO-SHEARING MACHINE: A CRITICAL STEP IN RAW MATERIAL PRETREATMENT FOR CBG PLANTS Efficient CBG production starts with how you prepare your biomass. Paddy straw, Napier grass and other fibrous agricultural residues contain complex - LinkedIn",
+      "summary": "🌱 BIO-SHEARING MACHINE: A CRITICAL STEP IN RAW MATERIAL PRETREATMENT FOR CBG PLANTS Efficient CBG production starts with how you prepare your biomass. Paddy straw, Napier grass and other fibrous agricultural residues contain complex LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzI5WHZoQkFoRWY5OWx2RUlyZ291WTd4YVJtVTExM0xValhXdVRVeVY3QmI1YTNBNjM3SGFsX0pWVXpocDROVVZJSmJEdVNMOVFLRklpT2g5aW81WjZxSE9YclZxdmQ3WnlmaUtpUXBUbVdtckRFeVA1dW1GSFVQVTBEQzc5eGt2UHo3MzBZbkloWjhhNzNoNHk0NkZkSWVkbHJ1ZmZWNjZBbW9WZy1RdGhkakI5ZzFLbnlsRFltTWZTV3g4N1NxOFBYdmZfZW1jSEE?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-10-10T07:00:00.000Z",
+      "discoveredAt": "2026-12-15T06:30:32.912Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "667cb344182",
@@ -7967,83 +8042,6 @@
       "score": 70,
       "publishedAt": "2026-09-03T07:00:00.000Z",
       "discoveredAt": "2026-09-19T20:24:35.268Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "251ea3c4250",
-      "title": "TORREFIED vs NON-TORREFIED BIOMASS PELLETS Not all biomass pellets offer the same fuel performance. Non-torrefied pellets are produced from conventional biomass materials, while torrefied pellets undergo controlled thermal treatment to improve th - linkedin.com",
-      "summary": "TORREFIED vs NON-TORREFIED BIOMASS PELLETS Not all biomass pellets offer the same fuel performance. Non-torrefied pellets are produced from conventional biomass materials, while torrefied pellets undergo controlled thermal treatment to improve th linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOclB1bDJlOUJ3V1JSZ1RkQXRUUHZMU2tUdzZ2NHRXdmpGX0V2REZFcXFBanZVRDNDSWx1UXR4aTFnMmQxVHIzUlFLbFVvUFlyVERIdkRMMjFYX0VyNDFlS1ExZk9aRlFuRkkySlYyd0YzclBrUThybzFPbThoaEhIMk5LWTRlOUhFUEluQW1yRTg5WHllX3BNYWh5ZzBtUXVYazhsSW16bGpKdi01Y010M01hX3VPTEt2NlduN3I5elFGUF9rOEdFZmh0TVA3Tk1WckhN?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-03T07:00:00.000Z",
-      "discoveredAt": "2026-09-20T23:11:30.716Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1b62555423e",
-      "title": "Xinli Boiler Knowledge Tips -Why are More Enterprises Choosing Biomass Boilers?Why can It Reduce Costs, Increase Efficiency, Save Energy and Reduce Emissions? 🌿 Low‑carbon & eco‑friendly: Biomass fuels create natural carbon cycles with lower pollut - LinkedIn",
-      "summary": "Xinli Boiler Knowledge Tips -Why are More Enterprises Choosing Biomass Boilers?Why can It Reduce Costs, Increase Efficiency, Save Energy and Reduce Emissions? 🌿 Low‑carbon & eco‑friendly: Biomass fuels create natural carbon cycles with lower pollut LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN040ZTh1NWJoUEgydXBLZENnM280Z3p4YjRtRG1OdFRrNFBPRWVmQ0k3ZVd4U3N2eWc2cHl5Y1lySmNXZGlEVHQ0SVhMVXRIQk1RbmdPU1dkV19EMTR2b1gtTFlGVXV6enR6U3FUNHFsckZJN0JMbUl6dVB1Y1ZVNjhHdEFmVVdOQjVCVmdWY1JSVTdRb0FrRVhqdmNPVHVKM2JNOXFmZk5GUnd6UXlZdVIwVldtSV9CZzRuMG52MlB4b1YyZHc?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-03T07:00:00.000Z",
-      "discoveredAt": "2026-09-21T19:58:53.445Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0c430b7824c",
-      "title": "Turning biomass into value with Hobersal pyrolysis technology. 🌱🔥 At Hobersal, we design and manufacture tube and retort-type furnaces for biomass pyrolysis and biochar production, providing thermal solutions from laboratory research to pilot plant and ind - LinkedIn",
-      "summary": "Turning biomass into value with Hobersal pyrolysis technology. 🌱🔥 At Hobersal, we design and manufacture tube and retort-type furnaces for biomass pyrolysis and biochar production, providing thermal solutions from laboratory research to pilot plant and ind LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3FLQkJaTFhPZFhHM2llNnBoaFNWSGNlNHNGMnlTeUdGb0hYSFh2V1BGdUpZVDVPTmp5dGFmZ3BSajRRY2JlV0RBN05KYlM2Q0tWcFVicFdIeWl0VmppVHd3cHZvOVhsV3lNZEJLYVJqemUybnRzaXUzcjVRT1doUkZuckZLR3hUcW9zVXlvd3p6VTFhLW5QV3IwRi1zUVkwYTZTcFhHdUVZZktvN2RQTXM1Wmh0WlVTWEF0UkFpQnJqb1RDNERoN1lB?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-02T07:00:00.000Z",
-      "discoveredAt": "2026-09-21T15:03:54.169Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "58859adb250",
-      "title": "Turning biomass into value with Hobersal pyrolysis technology. 🌱🔥 At Hobersal, we design and manufacture tube and retort-type furnaces for biomass pyrolysis and biochar production, providing thermal solutions from laboratory research to pilot plant and ind - linkedin.com",
-      "summary": "Turning biomass into value with Hobersal pyrolysis technology. 🌱🔥 At Hobersal, we design and manufacture tube and retort-type furnaces for biomass pyrolysis and biochar production, providing thermal solutions from laboratory research to pilot plant and ind linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3FLQkJaTFhPZFhHM2llNnBoaFNWSGNlNHNGMnlTeUdGb0hYSFh2V1BGdUpZVDVPTmp5dGFmZ3BSajRRY2JlV0RBN05KYlM2Q0tWcFVicFdIeWl0VmppVHd3cHZvOVhsV3lNZEJLYVJqemUybnRzaXUzcjVRT1doUkZuckZLR3hUcW9zVXlvd3p6VTFhLW5QV3IwRi1zUVkwYTZTcFhHdUVZZktvN2RQTXM1Wmh0WlVTWEF0UkFpQnJqb1RDNERoN1lB?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-02T07:00:00.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.653Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2ae3deb9224",
-      "title": "#New_on_Conil : Biomass Steam Generation — Gujarat Ambuja Exports This project installs a 30 TPH biomass-based boiler at Gujarat Ambuja Exports' starch manufacturing facility in Sitarganj, Uttarakhand, replacing conventional coal-fired steam generation - LinkedIn",
-      "summary": "#New_on_Conil : Biomass Steam Generation — Gujarat Ambuja Exports This project installs a 30 TPH biomass-based boiler at Gujarat Ambuja Exports' starch manufacturing facility in Sitarganj, Uttarakhand, replacing conventional coal-fired steam generation LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblcyMXFoN0lYdVBUSlR4UHowWmoza2FjNDIxdk9zd19TTURlY3dWUGsxc2VMSkdVb0N5TTFyc0FucEhaZlVmX3RRanVZdWhaSE02by0yTDBYN0ZRZjAtX0thNnNPbTNpQ1JVdnpleTdfaGZWN1kyYU9SdUhodDFuRUh5RVJQZGltNm93TGs1eks4a2RMOEpHUFRrVGpFcFJqMGxhdS1OWF9JSkI5VUQ0TQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [
-        "Ambuja"
-      ],
-      "score": 70,
-      "publishedAt": "2026-09-01T07:00:00.000Z",
-      "discoveredAt": "2026-09-22T23:47:15.294Z",
       "channel": "linkedin",
       "isNew": false
     }
