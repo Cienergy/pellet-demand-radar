@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T06:30:42.053Z",
-  "crawlDurationMs": 10897,
+  "updatedAt": "2026-12-16T02:37:13.626Z",
+  "crawlDurationMs": 25057,
   "stats": {
     "total": 500,
     "tenders": 192,
-    "purchase": 129,
-    "news": 179,
+    "purchase": 130,
+    "news": 178,
     "portals": 98,
     "linkedin": 356,
-    "newThisCrawl": 51,
+    "newThisCrawl": 41,
     "withCompany": 148
   },
   "sources": [
@@ -24,7 +24,7 @@
       "label": "PSPCL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -48,11 +48,11 @@
       "error": "fetch failed"
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "Tata Power tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 16,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 23,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 46,
+      "count": 42,
       "error": null
     },
     {
@@ -156,14 +156,14 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
@@ -2022,7 +2022,7 @@
       "publishedAt": "2022-10-13T09:59:53.000Z",
       "discoveredAt": "2026-12-15T06:30:33.849Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "11c870db16d",
@@ -4161,6 +4161,21 @@
       "isNew": false
     },
     {
+      "id": "28f6a8c4154",
+      "title": "Mohd Atif Khan - Manufacturer & Global Supplier of Biomass Briquettes and Pellets | Renewable Energy | Industrial Boiler Fuel | India|Global Markets - LinkedIn India",
+      "summary": "Mohd Atif Khan - Manufacturer & Global Supplier of Biomass Briquettes and Pellets | Renewable Energy | Industrial Boiler Fuel | India|Global Markets LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdXR5b0lDNVgxcnJlUTVic1drSjk1MjBXYVMxamt5WWFsYTBUNi1ZSUdJeUxCbXNvWVVsdTNwclNQSm5LVzF0MUN1TGVrekN4d0JaOHR4ekR0LVFWLVRR?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [],
+      "score": 73,
+      "publishedAt": "2026-12-06T07:22:29.000Z",
+      "discoveredAt": "2026-12-16T02:36:50.766Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "5ab4fb14144",
       "title": "Straw Pellets Market Overview: Technology, Applications and Demand - LinkedIn",
       "summary": "Straw Pellets Market Overview: Technology, Applications and Demand LinkedIn",
@@ -5866,7 +5881,7 @@
       "publishedAt": "2026-12-13T14:00:58.000Z",
       "discoveredAt": "2026-12-15T06:30:33.849Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "703f1312161",
@@ -5911,7 +5926,7 @@
       "publishedAt": "2026-12-09T22:00:22.000Z",
       "discoveredAt": "2026-12-15T06:30:33.849Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "57c51bed25e",
@@ -6528,7 +6543,7 @@
       "publishedAt": "2026-10-10T07:00:00.000Z",
       "discoveredAt": "2026-12-15T06:30:32.912Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "667cb344182",
@@ -8027,21 +8042,6 @@
       "score": 70,
       "publishedAt": "2026-09-05T10:14:55.000Z",
       "discoveredAt": "2026-09-19T15:47:31.356Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "03d5719724c",
-      "title": "TORREFIED vs NON-TORREFIED BIOMASS PELLETS Not all biomass pellets offer the same fuel performance. Non-torrefied pellets are produced from conventional biomass materials, while torrefied pellets undergo controlled thermal treatment to improve th - LinkedIn",
-      "summary": "TORREFIED vs NON-TORREFIED BIOMASS PELLETS Not all biomass pellets offer the same fuel performance. Non-torrefied pellets are produced from conventional biomass materials, while torrefied pellets undergo controlled thermal treatment to improve th LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOclB1bDJlOUJ3V1JSZ1RkQXRUUHZMU2tUdzZ2NHRXdmpGX0V2REZFcXFBanZVRDNDSWx1UXR4aTFnMmQxVHIzUlFLbFVvUFlyVERIdkRMMjFYX0VyNDFlS1ExZk9aRlFuRkkySlYyd0YzclBrUThybzFPbThoaEhIMk5LWTRlOUhFUEluQW1yRTg5WHllX3BNYWh5ZzBtUXVYazhsSW16bGpKdi01Y010M01hX3VPTEt2NlduN3I5elFGUF9rOEdFZmh0TVA3Tk1WckhN?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-03T07:00:00.000Z",
-      "discoveredAt": "2026-09-19T20:24:35.268Z",
       "channel": "linkedin",
       "isNew": false
     }
