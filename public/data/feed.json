@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T02:37:13.626Z",
-  "crawlDurationMs": 25057,
+  "updatedAt": "2026-12-16T14:13:07.717Z",
+  "crawlDurationMs": 25042,
   "stats": {
     "total": 500,
     "tenders": 192,
-    "purchase": 130,
-    "news": 178,
+    "purchase": 131,
+    "news": 177,
     "portals": 98,
-    "linkedin": 356,
-    "newThisCrawl": 41,
+    "linkedin": 355,
+    "newThisCrawl": 39,
     "withCompany": 148
   },
   "sources": [
@@ -48,11 +48,11 @@
       "error": "fetch failed"
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Tata Power tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 14,
+      "count": 12,
       "error": null
     },
     {
@@ -142,14 +142,14 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 42,
+      "count": 40,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -4173,7 +4173,7 @@
       "publishedAt": "2026-12-06T07:22:29.000Z",
       "discoveredAt": "2026-12-16T02:36:50.766Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5ab4fb14144",
@@ -5270,6 +5270,22 @@
       "publishedAt": "2025-10-16T07:00:00.000Z",
       "discoveredAt": "2026-09-19T05:52:05.673Z",
       "isNew": false
+    },
+    {
+      "id": "ae5cfd84aca5b4d4",
+      "title": "Power ministry sets new benchmark for biomass pellet pricing in NCR to foster co-firing in power plants - ET EnergyWorld",
+      "summary": "Power ministry sets new benchmark for biomass pellet pricing in NCR to foster co-firing in power plants ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY250N1NBT1NvRTYtSTdfTjZ6ZGJjcUUwTWUta0hrWFpxbzBmXzFSWGVYWTRzN2FZaWdFN3BvVFl5RVQ4U3ZoajlFTHJOS2NmMC13TU1QMzF2TGxCdWlTak5INklWLWZzRnFRUzBIQnU0NWwwN2pzNmRxYzZ0NXJwY2duSUJjTlJYTk5zbHFhclZMcDNSQW0zQUlxNzdITlhpaGxxRVBGR1BTYXVoekpYWUpzNTJSM1FnUjZqd0FKRFF3bEp2d1hSdHhWSndqX3Y4THZNSDV2Rlp2cXBXcnphLWc0RnBlZHFpSUFieUl0dXZVYXUzTjNEVkhucXAzdVpCdFHSAYcCQVVfeXFMTmNqTkxVUGZ6TnY2Z0dRU2xoOFoydzg2b2tJaGZiNXlsZWdXemZkSHVtdVVLTGJTUlpzZVpjSUpZaThUNU4zVDB5eC1rYUIzMjM2TE1Hbm5zdEo5OTdzZXhvUEJiU25HRU5tcnFlUjZqbTdlQzNmU2lneFhfM05YWm5uM0ZBZVhGVks2SEtrSjcyclRtM1k2dUMteHVyX2FtRkE2QmtaTDZkaTQwcWtmdS1lcUVLU1hNbG1HaWhxbW5ianpIal9tZ2I3MWozdXpJUVRoLUpjZmNzbUk1d3NNVVlDcnYzcTZQdWxSWUhQdXNleS13bW14eUpmS3lKS2RkSllFZHAtM2M?oc=5",
+      "source": "google_news",
+      "sourceLabel": "Pellet NITs IN",
+      "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
+      "type": "purchase",
+      "companies": [],
+      "score": 53,
+      "publishedAt": "2024-10-04T07:00:00.000Z",
+      "discoveredAt": "2026-12-16T14:12:43.012Z",
+      "channel": "news",
+      "isNew": true
     },
     {
       "id": "44a0baacb7be3168",
@@ -8027,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-05T10:14:55.000Z",
       "discoveredAt": "2026-09-19T06:10:28.816Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "4ec7338e239",
-      "title": "Namibia's Biomass Economy The Encroachment Challenge The spread of indigenous woody plants has affected approximately 45 million hectares, constituting over 60% of Namibia's savanna rangelands. While this bush encroachment degrades rangeland p - linkedin.com",
-      "summary": "Namibia's Biomass Economy The Encroachment Challenge The spread of indigenous woody plants has affected approximately 45 million hectares, constituting over 60% of Namibia's savanna rangelands. While this bush encroachment degrades rangeland p linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWtUa2hTeGNnWGs5ZXBRTkJwbTZaTk1sV19YVXFrLWNiVWpGOEhBUFhvNl8tRHZOWklrTkdpVVRLSjNIR0NfX1ZaM24tMDhDZjZ4eFk5MG92UG5EWlotcHY1dzZYdFBidEN5aEhhcTRYajhpdHBpZVVRZEMyZkZub25HWGtGT1RBMkZFekRYSkVfbUFGRnBzX1VtbG5lTmRxOVE0Y004OHRYeVRjdHZGWjRmS1pueHNCUFhYWG5KMXNkamhC?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-05T10:14:55.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.356Z",
       "channel": "linkedin",
       "isNew": false
     }
