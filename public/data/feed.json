@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T09:38:57.731Z",
-  "crawlDurationMs": 25046,
+  "updatedAt": "2026-12-17T16:29:13.247Z",
+  "crawlDurationMs": 25066,
   "stats": {
     "total": 500,
     "tenders": 193,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 23,
+      "count": 22,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 40,
+      "count": 42,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -7747,6 +7747,21 @@
       "isNew": false
     },
     {
+      "id": "08b919df263",
+      "title": "Biomass pellet quality starts with raw-material selection. GCV, moisture, ash, density and pelletizing behaviour directly influence process performance and fuel quality. Engineering decisions should be based on measured data—not assumptions. Deep Energy - LinkedIn",
+      "summary": "Biomass pellet quality starts with raw-material selection. GCV, moisture, ash, density and pelletizing behaviour directly influence process performance and fuel quality. Engineering decisions should be based on measured data—not assumptions. Deep Energy LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEtwTUdPczFrZTN6RUE0bjdtYXJVeGUwRl9ocHN6clN4ZEswYTVMLWh4cWpBb1AwSHM4TzI4QUliVllrd0Mxc3I3WDA4SENXR0dXb3p5QXh0d0k2OGdTQ095el9KdEpkVk9zN0VLUEJLNEFGX3E3WFkwTU90YVVOQTFiTUYzRzRxVHNwRHoxS2hqNWVnM09NUTNlSnB0aEdDbWJTSFp5QzF2aVVFdzMyTTJLdS1seVUxVDVhMU9IMDVXR1FxSUFvYmI4ajFvVHI4VXdxQkJ6LWhfeURUV0dj?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-09-13T07:00:00.000Z",
+      "discoveredAt": "2026-12-17T16:28:50.632Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "46e3ca24230",
       "title": "🌱 BIOMASS IS NOT WASTE — IT IS THE RAW MATERIAL OF THE GREEN ENERGY REVOLUTION For decades, millions of tonnes of agricultural residues such as Paddy Straw, Rice Husk, Mustard Stalk, Cotton Stalk, Soybean Husk, Sugarcane Trash, Napie - LinkedIn",
       "summary": "🌱 BIOMASS IS NOT WASTE — IT IS THE RAW MATERIAL OF THE GREEN ENERGY REVOLUTION For decades, millions of tonnes of agricultural residues such as Paddy Straw, Rice Husk, Mustard Stalk, Cotton Stalk, Soybean Husk, Sugarcane Trash, Napie LinkedIn",
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-07T07:00:00.000Z",
       "discoveredAt": "2026-09-20T23:11:30.715Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "70c9b169236",
-      "title": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer - LinkedIn",
-      "summary": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnotV2dXOTlqdy1UR1VPbFJ3QmZmVy1CTVZCOVdrOWhNTllPZXdJYzZIZFNZNUlCSlZvYmpHRjBvN0ExYnRHSTVhSERHckJEb1dnWklsbzhVM3UtQlJVZ01ITFBVS3R6a0NPYV9jVC1EWGhXUkUwOUpJV0o4Z0ZxaURFWktYV01uaTFoLUhFZi1fcnhGYjJEdU12anJmSmpWZy1KRXpRZU1TOHhBblk0TU5tV3JWcG8?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-06T07:00:00.000Z",
-      "discoveredAt": "2026-09-20T00:54:13.746Z",
       "channel": "linkedin",
       "isNew": false
     }
