@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T02:46:16.892Z",
-  "crawlDurationMs": 25044,
+  "updatedAt": "2026-12-17T09:38:57.731Z",
+  "crawlDurationMs": 25046,
   "stats": {
     "total": 500,
-    "tenders": 192,
+    "tenders": 193,
     "purchase": 132,
-    "news": 176,
+    "news": 175,
     "portals": 98,
     "linkedin": 355,
     "newThisCrawl": 41,
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 39,
+      "count": 40,
       "error": null
     },
     {
@@ -2807,7 +2807,7 @@
       "summary": "NTPC Issues Major Tender for Agro-Residue Biomass Pellets in Chhattisgarh, Odisha, Maharashtra, Madhya Pradesh & Jharkhand LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkRCenN6ZFppQlliRE1Hb3NDUXdfa1dtNmhJcUJ3dEI0YnQ2dHB4Q0JrYjNxck04ckRRSm5KZVlQaXB4ekhqdmJnclo5NzVUd0dJVklnZzBtTjItUE1CRlZoUlYxWmhOc3lmSUUyM0dONGJvN0hEUm5KVXFlRE5fUFZCdjlaQ25DdUE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -2824,7 +2824,7 @@
       "summary": "KPCL Invites Tender for 3.6 Lakh MT Biomass Pellet Supply for Thermal Power Stations LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHg0eVMzcUxQd1lhQkdNNmJVVlFxRHdIOXg4X2c0U3hTWHdpYTdMckllQklyY0tBUkRnQko2a3BpbGxOaVJLS1U3U2Z0bHBPb0dheVRnMnRVbnowaVVyaEozYmtYUk9aVW41WGdRUnhmdlVNVEw1YnFrZV8tLUZpb1Z3WG1zLURCUkE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "KPCL"
@@ -3026,6 +3026,21 @@
       "score": 74,
       "publishedAt": "2023-04-24T07:00:00.000Z",
       "discoveredAt": "2026-10-29T21:03:25.114Z",
+      "channel": "linkedin",
+      "isNew": false
+    },
+    {
+      "id": "29fdc167163",
+      "title": "Dr. Arunkumar Chandrasekaran, Ph.D. - Researcher | Bioenergy & Biomass Valorization | Thermochemical Conversion Specialist | Pyrolysis Technology Development | R&D Management | Project Lead - LinkedIn",
+      "summary": "Dr. Arunkumar Chandrasekaran, Ph.D. - Researcher | Bioenergy & Biomass Valorization | Thermochemical Conversion Specialist | Pyrolysis Technology Development | R&D Management | Project Lead LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84Q3VFamkwTEg1NUUtb1BFaUZQcXBHeUVpNkRaSmN4ZjZnWGZ4UlU2ek9CX1lUM1ViQ2otbWZDV2tGcGtJWHA0TzF1NU5LS2Ny?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "tender",
+      "companies": [],
+      "score": 74,
+      "publishedAt": "2022-11-24T15:21:11.000Z",
+      "discoveredAt": "2026-12-17T09:38:34.048Z",
       "channel": "linkedin",
       "isNew": false
     },
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-06T07:00:00.000Z",
       "discoveredAt": "2026-09-20T00:54:13.746Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "67c29db812e",
-      "title": "Lakshay Gupta - Founder & Director @ Lakshay Bio-Fuels | Export | International Trade | Biomass & Green Energy - LinkedIn India",
-      "summary": "Lakshay Gupta - Founder & Director @ Lakshay Bio-Fuels | Export | International Trade | Biomass & Green Energy LinkedIn India",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rN0VXUFRvWkRGWWF3RTJraWhqU2dieVphcGFUZmNwTEp3U1VsSDh2ZDJyam9sUjRVTEJJWmZBYk1RYllZc1pQZ29sX0lEYmYySWRMNEVBcmFMRXdRNXg0?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-05T10:27:09.000Z",
-      "discoveredAt": "2026-10-18T13:32:51.528Z",
       "channel": "linkedin",
       "isNew": false
     }
