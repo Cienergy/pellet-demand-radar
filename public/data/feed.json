@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T22:19:30.005Z",
-  "crawlDurationMs": 25292,
+  "updatedAt": "2026-12-17T02:46:16.892Z",
+  "crawlDurationMs": 25044,
   "stats": {
     "total": 500,
     "tenders": 192,
-    "purchase": 131,
-    "news": 177,
+    "purchase": 132,
+    "news": 176,
     "portals": 98,
     "linkedin": 355,
-    "newThisCrawl": 38,
+    "newThisCrawl": 41,
     "withCompany": 148
   },
   "sources": [
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 14,
+      "count": 15,
       "error": null
     },
     {
@@ -146,11 +146,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 0,
-      "error": "Status code 429"
+      "count": 8,
+      "error": null
     },
     {
       "ok": true,
@@ -3800,6 +3800,21 @@
       "score": 96,
       "publishedAt": "2026-11-26T08:00:00.000Z",
       "discoveredAt": "2026-12-08T23:28:30.154Z",
+      "channel": "linkedin",
+      "isNew": false
+    },
+    {
+      "id": "7e8c9c7e14c",
+      "title": "India's Biomass Pellet Industry: Demand, Opportunities and Supply Challenges - LinkedIn",
+      "summary": "India's Biomass Pellet Industry: Demand, Opportunities and Supply Challenges LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZvb2JNTVcyTWdnX2RidTdUeWtBcUlOX1ZoYk56QVdmb1o3Mkcta1prVGJGdjRRWXB5cFI0Ml9qS09SRkx4Rm42WGh4QVh2a3V1eGZpLVFLMFJuaDFXaHpObkJTSV9xMjI4eXNFWndPVUZlSzhqUGU3M2Frd3IzaFZPM25ZX1hKbS1pYktiSG04Zw?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "purchase",
+      "companies": [],
+      "score": 93,
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "discoveredAt": "2026-12-17T02:45:53.592Z",
       "channel": "linkedin",
       "isNew": false
     },
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-05T10:27:09.000Z",
       "discoveredAt": "2026-10-18T13:32:51.528Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1ffe899f235",
-      "title": "Namibia's Biomass Economy The Encroachment Challenge The spread of indigenous woody plants has affected approximately 45 million hectares, constituting over 60% of Namibia's savanna rangelands. While this bush encroachment degrades rangeland p - LinkedIn",
-      "summary": "Namibia's Biomass Economy The Encroachment Challenge The spread of indigenous woody plants has affected approximately 45 million hectares, constituting over 60% of Namibia's savanna rangelands. While this bush encroachment degrades rangeland p LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWtUa2hTeGNnWGs5ZXBRTkJwbTZaTk1sV19YVXFrLWNiVWpGOEhBUFhvNl8tRHZOWklrTkdpVVRLSjNIR0NfX1ZaM24tMDhDZjZ4eFk5MG92UG5EWlotcHY1dzZYdFBidEN5aEhhcTRYajhpdHBpZVVRZEMyZkZub25HWGtGT1RBMkZFekRYSkVfbUFGRnBzX1VtbG5lTmRxOVE0Y004OHRYeVRjdHZGWjRmS1pueHNCUFhYWG5KMXNkamhC?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-05T10:14:55.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.816Z",
       "channel": "linkedin",
       "isNew": false
     }
