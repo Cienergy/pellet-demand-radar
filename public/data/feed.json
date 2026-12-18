@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T00:27:14.342Z",
-  "crawlDurationMs": 25043,
+  "updatedAt": "2026-12-18T05:52:05.993Z",
+  "crawlDurationMs": 25037,
   "stats": {
     "total": 500,
     "tenders": 193,
@@ -8,7 +8,7 @@
     "news": 175,
     "portals": 98,
     "linkedin": 355,
-    "newThisCrawl": 42,
+    "newThisCrawl": 41,
     "withCompany": 148
   },
   "sources": [
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -142,28 +142,28 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 41,
+      "count": 40,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 14,
+      "count": 12,
       "error": null
     },
     {
@@ -1513,7 +1513,7 @@
       "summary": "Biomass Pellets: From Opportunity to Execution for MSMEs LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG1fcGJvTUktOU1XWEU3a2lWN0dSeUdNbVFjOElUWVlFQ3JhZjZDQVBlZ1I4aUhsajVnV0lCeEdyaEZ3T3FGVW1OamtTWFpKejJlUGtHUzVDdjVsc2djLWh3UWpDaVYtR2syRnV0dGotRVJrYUt2cWtmMXpyazEtWkh6SC1uZE5hY3ltNDd1R25pbDNIZlNkUDgtSEJmSGNzeklF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -6232,6 +6232,21 @@
       "isNew": false
     },
     {
+      "id": "4e798e1414c",
+      "title": "1 TPH vs. 3 TPH Biomass Pellet Plant: What Does It Really Cost to Set Up in India? - LinkedIn",
+      "summary": "1 TPH vs. 3 TPH Biomass Pellet Plant: What Does It Really Cost to Set Up in India? LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHA5QWNnbTFLaC1WSWl5Z0w4UkpXRHJ0YTBscXNMaTM4MnBWNmVYN2pSUmI2Q2NORWtWZjhBUktWalRWVTFLNEVKYlpvUnd6c2Jpc1FuYWg3eE1PWlRNOFJQVWJzVHFlVEhjenJaOFhkdlB6dVpOZXZpMnF0NXhoQzY3ZjlkdTA2cHVwcEJR?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "discoveredAt": "2026-12-18T05:51:42.654Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "0781258a169",
       "title": "North America Wood Pellet Stoves Market Share, Competitive Landscape, and Industry Developments - LinkedIn",
       "summary": "North America Wood Pellet Stoves Market Share, Competitive Landscape, and Industry Developments LinkedIn",
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-07T07:00:00.000Z",
       "discoveredAt": "2026-09-19T20:24:35.266Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2e76c87523a",
-      "title": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer - linkedin.com",
-      "summary": "🌱 Biomass Pellets vs Coal, LPG & Diesel: Which Fuel Is Better for Industries? Industrial fuel selection directly affects production costs, heating efficiency and environmental performance. While coal, LPG and diesel remain widely used, biomass pellets are emer linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeW16ajZuYjNPNnhMVkZfQ0Y0dEt2dHFSemxZWEV6VzNBbzVVekwxaXhCUm91RDlCMTdEU2VUSTlXRUNiUFRVRGJTaGNqZUZBb3M5cTJSZktIWjNNdlItLTc0djFDZExhY3g3LTNiOHpRTzlkMjlEZVZwYm5CNXpvc3ZKb2M4STdxNFAyVHpERDI4M01ub3NCUnVYTWpaTmI0X1lLNVVaZ2RpakRkdFd0LUxDeGFkY3M?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-07T07:00:00.000Z",
-      "discoveredAt": "2026-09-20T23:11:30.715Z",
       "channel": "linkedin",
       "isNew": false
     }
