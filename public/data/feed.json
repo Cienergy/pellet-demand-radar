@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T05:52:05.993Z",
-  "crawlDurationMs": 25037,
+  "updatedAt": "2026-12-18T12:31:41.085Z",
+  "crawlDurationMs": 25063,
   "stats": {
     "total": 500,
     "tenders": 193,
@@ -8,7 +8,7 @@
     "news": 175,
     "portals": 98,
     "linkedin": 355,
-    "newThisCrawl": 41,
+    "newThisCrawl": 25,
     "withCompany": 148
   },
   "sources": [
@@ -128,28 +128,28 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 40,
-      "error": null
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
@@ -174,11 +174,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "GeM / eProcure mentions",
       "query": "(GeM OR eprocure OR \"Central Public Procurement\") (\"biomass pellet\" OR \"agro residue\") (bid OR tender)",
       "count": 0,
-      "error": null
+      "error": "Status code 429"
     }
   ],
   "watchCompanies": [
@@ -1006,7 +1006,7 @@
       "summary": "Vedanta Power invites Expressions of Interest (EOI) from eligible Indian suppliers for the supply of agro-based, non-torrefied and torrefied biomass pellets to its 1200 MW thermal power plant at Vedanta Limited Chhattisgarh Thermal Power Plant (VLCTPP). Th LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWU1bTVZTHd5WndSUzBCcThOMGdMc2FIMjJHN3l4aUdMdHVZMDRWbkpxNk90emZhRU5UV0N0TE5vU3Y0ZEIzWE5ZZUhCS3pOSU5kR25DYnpOcy1iUHlMUUY2TUNTcDhDeDdXRFZDOHpKSkNwRmtBNUJ1V3ZpbEliSW13LWd2TnZoSnpqSkZQTUFuLWI2WjNJTlVLRUxNdzNhMXdyajVFVjVIN2JuSHUtNDRnZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [
         "Vedanta"
@@ -1513,7 +1513,7 @@
       "summary": "Biomass Pellets: From Opportunity to Execution for MSMEs LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG1fcGJvTUktOU1XWEU3a2lWN0dSeUdNbVFjOElUWVlFQ3JhZjZDQVBlZ1I4aUhsajVnV0lCeEdyaEZ3T3FGVW1OamtTWFpKejJlUGtHUzVDdjVsc2djLWh3UWpDaVYtR2syRnV0dGotRVJrYUt2cWtmMXpyazEtWkh6SC1uZE5hY3ltNDd1R25pbDNIZlNkUDgtSEJmSGNzeklF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -3601,7 +3601,7 @@
       "summary": "Satish Upadhyay - Director General, Centre of Sustainability for Pure Earth | Chairperson, Biomass Global Associates Forum IFGE | Hydro Energy | Thermal Power | Bioenergy | Fuel management | Quality Assurance & Audits |Project Management LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NzJQNlVhNTROOG1EUmplUld1c3JTZHk2aC12cDAtYm5NVEZHQ0JnRjZVckVDb1JQUG5pMXZVNmFLNUxPaTNvMVRycjdpMnc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [],
       "score": 74,
@@ -3824,7 +3824,7 @@
       "summary": "India's Biomass Pellet Industry: Demand, Opportunities and Supply Challenges LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZvb2JNTVcyTWdnX2RidTdUeWtBcUlOX1ZoYk56QVdmb1o3Mkcta1prVGJGdjRRWXB5cFI0Ml9qS09SRkx4Rm42WGh4QVh2a3V1eGZpLVFLMFJuaDFXaHpObkJTSV9xMjI4eXNFWndPVUZlSzhqUGU3M2Frd3IzaFZPM25ZX1hKbS1pYktiSG04Zw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "purchase",
       "companies": [],
       "score": 93,
@@ -5935,7 +5935,7 @@
       "summary": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGx1NWNTRkg3RmxvWW12MmxzaXN3T0NMYm5CZ0NqVzF2eVNMVjRuX1JIcGR2VlNVQWFVN2lVY0R6elRELWctang5aWo3TXgweGVZZ1FIRElmUTVwUURlZFZpVjdRY1hGeGpMTTQ5N1dUdTN5U2ZJdWdWRWRNNUxIdXlXSkRFRjJWajNkSzhueHVldTRRZU44UHhSckI4eFdRenhHdFE5RUc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -6244,7 +6244,7 @@
       "publishedAt": "2026-11-04T08:00:00.000Z",
       "discoveredAt": "2026-12-18T05:51:42.654Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0781258a169",
@@ -6567,7 +6567,7 @@
       "summary": "Sagar Agarwal - 𝐂𝐡𝐚𝐢𝐫𝐦𝐚𝐧, Shubhshree Biofuels Energy Ltd. | 𝐂𝐨-𝐅𝐨𝐮𝐧𝐝𝐞𝐫, Trio Renewable Engineering Pvt. Ltd. | Biomass & Renewable Energy LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbFZUZndjRmJtZlRQSEpYMDdQdS0wSm9vWF9sd1R5a0VsOVZlNWJNazM3VnM3YUI3NkprVkZ5TFhfWDA1R0FGZVN1ajJON2tiNGdSejlRaTY0VkJn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "news",
       "companies": [],
       "score": 70,
