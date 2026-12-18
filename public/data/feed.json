@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T17:52:30.380Z",
-  "crawlDurationMs": 25046,
+  "updatedAt": "2026-12-18T21:52:57.048Z",
+  "crawlDurationMs": 25057,
   "stats": {
     "total": 500,
-    "tenders": 196,
+    "tenders": 198,
     "purchase": 132,
-    "news": 172,
-    "portals": 99,
-    "linkedin": 354,
-    "newThisCrawl": 61,
+    "news": 170,
+    "portals": 100,
+    "linkedin": 353,
+    "newThisCrawl": 58,
     "withCompany": 148
   },
   "sources": [
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -227,6 +227,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-18T17:52:06.664Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "57ed198f15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25ab216b274274a2904a3d9f770d6c&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-18T21:52:33.473Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2156,6 +2171,21 @@
       "isNew": false
     },
     {
+      "id": "12396c6310e",
+      "title": "Sunit Singhee - Founder & Consultant | Briquette Manufacturing & Biomass Energy - LinkedIn India",
+      "summary": "Sunit Singhee - Founder & Consultant | Briquette Manufacturing & Biomass Energy LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rVmVSeThfYnc5Vzl0bC1vR29sSjd0NkhXWGI4aXlhU3poa0Q3RkNTenIzcTFrOGk5LW4zbFpsaV9ZVVdYNWlZZDZpenF5ZU96TF9tbmdnZ2JNaXp0ZkE?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 90,
+      "publishedAt": "2015-11-15T17:35:13.000Z",
+      "discoveredAt": "2026-12-18T21:52:34.619Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "0f2ff4dc1a6",
       "title": "Vinay Mishra - Bio-Energy || SCM & BD || Procurement || Biomass supply || Briquettes || Pallets|| Paddy bales || Loose Biomass || Team management || Government Relations|| Sales|| Purchase || MIS || Strategy || CBG Material Sources - LinkedIn India",
       "summary": "Vinay Mishra - Bio-Energy || SCM & BD || Procurement || Biomass supply || Briquettes || Pallets|| Paddy bales || Loose Biomass || Team management || Government Relations|| Sales|| Purchase || MIS || Strategy || CBG Material Sources LinkedIn India",
@@ -2277,7 +2307,7 @@
       "publishedAt": "2026-12-09T14:15:37.000Z",
       "discoveredAt": "2026-12-18T17:52:07.083Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16132d15212",
@@ -3623,7 +3653,7 @@
       "publishedAt": "2015-11-16T21:29:07.000Z",
       "discoveredAt": "2026-12-18T17:52:07.537Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "79fe675e199",
@@ -5972,7 +6002,7 @@
       "publishedAt": "2026-12-17T08:01:17.000Z",
       "discoveredAt": "2026-12-18T17:52:07.923Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2e91e4bb171",
@@ -5995,7 +6025,7 @@
       "summary": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGx1NWNTRkg3RmxvWW12MmxzaXN3T0NMYm5CZ0NqVzF2eVNMVjRuX1JIcGR2VlNVQWFVN2lVY0R6elRELWctang5aWo3TXgweGVZZ1FIRElmUTVwUURlZFZpVjdRY1hGeGpMTTQ5N1dUdTN5U2ZJdWdWRWRNNUxIdXlXSkRFRjJWajNkSzhueHVldTRRZU44UHhSckI4eFdRenhHdFE5RUc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -6003,6 +6033,21 @@
       "discoveredAt": "2026-12-15T06:30:32.912Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "33d22321156",
+      "title": "Akshay Gaurav - Director | Greenual Energy Solutions Pvt. Ltd. | Partner, R.S. Trade Enterprises | Renewable Energy | Biomass Pellets | Coal Logistics - LinkedIn India",
+      "summary": "Akshay Gaurav - Director | Greenual Energy Solutions Pvt. Ltd. | Partner, R.S. Trade Enterprises | Renewable Energy | Biomass Pellets | Coal Logistics LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XTUtQSlZaeU5tdFZUbUNrelhwc1NpMHVyZ1lHT2NUZm56VnVoY3FFbndmSlZJbVlMaFEwc191UHVWSFJPcEZRRWlLOS1ScTNCU1FJR283TXFBUkZ3aUhz?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-10T23:49:07.000Z",
+      "discoveredAt": "2026-12-18T21:52:34.615Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "6d351d4917f",
@@ -6047,7 +6092,7 @@
       "publishedAt": "2026-12-09T10:57:01.000Z",
       "discoveredAt": "2026-12-18T17:52:07.083Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "57c51bed25e",
@@ -6642,7 +6687,7 @@
       "summary": "Sagar Agarwal - 𝐂𝐡𝐚𝐢𝐫𝐦𝐚𝐧, Shubhshree Biofuels Energy Ltd. | 𝐂𝐨-𝐅𝐨𝐮𝐧𝐝𝐞𝐫, Trio Renewable Engineering Pvt. Ltd. | Biomass & Renewable Energy LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbFZUZndjRmJtZlRQSEpYMDdQdS0wSm9vWF9sd1R5a0VsOVZlNWJNazM3VnM3YUI3NkprVkZ5TFhfWDA1R0FGZVN1ajJON2tiNGdSejlRaTY0VkJn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -7998,51 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-09T12:00:41.000Z",
       "discoveredAt": "2026-09-20T00:54:14.753Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "3470f711148",
-      "title": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application - linkedin.com",
-      "summary": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhCaVZhRDh3RmNHLW4wRkIwZ0NPQ0wyZlZEUVJhOGx3SGdWR2NZaGdER1pjR0ZTUDdidnVmdUlMdzhDcUZzVF8ydHJyMlM4WU80c05PSGROTEZOZHVRd2VJMHFuX2w2ZVZxN2lvUVNYYkRGUXFKZi1WUjZiRnItdjFUcUNha1ppSnFsaXRB?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-09T07:16:50.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.355Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1efde75c192",
-      "title": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application - LinkedIn",
-      "summary": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1htOW1QYm5JR3c2S2M4b2QtRHl5MXBRWlUxLW1hQXQyT1hkNnVyT3NSYkVFOE40UmIxSG9PcWRUWUVuS3pDaWJlUmkwNk1ObkQwTms3enkzeWt6cld5Y0tRUTRxNkozdGVlbWMwbEtVV2lGZ21YTnlndWVWdWEwaUJsOXdVQmVBRnhPejVJLUphd1ZiemFyVC1LN1dZVTlfaV9zeW9ZWlpONTBqOFFPSmRNb2o5N0M4REVpUWU2NU1CcjlLajBwOA?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-09T07:16:49.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.816Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "41a903af196",
-      "title": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application - linkedin.com",
-      "summary": "How Biomass Pellet Plant Works?: Explained Process, Benefits & Application linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1htOW1QYm5JR3c2S2M4b2QtRHl5MXBRWlUxLW1hQXQyT1hkNnVyT3NSYkVFOE40UmIxSG9PcWRUWUVuS3pDaWJlUmkwNk1ObkQwTms3enkzeWt6cld5Y0tRUTRxNkozdGVlbWMwbEtVV2lGZ21YTnlndWVWdWEwaUJsOXdVQmVBRnhPejVJLUphd1ZiemFyVC1LN1dZVTlfaV9zeW9ZWlpONTBqOFFPSmRNb2o5N0M4REVpUWU2NU1CcjlLajBwOA?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-09T07:16:49.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.356Z",
       "channel": "linkedin",
       "isNew": false
     }
