@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T17:51:30.217Z",
-  "crawlDurationMs": 18960,
+  "updatedAt": "2026-12-19T21:11:03.220Z",
+  "crawlDurationMs": 19507,
   "stats": {
     "total": 500,
-    "tenders": 202,
+    "tenders": 203,
     "purchase": 132,
-    "news": 166,
-    "portals": 106,
-    "linkedin": 347,
-    "newThisCrawl": 59,
+    "news": 165,
+    "portals": 107,
+    "linkedin": 346,
+    "newThisCrawl": 58,
     "withCompany": 148
   },
   "sources": [
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 36,
+      "count": 38,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 21,
+      "count": 22,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 59,
+      "count": 61,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -302,6 +302,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-19T17:51:12.644Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "0072eaf815e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26f2d50639486fb31219a2fde6fe22&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-19T21:10:45.185Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1062,7 +1077,7 @@
       "summary": "🌾 Biomass demand is creating new opportunities across India. NTPC has invited biomass pellet procurement bids across Chhattisgarh, Odisha, Madhya Pradesh, Maharashtra and Jharkhand supporting cleaner energy generation and greater biomass utilizati LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJ3cTVaSmh6TVZVM1BUMkFlMmV0U1JONVdhN0RBb0h5VWJQZHRhUDIxOURQcjZySW9Ub0FhVEw4TDJ5Ymo4MkU4UEM0eWtkQmhsOU1BTUdWYUNQVGdUc0w2OUZfZ2Z4Z18tZlNiZURpYUl6cENrUC1yTXVtdWhteGxXVEZZbkNZRW9CV2VYamt3LXJIR2JBMDBFWk5nbUlYeEUyVmdjemNoWFRDaWVWMDJVdWJpVnhvcFkwdUxPTG9OeVZ3cXE0djBn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1980,8 +1995,8 @@
       "summary": "NTPC invites bids for procurement of biomass pellets to co-fire thermal power plants PSU Watch",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemZoLWg1TXB6T0IxTWEzV3NDdlp5eEZQVnpES3BjdmV5bFY2b09oanN1UmlqY1ZJUzc5Z3lqU1lPc0k4WmxRZThGSUpobmtNY3ZzMjRVVFZmaTlYd2FoVXlQWmJlM3VSeU9Db1o3eU12MTlkRm9kSEFzU3ppMlFQa1kwa1NnNUxkekZLOHQ3SHoyUVBaSl94OWtKUDR0MDlQbDZ4MXZqMnFyODA2SHkxYXF3NzVYYmvSAcQBQVVfeXFMTy1HOWVsYmxJSUl1XzFHanVvUkoxY25RVEFCSDIyd2xfQnB6RmY1QUZLSXZfYXRTVEw3LVM4a0M3TWtzMDdjSmxaa0dZTmgtZzJhYVJFUFQ5YUNGaVZYMVFKU1dhMExOTlRxaDROZHJqN2pxb29vSkhfU3BNd0dVRkFrbkJCaDFFUF9Ib1ZCekwzSlVhVE9EU3NyZ1ZZU05tbmFzcHAxV3EwenI0bkUyZ3pkN0ptRDJDZjQwQjNVQ1k2cFExaQ?oc=5",
       "source": "google_news",
-      "sourceLabel": "State utilities",
-      "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
+      "sourceLabel": "Cofiring / NTPC",
+      "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -5542,7 +5557,7 @@
       "publishedAt": "2026-09-11T07:00:00.000Z",
       "discoveredAt": "2026-12-19T17:51:12.847Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "54d9e82c19a",
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-12T17:20:39.000Z",
       "discoveredAt": "2026-09-19T15:47:30.429Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "336a8c7522d",
-      "title": "The biomass industry is entering a new phase — and so is our vision at Proveg. Across the world, industries are looking for practical ways to decarbonize, utilize agricultural and forestry residues, and convert waste into commercially valuable products. Over th - LinkedIn",
-      "summary": "The biomass industry is entering a new phase — and so is our vision at Proveg. Across the world, industries are looking for practical ways to decarbonize, utilize agricultural and forestry residues, and convert waste into commercially valuable products. Over th LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWRfbjhuMVdnNGxjUlBnc0dOdWx3TzZSdkRNZ2pDc0REUGlnY1JxTVp1d3pha2hmb0RDcVZqWDJRQ2Z5ekZxcl9MeEl0dFRoR0xCN3VjUTRsVlFfb002RHY5SHlSclREMVYwUG5Gc2dWX1drUzZwYXQ1cnFDQm9aam82MkYzNURyWTNfalNlU2hzZ3F5UmRNcUpoMVRCbFhfWTRzYlNRaFdLbFpmQ0FYVw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-12T14:06:22.000Z",
-      "discoveredAt": "2026-09-19T20:24:36.304Z",
       "channel": "linkedin",
       "isNew": false
     }
