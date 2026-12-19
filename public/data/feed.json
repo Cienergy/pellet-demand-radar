@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T21:52:57.048Z",
-  "crawlDurationMs": 25057,
+  "updatedAt": "2026-12-19T01:12:46.065Z",
+  "crawlDurationMs": 21190,
   "stats": {
     "total": 500,
-    "tenders": 198,
+    "tenders": 199,
     "purchase": 132,
-    "news": 170,
-    "portals": 100,
-    "linkedin": 353,
-    "newThisCrawl": 58,
+    "news": 169,
+    "portals": 101,
+    "linkedin": 352,
+    "newThisCrawl": 59,
     "withCompany": 148
   },
   "sources": [
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 36,
+      "count": 37,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 57,
+      "count": 60,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -242,6 +242,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-18T21:52:33.473Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "47a22e9d15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25d9faa04343ac8ee8000a675ae9de&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-19T01:12:26.260Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2183,7 +2198,7 @@
       "publishedAt": "2015-11-15T17:35:13.000Z",
       "discoveredAt": "2026-12-18T21:52:34.619Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0f2ff4dc1a6",
@@ -6047,7 +6062,7 @@
       "publishedAt": "2026-12-10T23:49:07.000Z",
       "discoveredAt": "2026-12-18T21:52:34.615Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6d351d4917f",
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-10T06:01:11.000Z",
       "discoveredAt": "2026-09-19T15:47:31.355Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "3c72de0016f",
-      "title": "Report on global Biomass Molding Fuel Size valuation with current CAGR of 8% from 2026 - 2033 - LinkedIn",
-      "summary": "Report on global Biomass Molding Fuel Size valuation with current CAGR of 8% from 2026 - 2033 LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDY0MDZGZ2p3c0ZBSlFWSUhWT3lDX2FJbU1SZkktbW45TTRKMjZxZDU3ODhzZmhueGdpZVI3eGtRUHZidFNUa0wxazl3cVZTeHcyUWMyLUNTZXo0dGJoQk9JYlNLRUZkNXgtX2NETUFfWGJudTk5bTFtRE5QWWdHOEMtb3Q2WHJRUnFDbHk2SHJQdzdhRTFGLWRaMkQ5M1JL?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-09T12:00:41.000Z",
-      "discoveredAt": "2026-09-20T00:54:14.753Z",
       "channel": "linkedin",
       "isNew": false
     }
