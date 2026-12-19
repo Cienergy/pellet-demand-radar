@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T06:55:05.741Z",
-  "crawlDurationMs": 25380,
+  "updatedAt": "2026-12-19T13:08:09.547Z",
+  "crawlDurationMs": 20300,
   "stats": {
     "total": 500,
-    "tenders": 200,
+    "tenders": 201,
     "purchase": 132,
-    "news": 168,
-    "portals": 103,
-    "linkedin": 350,
-    "newThisCrawl": 60,
+    "news": 167,
+    "portals": 104,
+    "linkedin": 349,
+    "newThisCrawl": 58,
     "withCompany": 148
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 23,
+      "count": 22,
       "error": null
     },
     {
@@ -272,6 +272,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-19T06:54:41.718Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "2d38d4c615e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2681a63c7d43d69a254814b02dc1e1&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-19T13:07:50.462Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1032,7 +1047,7 @@
       "summary": "🌾 Biomass demand is creating new opportunities across India. NTPC has invited biomass pellet procurement bids across Chhattisgarh, Odisha, Madhya Pradesh, Maharashtra and Jharkhand supporting cleaner energy generation and greater biomass utilizati LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXJ3cTVaSmh6TVZVM1BUMkFlMmV0U1JONVdhN0RBb0h5VWJQZHRhUDIxOURQcjZySW9Ub0FhVEw4TDJ5Ymo4MkU4UEM0eWtkQmhsOU1BTUdWYUNQVGdUc0w2OUZfZ2Z4Z18tZlNiZURpYUl6cENrUC1yTXVtdWhteGxXVEZZbkNZRW9CV2VYamt3LXJIR2JBMDBFWk5nbUlYeEUyVmdjemNoWFRDaWVWMDJVdWJpVnhvcFkwdUxPTG9OeVZ3cXE0djBn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -5497,7 +5512,7 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-19T06:54:41.718Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "54d9e82c19a",
@@ -6062,7 +6077,7 @@
       "publishedAt": "2026-12-15T16:01:00.000Z",
       "discoveredAt": "2026-12-19T06:54:42.158Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2e91e4bb171",
@@ -6070,7 +6085,7 @@
       "summary": "Market Trends in the Woody Biomass Fuel Industry: Current Size, Share and Forecast with a 5.4% CAGR from 2026 to 2033 LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUFBa3B3SmtnTTl2dkF2LW90RVRrTDNmaE9tTTk4Q1N5Y3dlcWlDUkljU3haTXBBZWZHelhwQk1WcTAtMGxyNXRjZEk3VVdmc1FxVlJ3MGJGLTBXOFBrTlNsS0tGX0VXRkpvS2xPYjlKdWtNempjdmltb2hLTlVyYUNlcjMwZ2F4WEpuNVpoaw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8028,21 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-11T07:00:00.000Z",
       "discoveredAt": "2026-09-21T15:03:53.145Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "357c2bd11fa",
-      "title": "Biomass Boiler Market Is Anticipated To Expand From $9.04 Billion In 2024 To $16.59 Billion By 2034, 2025–2035 | ANDRITZ | Valmet | Babcock & Wilcox | Hurst Boiler | Thermax - LinkedIn",
-      "summary": "Biomass Boiler Market Is Anticipated To Expand From $9.04 Billion In 2024 To $16.59 Billion By 2034, 2025–2035 | ANDRITZ | Valmet | Babcock & Wilcox | Hurst Boiler | Thermax LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjhXSWFjb2hYaldKS0h5cmt1U1ZjWUhYeUhkZng4LUlfT3NnRFhYZ1hRWmRKbFpQeFBvMjlDX3BXSHJOazk4dk5RSlhLd0NXZGQyVExOaWZWZV82R0hkblFKeDRLbTY4UUdVZ3l1eERIYnF5bjNVTzh3UVd2bGlYR1kzUlQzdlZGcDdIRy1JOWVyZlp6WE9EZ2xqdHIyT3ZvT0xSRUphc2R6bnVyUl9zQ1FpSTdTVmJtdTZxOWFyM0JCX0t5eE5wamxxS0E?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-11T05:35:21.000Z",
-      "discoveredAt": "2026-09-20T00:54:14.751Z",
       "channel": "linkedin",
       "isNew": false
     }
