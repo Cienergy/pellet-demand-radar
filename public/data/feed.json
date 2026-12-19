@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T13:08:09.547Z",
-  "crawlDurationMs": 20300,
+  "updatedAt": "2026-12-19T17:51:30.217Z",
+  "crawlDurationMs": 18960,
   "stats": {
     "total": 500,
-    "tenders": 201,
+    "tenders": 202,
     "purchase": 132,
-    "news": 167,
-    "portals": 104,
-    "linkedin": 349,
-    "newThisCrawl": 58,
+    "news": 166,
+    "portals": 106,
+    "linkedin": 347,
+    "newThisCrawl": 59,
     "withCompany": 148
   },
   "sources": [
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 23,
+      "count": 24,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 22,
+      "count": 21,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -287,6 +287,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-19T13:07:50.462Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "0822c6e315e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26c410a7d347ae85d04d9c22e2cbaa&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-19T17:51:12.644Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5515,6 +5530,21 @@
       "isNew": false
     },
     {
+      "id": "5cd890891bf",
+      "title": "“Need to address inconsistent biomass quality”: Views of Ravi Prakash Agrawal and Dr Virinder Sharma - Powerline Magazine",
+      "summary": "“Need to address inconsistent biomass quality”: Views of Ravi Prakash Agrawal and Dr Virinder Sharma Powerline Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTFYSUplNndlTHhrSUhoa0RxN2ZJWFJINkpqaDNpWFNwZ08wMU45d1RJRGhYLWRaSjhvbG41T1lHdzMxY0d1Wkp0ZFNzVjFjbktvLTFuSFRJaTBELTZ2VUh0eDk5eE9BaTVET05iRmlxdmFxN3RJb2FLYXFqWmVKM1pzZzFsZGVyYnR4RVFZT242MmZXdWM4eVg0eGZya3ZtODFFTjdTT3AweURNNjd6Ui1OTFJ5M3ZTd0ExOW84LVZxeDcxNXpMdXVjX3cwXzA?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-09-11T07:00:00.000Z",
+      "discoveredAt": "2026-12-19T17:51:12.847Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "54d9e82c19a",
       "title": "HOMRE Limited Accelerates Growth with Strong FY 2025-26 Performance and Launch of Biomass Pellet Plant in Bharatpur",
       "summary": "New Delhi [India], July 1: HOMRE Limited has recently showcased impressive performance in FY 2025-26 and the commissioning of its Biomass Pellet Plant at Bharatpur, highlighting its growth trajectory.",
@@ -8013,36 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-12T14:06:22.000Z",
       "discoveredAt": "2026-09-19T20:24:36.304Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0330e05e231",
-      "title": "The biomass industry is entering a new phase — and so is our vision at Proveg. Across the world, industries are looking for practical ways to decarbonize, utilize agricultural and forestry residues, and convert waste into commercially valuable products. Over th - linkedin.com",
-      "summary": "The biomass industry is entering a new phase — and so is our vision at Proveg. Across the world, industries are looking for practical ways to decarbonize, utilize agricultural and forestry residues, and convert waste into commercially valuable products. Over th linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWRfbjhuMVdnNGxjUlBnc0dOdWx3TzZSdkRNZ2pDc0REUGlnY1JxTVp1d3pha2hmb0RDcVZqWDJRQ2Z5ekZxcl9MeEl0dFRoR0xCN3VjUTRsVlFfb002RHY5SHlSclREMVYwUG5Gc2dWX1drUzZwYXQ1cnFDQm9aam82MkYzNURyWTNfalNlU2hzZ3F5UmRNcUpoMVRCbFhfWTRzYlNRaFdLbFpmQ0FYVw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-12T14:06:22.000Z",
-      "discoveredAt": "2026-09-20T23:11:31.804Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0352721624e",
-      "title": "A biomass pellet may look simple. Producing it consistently is not. Before biomass fuel reaches an industrial boiler, the raw material has already passed through several stages of preparation, processing and pelletization. This reel captures the journey from loo - LinkedIn",
-      "summary": "A biomass pellet may look simple. Producing it consistently is not. Before biomass fuel reaches an industrial boiler, the raw material has already passed through several stages of preparation, processing and pelletization. This reel captures the journey from loo LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDNuQXMwUmZIUmdaVi1YZkgzeDVSMUxnd04wYU5XSjhkU0xXTkE2Q1JhUko0QktuYTJ1ZnFHSjJEakNTYmRVNE56UmlpT1JsU3d5ekpMLXR5VVdMbmZwSFhFUTRpYmhjRzl3RjdPT1ZuQUNMdDR6b1UzTWVCdkdqNDRCTGRGRXhnZDI0ZkZDb1lOX1ZibmNxTlBjRWdXTFh0YXM2OWgtZlVFdV9sYVljbmF2LTdHeTNHbzVYTVVxSlZpZlVWb0tkZA?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-11T07:00:00.000Z",
-      "discoveredAt": "2026-09-21T15:03:53.145Z",
       "channel": "linkedin",
       "isNew": false
     }
