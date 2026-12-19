@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T01:12:46.065Z",
-  "crawlDurationMs": 21190,
+  "updatedAt": "2026-12-19T06:55:05.741Z",
+  "crawlDurationMs": 25380,
   "stats": {
     "total": 500,
-    "tenders": 199,
+    "tenders": 200,
     "purchase": 132,
-    "news": 169,
-    "portals": 101,
-    "linkedin": 352,
-    "newThisCrawl": 59,
+    "news": 168,
+    "portals": 103,
+    "linkedin": 350,
+    "newThisCrawl": 60,
     "withCompany": 148
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 24,
+      "count": 23,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 60,
+      "count": 59,
       "error": null
     },
     {
@@ -156,14 +156,14 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -257,6 +257,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-19T01:12:26.260Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "3288575b15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b262a31f87a47c089e8c24a78285163&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-19T06:54:41.718Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5470,6 +5485,21 @@
       "channel": "news"
     },
     {
+      "id": "186e9098134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b262a31f87a47c089e8c24a78285163&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-19T06:54:41.718Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "54d9e82c19a",
       "title": "HOMRE Limited Accelerates Growth with Strong FY 2025-26 Performance and Launch of Biomass Pellet Plant in Bharatpur",
       "summary": "New Delhi [India], July 1: HOMRE Limited has recently showcased impressive performance in FY 2025-26 and the commissioning of its Biomass Pellet Plant at Bharatpur, highlighting its growth trajectory.",
@@ -6018,6 +6048,21 @@
       "discoveredAt": "2026-12-18T17:52:07.923Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "435fd63619f",
+      "title": "Global Pellet Dryer Market Profits, Competitive Strategies, Market Development, and the Impact of Recent Trends at a Forecast 14.6% CAGR Pellet Dryer - LinkedIn",
+      "summary": "Global Pellet Dryer Market Profits, Competitive Strategies, Market Development, and the Impact of Recent Trends at a Forecast 14.6% CAGR Pellet Dryer LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDVKWmhObXpVdGRpTndJdlhaUHpSMjNud2owTFZiYmZhWmRiSjNPbnpBRl9XN1ZfRWtPcGRNMlVlZWJNUTU1dHVOTTVKZTRVT0h5Q1Z4dHYyTnIyWm5iczZJWnRJX2NSeVctd3VuX09rNXoxQ3R4TUZWUTVnUWR0LTA4TmgzWWVZb1VsZ0JFYjkxcGZPdGpYejNB?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-15T16:01:00.000Z",
+      "discoveredAt": "2026-12-19T06:54:42.158Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "2e91e4bb171",
@@ -7998,51 +8043,6 @@
       "score": 70,
       "publishedAt": "2026-09-11T05:35:21.000Z",
       "discoveredAt": "2026-09-20T00:54:14.751Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5229fa5c1fe",
-      "title": "Biomass Boiler Market Is Anticipated To Expand From $9.04 Billion In 2024 To $16.59 Billion By 2034, 2025–2035 | ANDRITZ | Valmet | Babcock & Wilcox | Hurst Boiler | Thermax - linkedin.com",
-      "summary": "Biomass Boiler Market Is Anticipated To Expand From $9.04 Billion In 2024 To $16.59 Billion By 2034, 2025–2035 | ANDRITZ | Valmet | Babcock & Wilcox | Hurst Boiler | Thermax linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjhXSWFjb2hYaldKS0h5cmt1U1ZjWUhYeUhkZng4LUlfT3NnRFhYZ1hRWmRKbFpQeFBvMjlDX3BXSHJOazk4dk5RSlhLd0NXZGQyVExOaWZWZV82R0hkblFKeDRLbTY4UUdVZ3l1eERIYnF5bjNVTzh3UVd2bGlYR1kzUlQzdlZGcDdIRy1JOWVyZlp6WE9EZ2xqdHIyT3ZvT0xSRUphc2R6bnVyUl9zQ1FpSTdTVmJtdTZxOWFyM0JCX0t5eE5wamxxS0E?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-11T05:35:21.000Z",
-      "discoveredAt": "2026-09-20T23:11:31.803Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1683027515b",
-      "title": "Forecast for the Non-forest Biomass Pellets Market from 2026 to 2033 at a rapid growth rate of 11%. - LinkedIn",
-      "summary": "Forecast for the Non-forest Biomass Pellets Market from 2026 to 2033 at a rapid growth rate of 11%. LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0lSV3RSdThKcFVXZjBGdnVSVUxEMTd0UU9CSndrdi05X2I5V0k4MERpNmdIalhOTU5BVVBXUzlLSnY0Y2l6QVN2ejN5Q0NaeHlYdzZ6Y0hFLUdId3V2eTYzbVpDQ0JUbFJac1h2dzVtanBLMFQzUDlzTVBBWElVZ25uVVNmYVU2U2dIcw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-10T06:01:11.000Z",
-      "discoveredAt": "2026-09-19T06:10:28.815Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "12bc95a215f",
-      "title": "Forecast for the Non-forest Biomass Pellets Market from 2026 to 2033 at a rapid growth rate of 11%. - linkedin.com",
-      "summary": "Forecast for the Non-forest Biomass Pellets Market from 2026 to 2033 at a rapid growth rate of 11%. linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0lSV3RSdThKcFVXZjBGdnVSVUxEMTd0UU9CSndrdi05X2I5V0k4MERpNmdIalhOTU5BVVBXUzlLSnY0Y2l6QVN2ejN5Q0NaeHlYdzZ6Y0hFLUdId3V2eTYzbVpDQ0JUbFJac1h2dzVtanBLMFQzUDlzTVBBWElVZ25uVVNmYVU2U2dIcw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-10T06:01:11.000Z",
-      "discoveredAt": "2026-09-19T15:47:31.355Z",
       "channel": "linkedin",
       "isNew": false
     }
