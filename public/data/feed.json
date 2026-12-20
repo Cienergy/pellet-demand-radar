@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-20T16:04:47.361Z",
-  "crawlDurationMs": 24831,
+  "updatedAt": "2026-12-20T19:59:49.952Z",
+  "crawlDurationMs": 19426,
   "stats": {
     "total": 500,
-    "tenders": 207,
+    "tenders": 209,
     "purchase": 132,
-    "news": 161,
-    "portals": 113,
-    "linkedin": 340,
+    "news": 159,
+    "portals": 114,
+    "linkedin": 339,
     "newThisCrawl": 58,
-    "withCompany": 149
+    "withCompany": 150
   },
   "sources": [
     {
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 38,
       "error": null
     },
     {
@@ -377,6 +377,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-20T16:04:23.506Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "2749c8f315e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2833a3506744b78341b5bf8359de18&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-20T19:59:31.796Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2334,6 +2349,23 @@
       "discoveredAt": "2026-10-24T01:31:13.656Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "1746ed5b160",
+      "title": "Anurag Singh - Manager at Reliance Industries Limited || Biomass Sourcing & Procurement || Supply Chain Management || Biomass Farm Mechanization || Ex. VNR Seeds - LinkedIn India",
+      "summary": "Anurag Singh - Manager at Reliance Industries Limited || Biomass Sourcing & Procurement || Supply Chain Management || Biomass Farm Mechanization || Ex. VNR Seeds LinkedIn India",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnTlFicFlhblVQTlY4UHR2VUp1d3hWTS1mdWlpLUdTNE5oZnJFVW91MU1WNUpGZ1QtVmJsSFFtMnE1VkFfclZBZVVQQlVFRWJQdlRUWFdFc0w0UU9jTHc?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · pellet demand",
+      "type": "tender",
+      "companies": [
+        "Reliance"
+      ],
+      "score": 87,
+      "publishedAt": "2019-03-04T03:55:04.000Z",
+      "discoveredAt": "2026-12-20T19:59:31.891Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "743b061c207",
@@ -5617,7 +5649,7 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-20T16:04:23.506Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e94a8541ae",
@@ -8015,36 +8047,6 @@
       "score": 70,
       "publishedAt": "2026-09-14T09:35:39.000Z",
       "discoveredAt": "2026-09-21T15:03:54.170Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5d2b3315233",
-      "title": "What stages are typically included in a continuous biomass pyrolysis carbonization production line? A complete continuous biomass carbonization system consists of more than just the carbonization reactor itself. To ensure stable equipment operation, it is usu - linkedin.com",
-      "summary": "What stages are typically included in a continuous biomass pyrolysis carbonization production line? A complete continuous biomass carbonization system consists of more than just the carbonization reactor itself. To ensure stable equipment operation, it is usu linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXlOQ3BaeVpVZHlnSmdoU2FvQ2hfeVotLTZlYWdZQ0hZQk9NQXBTLWR4NjducFNrSFVvTzVEZ0g0QnBIcDJVMGRWYXFZSHFDSGdaM0xBOGczY01kS1pOOWZpa3RJYVQ0eTZfejRUQTVqUlNEbXZQRUJ1VmpWRU9kZmxCYlRBNG9IX3lUTjloYXIxMUJBLUlER0h2NVhSZVdyRzFFQ2pUMWRJV1lkcjZfcHgySQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-14T09:35:39.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.654Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5351798e243",
-      "title": "🌿 From Fossil Fuel to Pellet-Based Heat — A Practical Energy Shift What if your furnace, kiln, boiler or commercial kitchen could move away from conventional LPG and diesel fuel—without completely redesigning the equipment? That is where ADS Eco-Pellet - LinkedIn",
-      "summary": "🌿 From Fossil Fuel to Pellet-Based Heat — A Practical Energy Shift What if your furnace, kiln, boiler or commercial kitchen could move away from conventional LPG and diesel fuel—without completely redesigning the equipment? That is where ADS Eco-Pellet LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0ZvT1ZucHlBbklXTGdrVkx2YTRYM0ZQUXhnWllqbHZENWtsbGhqX3VldVhCMkpuV3pyRzNXaFBkNEdwaTVYczU0WHpMREhteE9MUFBSTjlZaHF1TjJWemZqcGc1Vzg3cVFkRVVpX2lYbHVrTUhyaHY2UmNHdVpaV2tnLVZGYkdGMUQ3MzUxS2IwWnVUQkNScTBmNVRwa0pmMU1UYnp4R19wRFRrRVpoWFpVRkdpdTZmeDM3Z2RJX0NiaWVhUU84?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-14T02:49:10.000Z",
-      "discoveredAt": "2026-09-21T19:58:52.321Z",
       "channel": "linkedin",
       "isNew": false
     }
