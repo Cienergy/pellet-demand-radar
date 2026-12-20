@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T23:59:29.455Z",
-  "crawlDurationMs": 21198,
+  "updatedAt": "2026-12-20T04:48:23.623Z",
+  "crawlDurationMs": 23743,
   "stats": {
     "total": 500,
-    "tenders": 204,
+    "tenders": 205,
     "purchase": 132,
-    "news": 164,
-    "portals": 108,
-    "linkedin": 345,
-    "newThisCrawl": 61,
-    "withCompany": 148
+    "news": 163,
+    "portals": 110,
+    "linkedin": 343,
+    "newThisCrawl": 58,
+    "withCompany": 149
   },
   "sources": [
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 25,
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
@@ -142,21 +142,21 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 57,
+      "count": 59,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -332,6 +332,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-19T23:59:09.222Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "3435d66915e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b275e01cf0a493faa1ce00a3922377f&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-20T04:48:01.214Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5560,6 +5575,23 @@
       "isNew": false
     },
     {
+      "id": "1e94a8541ae",
+      "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
+      "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdUNoV3NMY1d0VXJOUVRBOUVVaUtPcTB3amkySXVaSkpiY0NYWnJSOFhWT1NPM1BmUDBMU3V2N0hqalZGMjRVcXZpOUdwcThyTWhtYW80enlaTXgxQk9RRkV1OURaYU01Y1JPTnBSUzZ5NFVDdlFVUzVCb1BzQ284TjNwQ0N1cEU4NVdTSm56dW5qVDRraEpuLW9aN3MxdEJIaENxcWp0SW1aa05GOEZuLTVsOUdfNm9vcW1nbzJlUmdUdEdEYXJvX2JVN3JLTml5RHNVOGtJUjI3TmM?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "news",
+      "companies": [
+        "PSPCL"
+      ],
+      "score": 70,
+      "publishedAt": "2026-11-01T07:00:00.000Z",
+      "discoveredAt": "2026-12-20T04:48:01.582Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "5cd890891bf",
       "title": "“Need to address inconsistent biomass quality”: Views of Ravi Prakash Agrawal and Dr Virinder Sharma - Powerline Magazine",
       "summary": "“Need to address inconsistent biomass quality”: Views of Ravi Prakash Agrawal and Dr Virinder Sharma Powerline Magazine",
@@ -6160,7 +6192,7 @@
       "summary": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGx1NWNTRkg3RmxvWW12MmxzaXN3T0NMYm5CZ0NqVzF2eVNMVjRuX1JIcGR2VlNVQWFVN2lVY0R6elRELWctang5aWo3TXgweGVZZ1FIRElmUTVwUURlZFZpVjdRY1hGeGpMTTQ5N1dUdTN5U2ZJdWdWRWRNNUxIdXlXSkRFRjJWajNkSzhueHVldTRRZU44UHhSckI4eFdRenhHdFE5RUc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8013,36 +8045,6 @@
       "score": 70,
       "publishedAt": "2026-09-13T07:07:06.000Z",
       "discoveredAt": "2026-09-19T15:47:30.432Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "08b919df263",
-      "title": "Biomass pellet quality starts with raw-material selection. GCV, moisture, ash, density and pelletizing behaviour directly influence process performance and fuel quality. Engineering decisions should be based on measured data—not assumptions. Deep Energy - LinkedIn",
-      "summary": "Biomass pellet quality starts with raw-material selection. GCV, moisture, ash, density and pelletizing behaviour directly influence process performance and fuel quality. Engineering decisions should be based on measured data—not assumptions. Deep Energy LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEtwTUdPczFrZTN6RUE0bjdtYXJVeGUwRl9ocHN6clN4ZEswYTVMLWh4cWpBb1AwSHM4TzI4QUliVllrd0Mxc3I3WDA4SENXR0dXb3p5QXh0d0k2OGdTQ095el9KdEpkVk9zN0VLUEJLNEFGX3E3WFkwTU90YVVOQTFiTUYzRzRxVHNwRHoxS2hqNWVnM09NUTNlSnB0aEdDbWJTSFp5QzF2aVVFdzMyTTJLdS1seVUxVDVhMU9IMDVXR1FxSUFvYmI4ajFvVHI4VXdxQkJ6LWhfeURUV0dj?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-13T07:00:00.000Z",
-      "discoveredAt": "2026-12-17T16:28:50.632Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "46e3ca24230",
-      "title": "🌱 BIOMASS IS NOT WASTE — IT IS THE RAW MATERIAL OF THE GREEN ENERGY REVOLUTION For decades, millions of tonnes of agricultural residues such as Paddy Straw, Rice Husk, Mustard Stalk, Cotton Stalk, Soybean Husk, Sugarcane Trash, Napie - LinkedIn",
-      "summary": "🌱 BIOMASS IS NOT WASTE — IT IS THE RAW MATERIAL OF THE GREEN ENERGY REVOLUTION For decades, millions of tonnes of agricultural residues such as Paddy Straw, Rice Husk, Mustard Stalk, Cotton Stalk, Soybean Husk, Sugarcane Trash, Napie LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTGhUb1pWOWRQdHI1YWRvcWVObVRjTUZ6LVJMYjB2X1cxZ0FyRkRuZW5yNHJ0YzRiU0ZTbFZtbUluQWpNMTZsUEJQN2JGU25fUVVybnAtUTdOaXFTeVZFRnd5RDJUTDZ0OW9rakFJanVtX0dxaFFKTUNpNzJOcnJULUNjSUN2ektqQVV4T2lTUkgzVXBCdWp0NWp3dGNoa1BuNm5URUVEX2FaT0d1blcwVmF3akNnMHpVQko5dUcxTnN5VmVBbnhr?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-12T17:20:39.000Z",
-      "discoveredAt": "2026-09-19T06:10:27.215Z",
       "channel": "linkedin",
       "isNew": false
     }
