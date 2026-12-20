@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T10:44:59.557Z",
-  "crawlDurationMs": 21322,
+  "updatedAt": "2026-12-20T16:04:47.361Z",
+  "crawlDurationMs": 24831,
   "stats": {
     "total": 500,
-    "tenders": 206,
+    "tenders": 207,
     "purchase": 132,
-    "news": 162,
-    "portals": 111,
-    "linkedin": 342,
+    "news": 161,
+    "portals": 113,
+    "linkedin": 340,
     "newThisCrawl": 58,
     "withCompany": 149
   },
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -135,14 +135,14 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 23,
+      "count": 22,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 60,
+      "count": 61,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -362,6 +362,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-20T10:44:39.588Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "17e38a7f15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27fc8787ac41158323652f34870386&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-20T16:04:23.506Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5590,6 +5605,21 @@
       "isNew": false
     },
     {
+      "id": "65c802f2134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27fc8787ac41158323652f34870386&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-20T16:04:23.506Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "1e94a8541ae",
       "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
       "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
@@ -8015,36 +8045,6 @@
       "score": 70,
       "publishedAt": "2026-09-14T02:49:10.000Z",
       "discoveredAt": "2026-09-21T19:58:52.321Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "20a42ce1247",
-      "title": "🌿 From Fossil Fuel to Pellet-Based Heat — A Practical Energy Shift What if your furnace, kiln, boiler or commercial kitchen could move away from conventional LPG and diesel fuel—without completely redesigning the equipment? That is where ADS Eco-Pellet - linkedin.com",
-      "summary": "🌿 From Fossil Fuel to Pellet-Based Heat — A Practical Energy Shift What if your furnace, kiln, boiler or commercial kitchen could move away from conventional LPG and diesel fuel—without completely redesigning the equipment? That is where ADS Eco-Pellet linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0ZvT1ZucHlBbklXTGdrVkx2YTRYM0ZQUXhnWllqbHZENWtsbGhqX3VldVhCMkpuV3pyRzNXaFBkNEdwaTVYczU0WHpMREhteE9MUFBSTjlZaHF1TjJWemZqcGc1Vzg3cVFkRVVpX2lYbHVrTUhyaHY2UmNHdVpaV2tnLVZGYkdGMUQ3MzUxS2IwWnVUQkNScTBmNVRwa0pmMU1UYnp4R19wRFRrRVpoWFpVRkdpdTZmeDM3Z2RJX0NiaWVhUU84?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-14T02:49:10.000Z",
-      "discoveredAt": "2026-09-29T16:28:48.685Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0e940edf176",
-      "title": "Biomass Pellet Machine Market Forecasted using Market Segmentation and Market Share from 2026 to 2033 Growing at a CAGR of 12.4% - LinkedIn",
-      "summary": "Biomass Pellet Machine Market Forecasted using Market Segmentation and Market Share from 2026 to 2033 Growing at a CAGR of 12.4% LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDVJX2ZkN1dhMVNIUmRmSnA2Z3JITy16NnRoZkdaUUN0VnhpNWU0NDAwTm5hRTZSZFB2RkNWY25fUTQ2SFZtOEZUeUI4bDRUVlprRzBGMjJ2d1I3SzJMeHUzdUhBXzdia3lMYW5zMmYxR283UkdVRTg1WlJ5dV81bDE1QlRPaFBuMUdB?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-13T07:07:06.000Z",
-      "discoveredAt": "2026-09-19T06:10:27.218Z",
       "channel": "linkedin",
       "isNew": false
     }
