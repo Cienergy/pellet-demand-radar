@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-20T23:25:33.309Z",
-  "crawlDurationMs": 18919,
+  "updatedAt": "2026-12-21T02:36:44.848Z",
+  "crawlDurationMs": 20882,
   "stats": {
     "total": 500,
-    "tenders": 210,
-    "purchase": 132,
-    "news": 158,
-    "portals": 115,
-    "linkedin": 338,
-    "newThisCrawl": 57,
-    "withCompany": 150
+    "tenders": 211,
+    "purchase": 133,
+    "news": 156,
+    "portals": 116,
+    "linkedin": 337,
+    "newThisCrawl": 59,
+    "withCompany": 151
   },
   "sources": [
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 25,
+      "count": 24,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 22,
+      "count": 23,
       "error": null
     },
     {
@@ -407,6 +407,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-20T23:25:15.640Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "24f17ae315e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2890a9b5b64adcaedfd74fe754734c&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-21T02:36:25.341Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5202,6 +5217,23 @@
       "isNew": false
     },
     {
+      "id": "73e155821b1",
+      "title": "NTPC to procure 6 million tonnes agro residue-based pellets worth Rs 4,200 cr in 2020 - LinkedIn",
+      "summary": "NTPC to procure 6 million tonnes agro residue-based pellets worth Rs 4,200 cr in 2020 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLXo1YzNvS1haR1l4MWw5dzluaVlKTE5PY1MtNjc4MG1pV1lXaVloZVhEUWo4VVcxQURGQUQ1RFJOamVJUFVuSXNtdHl3Y3Jla3VWelpFYW1TSU9zSW5hbnRHZ0NfVlF6MjN3U1MwNTE4ME9OTjZkWHNSRlBCTnJmTTh1RFkzQktIQ1JBOEJqSjZRZFpNSlhUbnZfel92anZJbmJvRW5wX2VXUTdYbHFlTUhQeFlIN3V5UlFPeUdGMVpXQkNnaWZ6SHplSmFnWnJUSDJDZVNUUQ?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · utilities",
+      "type": "purchase",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 73,
+      "publishedAt": "2020-01-03T08:00:00.000Z",
+      "discoveredAt": "2026-12-21T02:36:26.322Z",
+      "channel": "linkedin",
+      "isNew": true
+    },
+    {
       "id": "810229737676b9e5",
       "title": "Pb’s state-run power plants will continue buying biomass pellets - The Times of India",
       "summary": "Pb’s state-run power plants will continue buying biomass pellets The Times of India",
@@ -8017,36 +8049,6 @@
       "score": 70,
       "publishedAt": "2026-09-15T11:03:34.000Z",
       "discoveredAt": "2026-09-21T23:13:41.822Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "6c4875c315d",
-      "title": "Wood Pellet Heating Systems Market Analysis: Industry Trends and CAGR 4% Growth 2026 to 2033 - LinkedIn",
-      "summary": "Wood Pellet Heating Systems Market Analysis: Industry Trends and CAGR 4% Growth 2026 to 2033 LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlZuT01SRG1Jd3NaT1N3RTVvbWJLTnRSVzhtUFJUa1JxTjlJV0tUNFhsVHVnVi16dno3M3ZwdjAwZzNCaE1wQ0pDZHlscUZ1eWxWN3Vab1JsQ2xKRnNDa1RuVmxQbjBmdjMtSmJUNVNHV2FFV1hfbXF0MTFEWDh6bHRaTUtSMjd1OG9kc2VtanBaTG8?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-14T12:00:27.000Z",
-      "discoveredAt": "2026-09-19T06:10:27.217Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "4f57f96a161",
-      "title": "Wood Pellet Heating Systems Market Analysis: Industry Trends and CAGR 4% Growth 2026 to 2033 - linkedin.com",
-      "summary": "Wood Pellet Heating Systems Market Analysis: Industry Trends and CAGR 4% Growth 2026 to 2033 linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlZuT01SRG1Jd3NaT1N3RTVvbWJLTnRSVzhtUFJUa1JxTjlJV0tUNFhsVHVnVi16dno3M3ZwdjAwZzNCaE1wQ0pDZHlscUZ1eWxWN3Vab1JsQ2xKRnNDa1RuVmxQbjBmdjMtSmJUNVNHV2FFV1hfbXF0MTFEWDh6bHRaTUtSMjd1OG9kc2VtanBaTG8?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-14T12:00:27.000Z",
-      "discoveredAt": "2026-09-20T23:11:30.716Z",
       "channel": "linkedin",
       "isNew": false
     }
