@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T08:47:38.934Z",
-  "crawlDurationMs": 18933,
+  "updatedAt": "2026-12-22T16:39:55.080Z",
+  "crawlDurationMs": 20782,
   "stats": {
     "total": 500,
-    "tenders": 216,
+    "tenders": 218,
     "purchase": 133,
-    "news": 151,
-    "portals": 120,
-    "linkedin": 333,
+    "news": 149,
+    "portals": 122,
+    "linkedin": 331,
     "newThisCrawl": 37,
-    "withCompany": 151
+    "withCompany": 152
   },
   "sources": [
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 25,
       "error": null
     },
     {
@@ -135,14 +135,14 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 36,
+      "count": 35,
       "error": null
     },
     {
@@ -482,6 +482,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-22T08:47:20.657Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "703c992d15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2aa7c7c7af4201b93a4d5ebd31c563&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-22T16:39:35.270Z",
       "channel": "portal",
       "isNew": true
     },
@@ -858,6 +873,23 @@
       "discoveredAt": "2026-10-07T15:30:40.673Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "6a81b65e20e",
+      "title": "NTPC Vidyut invites bids for Setting, Operating 100 TPD Biomass Pellet Plant and Supply of Biomass Pellets for 15 years at GHTP - PSU Connect",
+      "summary": "NTPC Vidyut invites bids for Setting, Operating 100 TPD Biomass Pellet Plant and Supply of Biomass Pellets for 15 years at GHTP PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPd0kzWU1tRmhkTlppaFB6Y3F1b211b0ZrZzZqa0tYcm5NQ2xaMnhIVDdrQm54ZHZmSzJEQ3NLQTlQNG1icEpjYkRpNjZPMmFYQ0RqUkoxNmNpaVBrUF9UWXVkOFBvRUo4alFVd2NCLVgzbS1TbkVRUUg5dnF5VzRrOTM4WEdFcmZ5aGF6c0tST1dnYzRpT1hjLVJONGdJYkx5VktTeG02bmZjc0pSX2gwRkhCeW9GLVBsencxX1FRb0pfSU1KT1NzVzJJdHJBYWtWLWhsTU1HeDEyWk8zSHJBWjN5SWNuS25EQ0VHc3JtdXhab3ZiZjFaU0RWUQ?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "tender",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 78,
+      "publishedAt": "2026-08-27T07:00:00.000Z",
+      "discoveredAt": "2026-12-22T16:39:35.651Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "721ec9ce139",
@@ -1535,7 +1567,7 @@
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "discoveredAt": "2026-12-22T08:47:21.854Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7c7e1b501c3",
@@ -6391,7 +6423,7 @@
       "summary": "Biomass Supply Chain Risks: 7 Ways to Prevent Raw Material Shortages LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGx1NWNTRkg3RmxvWW12MmxzaXN3T0NMYm5CZ0NqVzF2eVNMVjRuX1JIcGR2VlNVQWFVN2lVY0R6elRELWctang5aWo3TXgweGVZZ1FIRElmUTVwUURlZFZpVjdRY1hGeGpMTTQ5N1dUdTN5U2ZJdWdWRWRNNUxIdXlXSkRFRjJWajNkSzhueHVldTRRZU44UHhSckI4eFdRenhHdFE5RUc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8019,36 +8051,6 @@
       "score": 70,
       "publishedAt": "2026-09-17T06:23:24.000Z",
       "discoveredAt": "2026-09-21T15:03:54.169Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "659c394724d",
-      "title": "This machine didn't wait for the crop to come to it. It went to the crop. Most baling infrastructure is built around a fixed point a central facility where biomass has to be transported before it can be processed. That means every farm feeding into it depends on trans - linkedin.",
-      "summary": "This machine didn't wait for the crop to come to it. It went to the crop. Most baling infrastructure is built around a fixed point a central facility where biomass has to be transported before it can be processed. That means every farm feeding into it depends on trans linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWY0SGZnTm5DNzVrZng3UmIyUEczckdsSlA1dllKYUxNU0dxdHZBX29iRERkWlVnZnFWYkNXNzVISmI4aVc4SGtSZFc2YTA2NFFCMzdvVE9JMVVyeWlLU2RKbHo2ejEzU0VTb1o2Z2tJUkJGWkhkUlRUeDVSMVZoeElYWmx1T1c4VHVOZEh0dHVoVDhZbGtPbjg4ZTlaaDY1TFZNLTgtSlg3LVV6dHhQUHJPMXo3Ykg1blNDckkzWFE?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-17T06:23:24.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.653Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5c4f00a1240",
-      "title": "🌱 Napier vs Sugarcane — Two Crops, Different Potential Napier offers high biomass production, repeated harvests, and strong potential for biogas and bioenergy. Sugarcane, on the other hand, is an important crop for sugar, ethanol, and valuable by-products - LinkedIn",
-      "summary": "🌱 Napier vs Sugarcane — Two Crops, Different Potential Napier offers high biomass production, repeated harvests, and strong potential for biogas and bioenergy. Sugarcane, on the other hand, is an important crop for sugar, ethanol, and valuable by-products LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaTZCMDJGUmZQZHRLYmc3Vk9WamxCZ2ZvbFB2LVMzdXZpdXMwSDg5dmhwWi15bGtoVXAyS01saGdfYS1SaEQ2T2VlOVpER1p4b3ZuT09STXVLUEZOMjBZZ3UwelEzcGttZ1ltaGJkY2xnS2xrT3RmdDR4OVI2TFRhaHVvRHZyVThxLUZBLXJpQXUtQ0g4MUx0WnI0RnVMZUE1c2dpUGRIMFVLVnBqNGNxZ095Wk1rSGp4TzVpbzJRWWtEQQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-17T04:12:17.000Z",
-      "discoveredAt": "2026-09-23T14:57:14.454Z",
       "channel": "linkedin",
       "isNew": false
     }
