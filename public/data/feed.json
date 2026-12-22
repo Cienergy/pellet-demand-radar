@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T02:04:03.841Z",
-  "crawlDurationMs": 19858,
+  "updatedAt": "2026-12-22T08:47:38.934Z",
+  "crawlDurationMs": 18933,
   "stats": {
     "total": 500,
-    "tenders": 214,
+    "tenders": 216,
     "purchase": 133,
-    "news": 153,
-    "portals": 119,
-    "linkedin": 334,
-    "newThisCrawl": 36,
+    "news": 151,
+    "portals": 120,
+    "linkedin": 333,
+    "newThisCrawl": 37,
     "withCompany": 151
   },
   "sources": [
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -142,21 +142,21 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -467,6 +467,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-22T02:03:44.673Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "22f88cf215e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a3918cfe64ca78575d30f981f4de0&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-22T08:47:20.657Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1506,6 +1521,21 @@
       "discoveredAt": "2026-09-19T15:47:30.954Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "3d4d2fff14f",
+      "title": "Europe Biomass Burning Pellets Market: Product Segmentation and Regional Market Opportunities 2027-2035 - LinkedIn",
+      "summary": "Europe Biomass Burning Pellets Market: Product Segmentation and Regional Market Opportunities 2027-2035 LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmNLN2Q4aWk3RTBuWURBYnM3SUEyblQ0UzAyY0hKeks3dThGUmQxVHBzVUttQWVxd25nVXh0SlliV1MzV1dwTVJZQW5kZkpJYWpxM0ZHd29ZQi0xQVdwYktBN1licXFfVGxNM2JfMHE0R3pDWGtwN3hFMk1GdEtKVg?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 90,
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "discoveredAt": "2026-12-22T08:47:21.854Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "7c7e1b501c3",
@@ -8019,36 +8049,6 @@
       "score": 70,
       "publishedAt": "2026-09-17T04:12:17.000Z",
       "discoveredAt": "2026-09-23T14:57:14.454Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2d6e0d8c244",
-      "title": "🌱 Napier vs Sugarcane — Two Crops, Different Potential Napier offers high biomass production, repeated harvests, and strong potential for biogas and bioenergy. Sugarcane, on the other hand, is an important crop for sugar, ethanol, and valuable by-products - linkedin.com",
-      "summary": "🌱 Napier vs Sugarcane — Two Crops, Different Potential Napier offers high biomass production, repeated harvests, and strong potential for biogas and bioenergy. Sugarcane, on the other hand, is an important crop for sugar, ethanol, and valuable by-products linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaTZCMDJGUmZQZHRLYmc3Vk9WamxCZ2ZvbFB2LVMzdXZpdXMwSDg5dmhwWi15bGtoVXAyS01saGdfYS1SaEQ2T2VlOVpER1p4b3ZuT09STXVLUEZOMjBZZ3UwelEzcGttZ1ltaGJkY2xnS2xrT3RmdDR4OVI2TFRhaHVvRHZyVThxLUZBLXJpQXUtQ0g4MUx0WnI0RnVMZUE1c2dpUGRIMFVLVnBqNGNxZ095Wk1rSGp4TzVpbzJRWWtEQQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-17T04:12:17.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.652Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0ad00aa41a4",
-      "title": "Why Biomass Pellet Plants Fail: Common Technical and Operational Reasons - LinkedIn",
-      "summary": "Why Biomass Pellet Plants Fail: Common Technical and Operational Reasons LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTN5WU9keVJwUkszOUZaNV9URnBZQVpnTnlUdGFnS2l3VlpKTUFVNktDSlNCMDBiSC0zeDMzTlBBOTdLN3VvMkEzRThHT0ZEOTNxMEdPY0NuT1U4UkpYa1k5X3p5cEhMMGxvUmozN1lsZkxKN0xwbkNRa2JUZkNvZmYwY2RzV0ZCR3dxZlpHdjRPM3p0WGRnR2RUQnhpaXBtVEs0bWRrbUJMVWN5Q0hMbHdnRWhSTTNQZ2xGUGZoTEk2M1dkTGM0QkRjRWRJY2Q0S05kSVB3QQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-16T07:00:00.000Z",
-      "discoveredAt": "2026-09-26T06:35:12.771Z",
       "channel": "linkedin",
       "isNew": false
     }
