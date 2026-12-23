@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T21:53:56.468Z",
-  "crawlDurationMs": 20460,
+  "updatedAt": "2026-12-23T02:11:25.387Z",
+  "crawlDurationMs": 20258,
   "stats": {
     "total": 500,
-    "tenders": 220,
+    "tenders": 221,
     "purchase": 133,
-    "news": 147,
-    "portals": 123,
-    "linkedin": 329,
-    "newThisCrawl": 41,
+    "news": 146,
+    "portals": 125,
+    "linkedin": 327,
+    "newThisCrawl": 37,
     "withCompany": 153
   },
   "sources": [
@@ -16,7 +16,7 @@
       "ok": true,
       "label": "NTPC tender portal",
       "query": null,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 34,
+      "count": 33,
       "error": null
     },
     {
@@ -174,11 +174,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "GeM / eProcure mentions",
       "query": "(GeM OR eprocure OR \"Central Public Procurement\") (\"biomass pellet\" OR \"agro residue\") (bid OR tender)",
       "count": 0,
-      "error": null
+      "error": "Status code 429"
     }
   ],
   "watchCompanies": [
@@ -512,6 +512,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-22T21:53:37.192Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "2be5d04915e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b2dba98704e478206a32725a34fe5&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-23T02:11:06.262Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2895,7 +2910,7 @@
       "publishedAt": "2026-08-27T07:00:00.000Z",
       "discoveredAt": "2026-12-22T21:53:36.371Z",
       "channel": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "763acc5d1c1",
@@ -5920,6 +5935,21 @@
       "isNew": false
     },
     {
+      "id": "2ddcab022e2",
+      "title": "Thermal plants missed biomass targets due to supply challenges in FY25: APP - Business Standard",
+      "summary": "Thermal plants missed biomass targets due to supply challenges in FY25: APP Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc3JWS05zbldNT0ZkNHRycjZNTHI0VUFuS3lLa2tIVlVkSXFVRU9GSDNwRVc0Mlo3YTg0Q3NtYXFMNC1xajd4MEhPWHhTbm8zc0lVb0xWbk14R0hCcVVzVks5a183RUhjSFZKNFhGQ2hhUjhfNWI0WGwzT3NMRDZ5YXZJdXRkLUNaeEdqT0VsdEg5bmVBVHpzaVZyRHV6YWMzM0lmVTYteXo4cXBzM1FuS04tWTltckRPaElDUnU0ckZiVnNiTDBPYTJjMkJnZ0R4cVBGMnBCcm1EQdIB3wFBVV95cUxNR0tTWFlkY0dvQjJxY2pHTEktOFc3bDNFcTdqTE9qMTVBSUdYeGJkMkRkdHo5cl9kaFZZcC1Velo1MkFsNFhrRmlfZEZxZl9aSmZmRVlENVo4MndOaTMya1RBdWVrZjVQaERicDRnM2J0ZWJZT2dIRC1UV3ZXNHF5RWJJdWZBSmNObEFIUk9iUlZ1QjBNWUZoX1RhZFUyLVhQYndmQzdwNlpZajhwUXRHUTc5T2ZMNjhYVTMyRGlGc3dwQ1V3c282SzU0WHAwQWRNa1pwdkNvR1RlY21XSkgw?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2025-12-25T08:00:00.000Z",
+      "discoveredAt": "2026-12-23T02:11:06.555Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "601d33b92c4",
       "title": "MSPGCL scouting for partner to get biomass pellets for Koradi Thermal Power Station - thehitavada.com",
       "summary": "MSPGCL scouting for partner to get biomass pellets for Koradi Thermal Power Station thehitavada.com",
@@ -8024,36 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-17T21:05:31.000Z",
       "discoveredAt": "2026-09-24T17:31:29.961Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "0ee279f1245",
-      "title": "🌱 How Are Biomass Briquettes Produced? Biomass Briquettes are made by converting renewable agricultural and wood-based residues into a dense, efficient industrial fuel. 🔹 Key Raw Materials • Sawdust & Wood Waste • Rice Husk • Rice Straw • Jute Stick - linkedin.com",
-      "summary": "🌱 How Are Biomass Briquettes Produced? Biomass Briquettes are made by converting renewable agricultural and wood-based residues into a dense, efficient industrial fuel. 🔹 Key Raw Materials • Sawdust & Wood Waste • Rice Husk • Rice Straw • Jute Stick linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNENwRExpcVItRUJyaTRDVWhiU01WcUZkYW0tSEdDVU5VSE5CLVF2Z3hpNEFtbXdEdXRKekpWUmsyTHEyQWxiNVg0ZVZ6T3BRNHpLdXd0cGJNUWNWdzVIb1FEV3I5MEl3SnJlNHBscEd0MnYyR1plRmlobTBDTnNHOEJra3B2Z29QaEVaVjR5Y0N2VXV5bTFvWXRwcFlnbUw2ajExcGJ0bFNWNjA0dmxESENFUVFRZHZuUnljbl8ya05rZmVyMS0w?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-17T21:05:31.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.652Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "591635aa234",
-      "title": "On 8 December, as part of the European Biocarbon & Biomass Summit in Amsterdam organized by Hawkins Wright Ltd, CPM and Yilkins will host an exclusive study tour focused on torrefaction and black pellet production. Participants will gain practical insight - LinkedIn",
-      "summary": "On 8 December, as part of the European Biocarbon & Biomass Summit in Amsterdam organized by Hawkins Wright Ltd, CPM and Yilkins will host an exclusive study tour focused on torrefaction and black pellet production. Participants will gain practical insight LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbk9rdmtDa2ZTcDJCZUViMkpBU1RJWmxNUHUzRGduWnFVRWMzRTk1SmdBbThoVm1tUV94OU5adzYwZ0JNRUhxQW1ZcnBEeGxvZzZaY19XdnB4RENMN1dIdl8zNVZQbkdBSVBMLVZVLTVHZ25uYnluRThnV1JRTm1pWWItOEdsdFd3Q1FOaHE3dkc2cVo4dU9pd2xzS1Fqd0k1SFVlOVhhZkJ3VlE2VHlKYkZqV2YzbndpM0E?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-17T07:00:52.000Z",
-      "discoveredAt": "2026-09-23T19:00:11.399Z",
       "channel": "linkedin",
       "isNew": false
     }
