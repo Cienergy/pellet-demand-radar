@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T16:31:43.918Z",
-  "crawlDurationMs": 20543,
+  "updatedAt": "2026-12-23T21:31:49.752Z",
+  "crawlDurationMs": 24214,
   "stats": {
     "total": 500,
-    "tenders": 223,
+    "tenders": 224,
     "purchase": 133,
-    "news": 144,
-    "portals": 127,
-    "linkedin": 325,
-    "newThisCrawl": 13,
+    "news": 143,
+    "portals": 129,
+    "linkedin": 323,
+    "newThisCrawl": 38,
     "withCompany": 153
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -128,22 +128,22 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 11,
+      "count": 13,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 10,
+      "count": 12,
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 0,
-      "error": "Status code 429"
+      "count": 34,
+      "error": null
     },
     {
       "ok": true,
@@ -160,11 +160,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 0,
-      "error": "Status code 429"
+      "count": 6,
+      "error": null
     },
     {
       "ok": true,
@@ -174,11 +174,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "GeM / eProcure mentions",
       "query": "(GeM OR eprocure OR \"Central Public Procurement\") (\"biomass pellet\" OR \"agro residue\") (bid OR tender)",
       "count": 0,
-      "error": "Status code 429"
+      "error": null
     }
   ],
   "watchCompanies": [
@@ -557,6 +557,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-23T16:31:24.682Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "7f74741615e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c3daee9d04fc3864ba373c33b9c3d&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-23T21:31:26.968Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1368,7 +1383,7 @@
       "summary": "Vedanta Power invites Expressions of Interest (EOI) from eligible Indian suppliers for the supply of agro-based, non-torrefied and torrefied biomass pellets to its 1200 MW thermal power plant at Vedanta Limited Chhattisgarh Thermal Power Plant (VLCTPP). Th LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWU1bTVZTHd5WndSUzBCcThOMGdMc2FIMjJHN3l4aUdMdHVZMDRWbkpxNk90emZhRU5UV0N0TE5vU3Y0ZEIzWE5ZZUhCS3pOSU5kR25DYnpOcy1iUHlMUUY2TUNTcDhDeDdXRFZDOHpKSkNwRmtBNUJ1V3ZpbEliSW13LWd2TnZoSnpqSkZQTUFuLWI2WjNJTlVLRUxNdzNhMXdyajVFVjVIN2JuSHUtNDRnZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "Vedanta"
@@ -1518,7 +1533,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUkwZXdtclhVeTNSU2NKRWxyNEtFYnc5cWZlTW9IaHhTdG5Tb0tGQTdpOTJ3RWRNc1IyTFdrZlRIeXp1U0F0YU5rTHJTVEltZnE3dnZoX1BiZWs2WmVISkczci04MVQtNHlwamUxWG1Fb01wblI3bHNUaW9MQVhuUzJQNXU?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1535,7 +1550,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVF1YklqaVB4bVZZQVlnLXBqNXZHSVROUmFndmhtLUJxSW94ZDRRMjdJQXhhSzMzek8za08tOEZ6ZEdwUFF3QjM2ZkYwNndHTWx1ckZ2M0hvNm5FRUtDRUVjd055QXFuSzJOSXZPdGR4UVVyZ1l6R2RydzZYUGcwWk1EX2w?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1890,7 +1905,7 @@
       "summary": "Biomass Pellets: From Opportunity to Execution for MSMEs LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG1fcGJvTUktOU1XWEU3a2lWN0dSeUdNbVFjOElUWVlFQ3JhZjZDQVBlZ1I4aUhsajVnV0lCeEdyaEZ3T3FGVW1OamtTWFpKejJlUGtHUzVDdjVsc2djLWh3UWpDaVYtR2syRnV0dGotRVJrYUt2cWtmMXpyazEtWkh6SC1uZE5hY3ltNDd1R25pbDNIZlNkUDgtSEJmSGNzeklF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -3426,8 +3441,8 @@
       "summary": "NTPC invites bids for supply of biomass pellets for its 17 thermal plants Manufacturing Today India",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXdXMkRNZlJNVl9sRDRJa3lyUkZoS2gzUUVNOWthLUZZckVYdjlyWld4THBFVkRiZ2U3b0JqUndYbk9rOEM5SGV3NEJDbWJaV0ppV19RSl9GWnpfOUV6MC1VZDhueVgtQjNtUDA4eUtrUTg2WXdxSkRSX0staEI2UmYwdDFua0dwMldZYkVPMVYyTW85cjQ5OVN0alpyNXFJNThiZV9LckJxM05YSVQzZ0RxWUdxZ0dSdnc?oc=5",
       "source": "google_news",
-      "sourceLabel": "Cofiring / NTPC",
-      "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
+      "sourceLabel": "State utilities",
+      "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -4058,7 +4073,7 @@
       "summary": "Satish Upadhyay - Director General, Centre of Sustainability for Pure Earth | Chairperson, Biomass Global Associates Forum IFGE | Hydro Energy | Thermal Power | Bioenergy | Fuel management | Quality Assurance & Audits |Project Management LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NzJQNlVhNTROOG1EUmplUld1c3JTZHk2aC12cDAtYm5NVEZHQ0JnRjZVckVDb1JQUG5pMXZVNmFLNUxPaTNvMVRycjdpMnc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 74,
@@ -4281,7 +4296,7 @@
       "summary": "India's Biomass Pellet Industry: Demand, Opportunities and Supply Challenges LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZvb2JNTVcyTWdnX2RidTdUeWtBcUlOX1ZoYk56QVdmb1o3Mkcta1prVGJGdjRRWXB5cFI0Ml9qS09SRkx4Rm42WGh4QVh2a3V1eGZpLVFLMFJuaDFXaHpObkJTSV9xMjI4eXNFWndPVUZlSzhqUGU3M2Frd3IzaFZPM25ZX1hKbS1pYktiSG04Zw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "purchase",
       "companies": [],
       "score": 93,
@@ -5884,6 +5899,21 @@
       "isNew": false
     },
     {
+      "id": "01cc36b7134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c3daee9d04fc3864ba373c33b9c3d&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-23T21:31:26.968Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "1e94a8541ae",
       "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
       "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
@@ -6471,7 +6501,7 @@
       "summary": "Five Mistakes New Entrepreneurs Make When Entering the Biomass Business LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1FaSExZVEJZaWo0akl5eV9NS3RsS05zTEtxQWJsdUVRcFF5cHZpMVBIMXpYSW9VT3paLWtLUllFYU4wYTlkUHFZdnR3UjN6S1IzV09hWFhNTlFPOUcwbjk0WnpBTmg3dVZCUUN4dVZJc1FvS2xfWW9BNWpxWmM4WExDN2xLTzFQWnVqc2VaZTFkSUJKZk1IaHJESUxqQ1o5RGZ0QzlB?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -7193,7 +7223,7 @@
       "summary": "Sagar Agarwal - 𝐂𝐡𝐚𝐢𝐫𝐦𝐚𝐧, Shubhshree Biofuels Energy Ltd. | 𝐂𝐨-𝐅𝐨𝐮𝐧𝐝𝐞𝐫, Trio Renewable Engineering Pvt. Ltd. | Biomass & Renewable Energy LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbFZUZndjRmJtZlRQSEpYMDdQdS0wSm9vWF9sd1R5a0VsOVZlNWJNazM3VnM3YUI3NkprVkZ5TFhfWDA1R0FGZVN1ajJON2tiNGdSejlRaTY0VkJn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -8024,36 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-20T07:00:00.000Z",
       "discoveredAt": "2026-09-21T07:55:09.386Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "441d2e0e241",
-      "title": "Xinli Boiler Knowledge Tips -There are Many Types of Biomass Boilers, Why Choose Circulating Fluidized Bed Boilers Sometimes? Biomass boilers have a wide range of categories and applications, among which biomass fluidized bed boilers have become t - LinkedIn",
-      "summary": "Xinli Boiler Knowledge Tips -There are Many Types of Biomass Boilers, Why Choose Circulating Fluidized Bed Boilers Sometimes? Biomass boilers have a wide range of categories and applications, among which biomass fluidized bed boilers have become t LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN3d4U01CajdTYnhWalAwNHVFY29ocUFhUi0zYnE2alBPc1RmR0YyRmYxSHhmcTFqU3BXSWZZNVJmYjNjSG5sZ090LW5yM0tUbi1qdnRZZnItRzRDZHVnLTlrTlNjaDYxMWJ0SGJQVExlWjd3NUxQbG1hbDRmcEM1ZnlIcTY0c0Z6dy0ta3BLSllWSGo1bm5CSzc0MmJsUHI3T2xhd2tBaWJ5eHQwQnUxZGVLaTExMF9vQkVVZEV3cURUWkt6LW14cnhn?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-20T02:41:59.000Z",
-      "discoveredAt": "2026-09-25T10:08:52.930Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "7b99dd9323e",
-      "title": "🔥 Biomass Pellet Production | Process Engineering. Biomass pellets and briquettes convert agricultural residues, sawdust, and forestry waste into dense, transportable solid biofuels. ⚙️ Key Process Stages: 1️⃣ Raw Material Collection & Cleaning 2️⃣ Size - LinkedIn",
-      "summary": "🔥 Biomass Pellet Production | Process Engineering. Biomass pellets and briquettes convert agricultural residues, sawdust, and forestry waste into dense, transportable solid biofuels. ⚙️ Key Process Stages: 1️⃣ Raw Material Collection & Cleaning 2️⃣ Size LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXdjUEx3SnZpbWFCVVJGV3VucE5BaFpnT2EtNDNDTmtiYVZWSFhEejZxZ0ZHQ2dXWlMtWGJwSENkRWtCOXhmZk5lTk5JX01VeVFSaUFRTGhJckx2N3FxZlJlTW9DMHFPakNnZ0dhU2xzanlTQUV4d01yU3F6Vkg3d1BiMkxrbENvdGw5ekdEYkdPYWpWSmQwWW92Zy04LXhnb1B1N3J3aGFrTEl6aEZoaENTQnVVMVNlTXlpdGE0aFJ5QQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-19T07:00:00.000Z",
-      "discoveredAt": "2026-09-28T08:37:59.249Z",
       "channel": "linkedin",
       "isNew": false
     }
