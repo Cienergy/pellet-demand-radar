@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T16:24:11.529Z",
-  "crawlDurationMs": 20080,
+  "updatedAt": "2026-12-24T21:28:25.675Z",
+  "crawlDurationMs": 20353,
   "stats": {
     "total": 500,
-    "tenders": 227,
+    "tenders": 228,
     "purchase": 133,
-    "news": 140,
-    "portals": 133,
-    "linkedin": 319,
-    "newThisCrawl": 39,
+    "news": 139,
+    "portals": 134,
+    "linkedin": 318,
+    "newThisCrawl": 38,
     "withCompany": 153
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 39,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -617,6 +617,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-24T16:23:52.583Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "7695588115e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d8e6612ef496e81e88f3b6d690b2b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-24T21:28:06.489Z",
       "channel": "portal",
       "isNew": true
     },
@@ -5971,7 +5986,7 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-24T16:23:52.583Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e94a8541ae",
@@ -7260,7 +7275,7 @@
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "discoveredAt": "2026-12-24T16:23:53.711Z",
       "channel": "linkedin",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5e9a129825a",
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-21T04:58:38.000Z",
       "discoveredAt": "2026-09-26T06:35:13.639Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "79ca5ab923c",
-      "title": "🌾 From Farm-Stored Paddy Straw Bale to CBG Fuel — The Complete Journey What looks like an agricultural residue in the field can become a valuable renewable gaseous fuel—but paddy straw requires the right preparation before it reaches the anaerobic di - LinkedIn",
-      "summary": "🌾 From Farm-Stored Paddy Straw Bale to CBG Fuel — The Complete Journey What looks like an agricultural residue in the field can become a valuable renewable gaseous fuel—but paddy straw requires the right preparation before it reaches the anaerobic di LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3VHVGxyZFo4Wm5zR0tQWW5tS1ZJbERReDBBbXFFUU1qTW9LcHBmS3FhdU1XLVRDRmZRS18wMnVDODNLWUYtaWtuRFVQNF95VE5kRGYtOVBnbHVBUXlXZ0gyN2ZtWFRxcVd1cFFZQloxc2tZVWxWQ1NDT3FpTzdRSmZZNHRZNTZDREVET3VVODhjYnc5VzducGhwMnUwNUx3TVdzQkJiYnFkWG02V1kwbzBFV0Y4WXRkWkFDYmJWTTltS0k?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-20T14:05:16.000Z",
-      "discoveredAt": "2026-09-22T21:14:05.267Z",
       "channel": "linkedin",
       "isNew": false
     }
