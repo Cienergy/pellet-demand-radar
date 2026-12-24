@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T21:31:49.752Z",
-  "crawlDurationMs": 24214,
+  "updatedAt": "2026-12-24T01:51:05.826Z",
+  "crawlDurationMs": 21085,
   "stats": {
     "total": 500,
-    "tenders": 224,
+    "tenders": 225,
     "purchase": 133,
-    "news": 143,
-    "portals": 129,
-    "linkedin": 323,
-    "newThisCrawl": 38,
+    "news": 142,
+    "portals": 130,
+    "linkedin": 322,
+    "newThisCrawl": 35,
     "withCompany": 153
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 34,
+      "count": 35,
       "error": null
     },
     {
@@ -572,6 +572,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-23T21:31:26.968Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "065c360215e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c7a754ff44ee1a1beb491f3bab700&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-24T01:50:45.992Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1550,7 +1565,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVF1YklqaVB4bVZZQVlnLXBqNXZHSVROUmFndmhtLUJxSW94ZDRRMjdJQXhhSzMzek8za08tOEZ6ZEdwUFF3QjM2ZkYwNndHTWx1ckZ2M0hvNm5FRUtDRUVjd055QXFuSzJOSXZPdGR4UVVyZ1l6R2RydzZYUGcwWk1EX2w?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -5911,7 +5926,7 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-23T21:31:26.968Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e94a8541ae",
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-20T09:08:43.000Z",
       "discoveredAt": "2026-09-29T16:28:48.682Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "6c755e46241",
-      "title": "🌱 NAPIER GRASS: FROM FARM TO CLEAN GASEOUS FUEL Efficient CBG production begins with how we prepare the feedstock. At Proveg Engineering, our focus is on connecting farm harvesting with biomass preparation and controlled feeding into the CB - LinkedIn",
-      "summary": "🌱 NAPIER GRASS: FROM FARM TO CLEAN GASEOUS FUEL Efficient CBG production begins with how we prepare the feedstock. At Proveg Engineering, our focus is on connecting farm harvesting with biomass preparation and controlled feeding into the CB LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVFgyZWloZWZ1MFpsTVlrcmotNkxVcVk5dk81UVVMYUw4VTljbnRNaFpYLXA0Z3J2Mk1JLVJ6M3hPa2FCZXdJMUdXanFJNUpWd3E5dk5CWXJhVWxvaGROOERxUVVzX25kQTQybFBRSmRiblBnZExtYktzdWh0OFVfd1VrcFA4ZWxPaVpEOXJqQ1BlOFJFa1dGMnhWQXN5YmxvRG1RVDByUXRGVHE5NnpDcHV0ZFRJRTA0WXNSbVBiREY1aml4RHVGVDlCRmZqdw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-20T07:00:00.000Z",
-      "discoveredAt": "2026-09-21T07:55:09.386Z",
       "channel": "linkedin",
       "isNew": false
     }
