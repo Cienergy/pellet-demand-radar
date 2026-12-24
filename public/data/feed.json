@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T01:51:05.826Z",
-  "crawlDurationMs": 21085,
+  "updatedAt": "2026-12-24T08:44:11.389Z",
+  "crawlDurationMs": 25203,
   "stats": {
     "total": 500,
-    "tenders": 225,
+    "tenders": 226,
     "purchase": 133,
-    "news": 142,
-    "portals": 130,
-    "linkedin": 322,
-    "newThisCrawl": 35,
+    "news": 141,
+    "portals": 131,
+    "linkedin": 321,
+    "newThisCrawl": 37,
     "withCompany": 153
   },
   "sources": [
@@ -135,14 +135,14 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 16,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 35,
+      "count": 36,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -587,6 +587,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-24T01:50:45.992Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "25183b1c15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cdb4225a94c61b7bca173c938f580&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-24T08:43:46.901Z",
       "channel": "portal",
       "isNew": true
     },
@@ -1565,7 +1580,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVF1YklqaVB4bVZZQVlnLXBqNXZHSVROUmFndmhtLUJxSW94ZDRRMjdJQXhhSzMzek8za08tOEZ6ZEdwUFF3QjM2ZkYwNndHTWx1ckZ2M0hvNm5FRUtDRUVjd055QXFuSzJOSXZPdGR4UVVyZ1l6R2RydzZYUGcwWk1EX2w?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -3249,7 +3264,7 @@
       "summary": "Dharmesh Kumar kewat - Energy Transition and Sustainability| Power Utilities | Public & Climate Policy| Biofuels & Biomass Markets |Biomass Cofiring | ESG | Industrial Decarbonization | Stakeholder Engagement | Government Advisory LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VWVVoMHl5V3I5dkJIN3J0UDZ5SWlxU2ZGTkRIektoS1hRWDNQVkZQNHlkd0xjMHlfLUJIUzhfWFBHSmd4UHRleEpoampuZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 77,
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-20T09:08:43.000Z",
       "discoveredAt": "2026-09-28T08:37:58.382Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2710934b24a",
-      "title": "Standardization of CBG plant process is much necessary like Biomass Pellet plant . Each EPC proposes its own experience design for Plant Some proposes Single Pretreatment pit some proposes two Some are proposing agitators quality less or more The pip - linkedin.com",
-      "summary": "Standardization of CBG plant process is much necessary like Biomass Pellet plant . Each EPC proposes its own experience design for Plant Some proposes Single Pretreatment pit some proposes two Some are proposing agitators quality less or more The pip linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDJfMEZORFllMVBaM2Y1eTcxQnZUS2M1VEl6cmJZZGpGTnFHdGtiTDFpXy1iOW5NXzVJVl9IdkNVOWl5aHdGZVJmbW0yQ25ZdG1TcTRQY0x3SkhsSlgyaF9LZ2w5TzJGM09LYlhxZGdORHJySUR1UVNOLTJsRkkxTkdlTXBFMmVPbnBzV2IxNXQzUXpER1lqVTVLSzVyTEFPZzJzWDFXSUdHWGIyMmN1ZmU0SEtfb2dIUEJUaGZELWRIcW1wSmhJNTNrYw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-20T09:08:43.000Z",
-      "discoveredAt": "2026-09-29T16:28:48.682Z",
       "channel": "linkedin",
       "isNew": false
     }
