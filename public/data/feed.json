@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T01:44:42.774Z",
-  "crawlDurationMs": 20751,
+  "updatedAt": "2026-12-25T08:55:06.210Z",
+  "crawlDurationMs": 25044,
   "stats": {
     "total": 500,
-    "tenders": 228,
+    "tenders": 229,
     "purchase": 133,
-    "news": 139,
-    "portals": 135,
-    "linkedin": 317,
+    "news": 138,
+    "portals": 136,
+    "linkedin": 316,
     "newThisCrawl": 39,
     "withCompany": 153
   },
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 18,
+      "count": 19,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -634,6 +634,21 @@
       "discoveredAt": "2026-12-24T21:28:06.489Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "20c789c815e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e2f51d136415da3bcc7fb134998b4&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-25T08:54:42.171Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "342360ae171",
@@ -3341,7 +3356,7 @@
       "summary": "KPCL Invites Tender for 3.6 Lakh MT Biomass Pellet Supply for Thermal Power Stations LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHg0eVMzcUxQd1lhQkdNNmJVVlFxRHdIOXg4X2c0U3hTWHdpYTdMckllQklyY0tBUkRnQko2a3BpbGxOaVJLS1U3U2Z0bHBPb0dheVRnMnRVbnowaVVyaEozYmtYUk9aVW41WGdRUnhmdlVNVEw1YnFrZV8tLUZpb1Z3WG1zLURCUkE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "KPCL"
@@ -6001,7 +6016,7 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-25T01:44:22.936Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1e94a8541ae",
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-21T05:11:54.000Z",
       "discoveredAt": "2026-09-27T06:33:12.437Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "39e0fbc0255",
-      "title": "🌊🔥 HYDROTHERMAL LIQUEFACTION (HTL) | ADVANCED THERMOCHEMICAL CONVERSION OF WET BIOMASS Converting Wet Biomass & Organic Waste into Renewable Biocrude Hydrothermal Liquefaction (HTL) is an advanced thermochemical conve - linkedin.com",
-      "summary": "🌊🔥 HYDROTHERMAL LIQUEFACTION (HTL) | ADVANCED THERMOCHEMICAL CONVERSION OF WET BIOMASS Converting Wet Biomass & Organic Waste into Renewable Biocrude Hydrothermal Liquefaction (HTL) is an advanced thermochemical conve linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHZPRE9DcmgzUENVWTNwZEVzWTlpV3U2dl9YN1A4OWlicktkQlloZEsyMFBOZkxDVlQ0LUREYnU5R0RlTjIxUElmQi1FUHotMzd5WkxFNk93SEFRdkpqZ1ZjOVl0YnkzY2FNVVhaaTRqQ3JlaTZWSXJXb3Nnb05xM2E0S2dRaTZtUGRJLW1SdkdBNWlOZ0l4YThLenU2LW1lUXlmTTJjX1pNUDNiUk9rSmM3bF9TdzQ4MTBjQ1RnTldCaTYxemtTYTJUb0ZjVjRUSnhVQTRHcEJISEItdE5sOFI1T0owdHRQOWtZ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T05:11:54.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.653Z",
       "channel": "linkedin",
       "isNew": false
     }
