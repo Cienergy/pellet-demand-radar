@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T21:28:25.675Z",
-  "crawlDurationMs": 20353,
+  "updatedAt": "2026-12-25T01:44:42.774Z",
+  "crawlDurationMs": 20751,
   "stats": {
     "total": 500,
     "tenders": 228,
     "purchase": 133,
     "news": 139,
-    "portals": 134,
-    "linkedin": 318,
-    "newThisCrawl": 38,
+    "portals": 135,
+    "linkedin": 317,
+    "newThisCrawl": 39,
     "withCompany": 153
   },
   "sources": [
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 25,
+      "count": 24,
       "error": null
     },
     {
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 17,
+      "count": 18,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -633,7 +633,7 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-24T21:28:06.489Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "342360ae171",
@@ -5989,6 +5989,21 @@
       "isNew": false
     },
     {
+      "id": "5ebdf059134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dca76155f4ac99d5608da49121067&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-25T01:44:22.936Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "1e94a8541ae",
       "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
       "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
@@ -6446,7 +6461,7 @@
         "NTPC"
       ],
       "score": 70,
-      "publishedAt": "2018-10-22T07:00:00.000Z",
+      "publishedAt": "2018-10-21T07:00:00.000Z",
       "discoveredAt": "2026-09-24T00:51:22.211Z",
       "channel": "portal",
       "isNew": false
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-21T05:11:54.000Z",
       "discoveredAt": "2026-09-29T16:28:49.653Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "790a987524d",
-      "title": "🌊🔥 HYDROTHERMAL LIQUEFACTION (HTL) | ADVANCED THERMOCHEMICAL CONVERSION OF WET BIOMASS Converting Wet Biomass & Organic Waste into Renewable Biocrude Hydrothermal Liquefaction (HTL) is an advanced thermochemical conve - LinkedIn",
-      "summary": "🌊🔥 HYDROTHERMAL LIQUEFACTION (HTL) | ADVANCED THERMOCHEMICAL CONVERSION OF WET BIOMASS Converting Wet Biomass & Organic Waste into Renewable Biocrude Hydrothermal Liquefaction (HTL) is an advanced thermochemical conve LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbG1Uc0w1czFVRjJ4ZS1iNHdYU21tdHh3bjAzQzRSZ3pPQndBZ3d3MG52TW9rb2RKWEd6ZDBSWjNTWVZtYlF5SzlhMHh4REtMUkNRWXlRUEk1NlZNT0VvM1E2c2pfWHFxMDdzdm5rWjB1WnN2WWs1T21DU090RXRCNm1RTlNEUFpsNUtMU0ZCdTUwWTRFNHh3SzR4aDl1U0pWVzBjbzRSMjNSM3lXX1BIVFY1WFd3bXJSbHJlZjN1aTBrSXc1SjFELUpLUk9YdTRyV1JlWkZhZldtcTFldDJwdklOV21XMFdj?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T04:58:38.000Z",
-      "discoveredAt": "2026-09-26T06:35:13.639Z",
       "channel": "linkedin",
       "isNew": false
     }
