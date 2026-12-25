@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-25T16:29:23.691Z",
-  "crawlDurationMs": 18519,
+  "updatedAt": "2026-12-25T21:33:02.246Z",
+  "crawlDurationMs": 18764,
   "stats": {
     "total": 500,
-    "tenders": 230,
+    "tenders": 232,
     "purchase": 133,
-    "news": 137,
-    "portals": 137,
-    "linkedin": 315,
-    "newThisCrawl": 38,
+    "news": 135,
+    "portals": 138,
+    "linkedin": 314,
+    "newThisCrawl": 40,
     "withCompany": 153
   },
   "sources": [
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "HPGCL tenders",
       "query": null,
       "count": 0,
-      "error": null
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -128,21 +128,21 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 15,
+      "count": 19,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 40,
       "error": null
     },
     {
@@ -662,6 +662,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-25T16:29:06.402Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "15f8805915e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ee0fccc1948f1a90b2751a6a66eb7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-25T21:32:44.486Z",
       "channel": "portal",
       "isNew": true
     },
@@ -3413,6 +3428,21 @@
       "discoveredAt": "2026-10-16T06:19:25.584Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "7060a7da255",
+      "title": "Industries are rapidly switching to biomass pellets for significant cost savings (often lowering fuel costs by 10% or more), regulatory compliance, and a reduced carbon footprint. They serve as a highly efficient, renewable substitute for fossil fuels by converting a - LinkedIn",
+      "summary": "Industries are rapidly switching to biomass pellets for significant cost savings (often lowering fuel costs by 10% or more), regulatory compliance, and a reduced carbon footprint. They serve as a highly efficient, renewable substitute for fossil fuels by converting a LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUm5GdE9FR0FlRjUyRW1kNmRHQURHYmkzSjk5VU1rSHFPQ1I4d2xQbEwxVVdwaHpzZzYtRFFiSlVtQzl1VFpsSmhpcHViNGRjV0xIVllEa0Fmc09ndzZzekpzdUlneVdWSHg1Z1F4MllBSUJTSVZPSTFFd2J4ZjBnYXAwSGx4c0tpT1lPSWVCN0NPR1JNM0x3TDNIWk81RHNweU1SU2Q4SGtZZi01VGU1Yi1tek9CcV9CMmtfTk83VmFNX0RKR0ZrTXJ3?oc=5",
+      "source": "linkedin",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "type": "tender",
+      "companies": [],
+      "score": 74,
+      "publishedAt": "2026-07-05T07:00:00.000Z",
+      "discoveredAt": "2026-12-25T21:32:45.697Z",
+      "channel": "linkedin",
+      "isNew": true
     },
     {
       "id": "00642d3b259",
@@ -8024,36 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-21T07:12:58.000Z",
       "discoveredAt": "2026-09-21T19:58:52.320Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "6b463455176",
-      "title": "Future of the Biomass Pellet Plant Market: Structural Insights and CAGR Projections from 2026 to 2033 - linkedin.com",
-      "summary": "Future of the Biomass Pellet Plant Market: Structural Insights and CAGR Projections from 2026 to 2033 linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjdpd042TDZmdUlsY0VfRXNWZ2R5d3lGYk4xSG1QQTV5bDI2N2FneG1RdlNacmhsWF80Uy1xN3RheU9JZGs5VTQ5bW5YN0plQ0FBVGRXZ3dZTFgzS2ZkcFQ4VzFfX0Jld0F0eHlOenM1WHRCNHN1aEVEWTNaa2FyYS1CWmg0WVpuUXF4NGxyQ0RNOTdodVpxcW85cng?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T07:12:58.000Z",
-      "discoveredAt": "2026-09-29T16:28:48.684Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "412cd0a318c",
-      "title": "Navigating the Biomass Pellet Hot Blast Stove Market: Expert Analysis and Market Forecast for period from 2026 to 2033 - LinkedIn",
-      "summary": "Navigating the Biomass Pellet Hot Blast Stove Market: Expert Analysis and Market Forecast for period from 2026 to 2033 LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmdTNGRMRENpTVFGcEwxbG5sVWdtME5ZejZUV2FZMjVDb0NNNHdQY05VSS1PREhQelZPOVRYZzAtYldseFBJS1FFNGszcUhSZ1pRUVEzckJNT0xwWFdnZHVqLW5vaDNJVVMxWkt4UWlRQ0E4dkY2c1JkUDN4U0VsVmljZ1NuTzY2d2M4TllnemY0RHo1WEplU2tUWFV5VHBFYXBR?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T07:02:53.000Z",
-      "discoveredAt": "2026-09-23T22:14:35.771Z",
       "channel": "linkedin",
       "isNew": false
     }
