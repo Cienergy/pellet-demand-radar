@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T08:32:39.338Z",
-  "crawlDurationMs": 19301,
+  "updatedAt": "2026-12-26T15:15:24.461Z",
+  "crawlDurationMs": 25048,
   "stats": {
     "total": 500,
-    "tenders": 234,
+    "tenders": 235,
     "purchase": 133,
-    "news": 133,
-    "portals": 141,
-    "linkedin": 311,
-    "newThisCrawl": 39,
+    "news": 132,
+    "portals": 143,
+    "linkedin": 309,
+    "newThisCrawl": 40,
     "withCompany": 153
   },
   "sources": [
@@ -45,7 +45,7 @@
       "label": "GSECL tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 18,
+      "count": 17,
       "error": null
     },
     {
@@ -707,6 +707,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-26T08:32:21.382Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "7bfdf42115e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd9f4fc514ac1b7595263146e2fd1&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-26T15:15:00.800Z",
       "channel": "portal",
       "isNew": true
     },
@@ -6106,6 +6121,21 @@
       "publishedAt": "2026-12-18T03:03:26.000Z",
       "discoveredAt": "2026-12-26T08:32:21.382Z",
       "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "01d2b714134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd9f4fc514ac1b7595263146e2fd1&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-26T15:15:00.800Z",
+      "channel": "portal",
       "isNew": true
     },
     {
@@ -8023,36 +8053,6 @@
       "companies": [],
       "score": 70,
       "publishedAt": "2026-09-23T10:31:46.000Z",
-      "discoveredAt": "2026-09-29T16:28:48.681Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "107b6bf5145",
-      "title": "How to Choose the Right Biomass Pellet Machine Manufacturer in India - LinkedIn",
-      "summary": "How to Choose the Right Biomass Pellet Machine Manufacturer in India LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzFva2todUY0SHYyWERoaGw4bnowUDNtZk12WW1tT1NZZ2xyMGpCekhPR29BT2FQc21LSlNERWVaQmxCa0ZGd3VYWUxjVW1jSHhKczM0M09mMnZFQVJfdUgwWkRFTWlVcXcyaF9tX2xIbTFfcmZ6VGRuUkJsdmpFcDJneTZjbkJPX2NuOVBOVy1nTU0?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-23T09:37:55.000Z",
-      "discoveredAt": "2026-09-25T10:08:52.050Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "793093c8149",
-      "title": "How to Choose the Right Biomass Pellet Machine Manufacturer in India - linkedin.com",
-      "summary": "How to Choose the Right Biomass Pellet Machine Manufacturer in India linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzFva2todUY0SHYyWERoaGw4bnowUDNtZk12WW1tT1NZZ2xyMGpCekhPR29BT2FQc21LSlNERWVaQmxCa0ZGd3VYWUxjVW1jSHhKczM0M09mMnZFQVJfdUgwWkRFTWlVcXcyaF9tX2xIbTFfcmZ6VGRuUkJsdmpFcDJneTZjbkJPX2NuOVBOVy1nTU0?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-23T09:37:55.000Z",
       "discoveredAt": "2026-09-29T16:28:48.681Z",
       "channel": "linkedin",
       "isNew": false
