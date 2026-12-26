@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T01:44:38.156Z",
-  "crawlDurationMs": 18351,
+  "updatedAt": "2026-12-26T08:32:39.338Z",
+  "crawlDurationMs": 19301,
   "stats": {
     "total": 500,
-    "tenders": 233,
+    "tenders": 234,
     "purchase": 133,
-    "news": 134,
-    "portals": 139,
-    "linkedin": 313,
-    "newThisCrawl": 38,
+    "news": 133,
+    "portals": 141,
+    "linkedin": 311,
+    "newThisCrawl": 39,
     "withCompany": 153
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 39,
+      "count": 40,
       "error": null
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -692,6 +692,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-26T01:44:20.538Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "3522575615e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f7b95d5604bcbad3517b1fc4e95f7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-26T08:32:21.382Z",
       "channel": "portal",
       "isNew": true
     },
@@ -6079,6 +6094,21 @@
       "isNew": false
     },
     {
+      "id": "4be136dd134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f7b95d5604bcbad3517b1fc4e95f7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-26T08:32:21.382Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "1e94a8541ae",
       "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
       "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
@@ -8024,36 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-23T09:37:55.000Z",
       "discoveredAt": "2026-09-29T16:28:48.681Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "607b1eb0232",
-      "title": "From FID to Startup | September 21, 2026 Three U.S. industrial developments worth reading this week, covering plant modernization, woody biomass and landfill gas. 1. Paper packaging: Supremex expands capabilities across three U.S. plants Supremex ann - LinkedIn",
-      "summary": "From FID to Startup | September 21, 2026 Three U.S. industrial developments worth reading this week, covering plant modernization, woody biomass and landfill gas. 1. Paper packaging: Supremex expands capabilities across three U.S. plants Supremex ann LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcm5peG9kb0gzNFlGNHpPX3NVZjY5dE9HcGJRazhDSktYdy1JOUt0RFI0Q0FGcTBWQnFSZDF1Rm5Ld2RzMnZRQnE4LXc2bk1lUU9TRmpKNmR6Zk5LM2tVZjN5a1NpR0JXaWRtY09sS3JDVld3UDg1azZmdXlweWgwRVFhLVdkX2RFMEpnZDZuVXFOOUx6UzZlcjdrYzgxMW5qcTJlcFI3ZktoQ19qSTJGdnRWY1FGc2NwbHJqZg?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T15:38:03.000Z",
-      "discoveredAt": "2026-09-26T11:47:04.392Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "77ad8efd236",
-      "title": "From FID to Startup | September 21, 2026 Three U.S. industrial developments worth reading this week, covering plant modernization, woody biomass and landfill gas. 1. Paper packaging: Supremex expands capabilities across three U.S. plants Supremex ann - linkedin.com",
-      "summary": "From FID to Startup | September 21, 2026 Three U.S. industrial developments worth reading this week, covering plant modernization, woody biomass and landfill gas. 1. Paper packaging: Supremex expands capabilities across three U.S. plants Supremex ann linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcm5peG9kb0gzNFlGNHpPX3NVZjY5dE9HcGJRazhDSktYdy1JOUt0RFI0Q0FGcTBWQnFSZDF1Rm5Ld2RzMnZRQnE4LXc2bk1lUU9TRmpKNmR6Zk5LM2tVZjN5a1NpR0JXaWRtY09sS3JDVld3UDg1azZmdXlweWgwRVFhLVdkX2RFMEpnZDZuVXFOOUx6UzZlcjdrYzgxMW5qcTJlcFI3ZktoQ19qSTJGdnRWY1FGc2NwbHJqZg?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-21T15:38:03.000Z",
-      "discoveredAt": "2026-09-29T16:28:49.175Z",
       "channel": "linkedin",
       "isNew": false
     }
