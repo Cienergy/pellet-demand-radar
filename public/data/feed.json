@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T19:40:33.452Z",
-  "crawlDurationMs": 25044,
+  "updatedAt": "2026-12-26T23:36:30.438Z",
+  "crawlDurationMs": 25035,
   "stats": {
     "total": 500,
-    "tenders": 236,
+    "tenders": 237,
     "purchase": 133,
-    "news": 131,
-    "portals": 144,
-    "linkedin": 308,
-    "newThisCrawl": 39,
+    "news": 130,
+    "portals": 145,
+    "linkedin": 307,
+    "newThisCrawl": 38,
     "withCompany": 153
   },
   "sources": [
@@ -135,14 +135,14 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 17,
+      "count": 16,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 38,
+      "count": 41,
       "error": null
     },
     {
@@ -737,6 +737,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-26T19:40:09.433Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "545cfec615e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304f66ab074f8289679ca85ccc0895&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-26T23:36:06.861Z",
       "channel": "portal",
       "isNew": true
     },
@@ -3110,8 +3125,8 @@
       "summary": "NTPC Vidyut invites bids for Setting, Operating 100 TPD Biomass Pellet Plant and Supply of Biomass Pellets for 15 years at GHTP PSU Connect",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPd0kzWU1tRmhkTlppaFB6Y3F1b211b0ZrZzZqa0tYcm5NQ2xaMnhIVDdrQm54ZHZmSzJEQ3NLQTlQNG1icEpjYkRpNjZPMmFYQ0RqUkoxNmNpaVBrUF9UWXVkOFBvRUo4alFVd2NCLVgzbS1TbkVRUUg5dnF5VzRrOTM4WEdFcmZ5aGF6c0tST1dnYzRpT1hjLVJONGdJYkx5VktTeG02bmZjc0pSX2gwRkhCeW9GLVBsencxX1FRb0pfSU1KT1NzVzJJdHJBYWtWLWhsTU1HeDEyWk8zSHJBWjN5SWNuS25EQ0VHc3JtdXhab3ZiZjFaU0RWUQ?oc=5",
       "source": "google_news",
-      "sourceLabel": "Cofiring / NTPC",
-      "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
+      "sourceLabel": "Pellet NITs IN",
+      "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -3399,7 +3414,7 @@
       "summary": "Dharmesh Kumar kewat - Energy Transition and Sustainability| Power Utilities | Public & Climate Policy| Biofuels & Biomass Markets |Biomass Cofiring | ESG | Industrial Decarbonization | Stakeholder Engagement | Government Advisory LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VWVVoMHl5V3I5dkJIN3J0UDZ5SWlxU2ZGTkRIektoS1hRWDNQVkZQNHlkd0xjMHlfLUJIUzhfWFBHSmd4UHRleEpoampuZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [],
       "score": 77,
@@ -3429,7 +3444,7 @@
       "summary": "NTPC Issues Major Tender for Agro-Residue Biomass Pellets in Chhattisgarh, Odisha, Maharashtra, Madhya Pradesh & Jharkhand LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkRCenN6ZFppQlliRE1Hb3NDUXdfa1dtNmhJcUJ3dEI0YnQ2dHB4Q0JrYjNxck04ckRRSm5KZVlQaXB4ekhqdmJnclo5NzVUd0dJVklnZzBtTjItUE1CRlZoUlYxWmhOc3lmSUUyM0dONGJvN0hEUm5KVXFlRE5fUFZCdjlaQ25DdUE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -3446,7 +3461,7 @@
       "summary": "KPCL Invites Tender for 3.6 Lakh MT Biomass Pellet Supply for Thermal Power Stations LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHg0eVMzcUxQd1lhQkdNNmJVVlFxRHdIOXg4X2c0U3hTWHdpYTdMckllQklyY0tBUkRnQko2a3BpbGxOaVJLS1U3U2Z0bHBPb0dheVRnMnRVbnowaVVyaEozYmtYUk9aVW41WGdRUnhmdlVNVEw1YnFrZV8tLUZpb1Z3WG1zLURCUkE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · utilities",
+      "sourceLabel": "LinkedIn news · sellers seeking buyers",
       "type": "tender",
       "companies": [
         "KPCL"
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-24T03:40:36.000Z",
       "discoveredAt": "2026-09-24T20:45:16.656Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "1f7d2223260",
-      "title": "Industrial heat starts with the fuel but biomass pellet performance doesn’t stop at calorific value. Two biomass pellet supplies can look similar on paper and still behave differently during actual boiler operation. Moisture, ash characteristics, pellet size, density, h - LinkedI",
-      "summary": "Industrial heat starts with the fuel but biomass pellet performance doesn’t stop at calorific value. Two biomass pellet supplies can look similar on paper and still behave differently during actual boiler operation. Moisture, ash characteristics, pellet size, density, h LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzJSVWp5QS1hczFMRUpBdGFvWmpLTzBqSVFEMGRtNk9fWm1jV0llN2hWLXQ4MGFsbEhVdklDUVVPQWZVVFhJWmlSeFR3RTFVamowOXNYWGVmVWZpQUpsdDdiYXYxRmprNU41Q2w5aGlUVnNzdnF6WnlYdDVhLXpoSUN4Xy11VGVOQkpSTlgxa29KMFZoeElmNDFvQmhJZ0xyMDExUTV4X0FOLU54U0tjS3pMbHBvRjN3REpEVVp0QkNEbElQekFfc1Y5bzJlU09p?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-23T10:31:46.000Z",
-      "discoveredAt": "2026-09-28T01:57:27.263Z",
       "channel": "linkedin",
       "isNew": false
     }
