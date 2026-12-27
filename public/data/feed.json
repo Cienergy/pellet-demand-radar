@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:00:24.366Z",
-  "crawlDurationMs": 25038,
+  "updatedAt": "2026-12-27T22:07:58.920Z",
+  "crawlDurationMs": 25057,
   "stats": {
     "total": 500,
     "tenders": 240,
@@ -8,7 +8,7 @@
     "news": 127,
     "portals": 148,
     "linkedin": 304,
-    "newThisCrawl": 38,
+    "newThisCrawl": 37,
     "withCompany": 153
   },
   "sources": [
@@ -93,7 +93,7 @@
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -798,7 +798,7 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-27T18:00:00.576Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "342360ae171",
