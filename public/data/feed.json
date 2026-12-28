@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T10:18:57.203Z",
-  "crawlDurationMs": 25044,
+  "updatedAt": "2026-12-28T21:06:23.794Z",
+  "crawlDurationMs": 25058,
   "stats": {
     "total": 500,
-    "tenders": 242,
+    "tenders": 245,
     "purchase": 133,
-    "news": 125,
-    "portals": 150,
-    "linkedin": 302,
-    "newThisCrawl": 39,
-    "withCompany": 153
+    "news": 122,
+    "portals": 154,
+    "linkedin": 298,
+    "newThisCrawl": 21,
+    "withCompany": 156
   },
   "sources": [
     {
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
-      "count": 0,
-      "error": "fetch failed"
+      "count": 3,
+      "error": null
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 23,
+      "count": 21,
       "error": null
     },
     {
@@ -139,17 +139,17 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 41,
-      "error": null
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -828,7 +828,7 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-28T10:18:33.360Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "342360ae171",
@@ -982,6 +982,57 @@
       "discoveredAt": "2026-09-19T06:08:28.583Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "06a2e3d24d",
+      "title": "Ch-7/F-567/Fuel PTPS dated 24.12.2026",
+      "summary": "Ch-7/F-567/Fuel PTPS dated 24.12.2026 Hiring of Auger Machine along with JCB, including Diesel, plus Biomass Sampling and Sample Preparation at PTPS, Panipat Summary",
+      "url": "https://hpgcl.org.in/tenderdetails/2785",
+      "source": "company_portal",
+      "sourceLabel": "HPGCL tenders",
+      "type": "tender",
+      "companies": [
+        "HPGCL"
+      ],
+      "score": 88,
+      "publishedAt": null,
+      "discoveredAt": "2026-12-28T21:06:01.189Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
+      "id": "061d4ee75d",
+      "title": "01/ 2027 Dated 24.12.2026 Tender ID 2026 HBC 567733 1",
+      "summary": "01/ 2027 Dated 24.12.2026 Tender ID 2026 HBC 567733 1 SAMPLE COLLECTION WITH AUGER MACHINE ARRANGED BY THE FIRM ALONG WITH SAMPLE PREPARATION & ANALYSIS OF BIOMASS PELLETS AT DCRTPP, YAMUNANAGAR (Tender ID 2026_HBC_567733_1) Summary",
+      "url": "https://hpgcl.org.in/tenderdetails/2786",
+      "source": "company_portal",
+      "sourceLabel": "HPGCL tenders",
+      "type": "tender",
+      "companies": [
+        "HPGCL"
+      ],
+      "score": 88,
+      "publishedAt": null,
+      "discoveredAt": "2026-12-28T21:06:01.189Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
+      "id": "2aa8e63470",
+      "title": "01/RGTPP/Fuel/F-324/2026-27 Dated 27.12.2026 Tender ID 2026 HBC 567852 1",
+      "summary": "01/RGTPP/Fuel/F-324/2026-27 Dated 27.12.2026 Tender ID 2026 HBC 567852 1 Annual Running Contract for Deployment of Mobile Auger Sampling Machine for Biomass Pellets Sampling at 2 x 600 MW RGTPP, HPGCL, Khedar, Hisar. (Tender ID 2026_HBC_567852_1) Summary",
+      "url": "https://hpgcl.org.in/tenderdetails/2787",
+      "source": "company_portal",
+      "sourceLabel": "HPGCL tenders",
+      "type": "tender",
+      "companies": [
+        "HPGCL"
+      ],
+      "score": 88,
+      "publishedAt": null,
+      "discoveredAt": "2026-12-28T21:06:01.189Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "5098d97cd9",
@@ -1638,7 +1689,7 @@
       "summary": "Vedanta Power invites Expressions of Interest (EOI) from eligible Indian suppliers for the supply of agro-based, non-torrefied and torrefied biomass pellets to its 1200 MW thermal power plant at Vedanta Limited Chhattisgarh Thermal Power Plant (VLCTPP). Th LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWU1bTVZTHd5WndSUzBCcThOMGdMc2FIMjJHN3l4aUdMdHVZMDRWbkpxNk90emZhRU5UV0N0TE5vU3Y0ZEIzWE5ZZUhCS3pOSU5kR25DYnpOcy1iUHlMUUY2TUNTcDhDeDdXRFZDOHpKSkNwRmtBNUJ1V3ZpbEliSW13LWd2TnZoSnpqSkZQTUFuLWI2WjNJTlVLRUxNdzNhMXdyajVFVjVIN2JuSHUtNDRnZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "tender",
       "companies": [
         "Vedanta"
@@ -1788,7 +1839,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUkwZXdtclhVeTNSU2NKRWxyNEtFYnc5cWZlTW9IaHhTdG5Tb0tGQTdpOTJ3RWRNc1IyTFdrZlRIeXp1U0F0YU5rTHJTVEltZnE3dnZoX1BiZWs2WmVISkczci04MVQtNHlwamUxWG1Fb01wblI3bHNUaW9MQVhuUzJQNXU?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -1805,7 +1856,7 @@
       "summary": "NTPC Dadri Biomass Pellet Tender 2026: A 3.78 Lakh MT Business Opportunity for Biomass Manufacturers and Traders LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVF1YklqaVB4bVZZQVlnLXBqNXZHSVROUmFndmhtLUJxSW94ZDRRMjdJQXhhSzMzek8za08tOEZ6ZEdwUFF3QjM2ZkYwNndHTWx1ckZ2M0hvNm5FRUtDRUVjd055QXFuSzJOSXZPdGR4UVVyZ1l6R2RydzZYUGcwWk1EX2w?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -2160,7 +2211,7 @@
       "summary": "Biomass Pellets: From Opportunity to Execution for MSMEs LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG1fcGJvTUktOU1XWEU3a2lWN0dSeUdNbVFjOElUWVlFQ3JhZjZDQVBlZ1I4aUhsajVnV0lCeEdyaEZ3T3FGVW1OamtTWFpKejJlUGtHUzVDdjVsc2djLWh3UWpDaVYtR2syRnV0dGotRVJrYUt2cWtmMXpyazEtWkh6SC1uZE5hY3ltNDd1R25pbDNIZlNkUDgtSEJmSGNzeklF?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [],
       "score": 90,
@@ -3489,7 +3540,7 @@
       "summary": "Dharmesh Kumar kewat - Energy Transition and Sustainability| Power Utilities | Public & Climate Policy| Biofuels & Biomass Markets |Biomass Cofiring | ESG | Industrial Decarbonization | Stakeholder Engagement | Government Advisory LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VWVVoMHl5V3I5dkJIN3J0UDZ5SWlxU2ZGTkRIektoS1hRWDNQVkZQNHlkd0xjMHlfLUJIUzhfWFBHSmd4UHRleEpoampuZw?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [],
       "score": 77,
@@ -3519,7 +3570,7 @@
       "summary": "NTPC Issues Major Tender for Agro-Residue Biomass Pellets in Chhattisgarh, Odisha, Maharashtra, Madhya Pradesh & Jharkhand LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkRCenN6ZFppQlliRE1Hb3NDUXdfa1dtNmhJcUJ3dEI0YnQ2dHB4Q0JrYjNxck04ckRRSm5KZVlQaXB4ekhqdmJnclo5NzVUd0dJVklnZzBtTjItUE1CRlZoUlYxWmhOc3lmSUUyM0dONGJvN0hEUm5KVXFlRE5fUFZCdjlaQ25DdUE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "NTPC"
@@ -3536,7 +3587,7 @@
       "summary": "KPCL Invites Tender for 3.6 Lakh MT Biomass Pellet Supply for Thermal Power Stations LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHg0eVMzcUxQd1lhQkdNNmJVVlFxRHdIOXg4X2c0U3hTWHdpYTdMckllQklyY0tBUkRnQko2a3BpbGxOaVJLS1U3U2Z0bHBPb0dheVRnMnRVbnowaVVyaEozYmtYUk9aVW41WGdRUnhmdlVNVEw1YnFrZV8tLUZpb1Z3WG1zLURCUkE?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [
         "KPCL"
@@ -4343,7 +4394,7 @@
       "summary": "Satish Upadhyay - Director General, Centre of Sustainability for Pure Earth | Chairperson, Biomass Global Associates Forum IFGE | Hydro Energy | Thermal Power | Bioenergy | Fuel management | Quality Assurance & Audits |Project Management LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NzJQNlVhNTROOG1EUmplUld1c3JTZHk2aC12cDAtYm5NVEZHQ0JnRjZVckVDb1JQUG5pMXZVNmFLNUxPaTNvMVRycjdpMnc?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · utilities",
       "type": "tender",
       "companies": [],
       "score": 74,
@@ -6244,6 +6295,21 @@
       "isNew": false
     },
     {
+      "id": "7039a34e134",
+      "title": "India's Kachra Seth launches Mumbai's biomass pellet plant",
+      "summary": "Mumbai's trees and landscaped grounds provide shade, biodiversity and much-needed green space ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32cf37b2ea40098610623173f6eafc&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-kachra-seth-launches-mumbais-biomass-pellet-plant%2far-AA2jRPDn&c=1144353661869330645&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "news",
+      "companies": [],
+      "score": 70,
+      "publishedAt": "2026-12-18T03:03:26.000Z",
+      "discoveredAt": "2026-12-28T21:05:59.910Z",
+      "channel": "portal",
+      "isNew": true
+    },
+    {
       "id": "1e94a8541ae",
       "title": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT - Hindustan Times",
       "summary": "Biomass shortfall: PSPCL challenges CAQM’s ₹4-crore penalty before NGT Hindustan Times",
@@ -7568,7 +7634,7 @@
       "summary": "Sagar Agarwal - 𝐂𝐡𝐚𝐢𝐫𝐦𝐚𝐧, Shubhshree Biofuels Energy Ltd. | 𝐂𝐨-𝐅𝐨𝐮𝐧𝐝𝐞𝐫, Trio Renewable Engineering Pvt. Ltd. | Biomass & Renewable Energy LinkedIn India",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbFZUZndjRmJtZlRQSEpYMDdQdS0wSm9vWF9sd1R5a0VsOVZlNWJNazM3VnM3YUI3NkprVkZ5TFhfWDA1R0FGZVN1ajJON2tiNGdSejlRaTY0VkJn?oc=5",
       "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
+      "sourceLabel": "LinkedIn news · pellet demand",
       "type": "news",
       "companies": [],
       "score": 70,
@@ -7994,66 +8060,6 @@
       "score": 70,
       "publishedAt": "2026-09-26T08:35:20.000Z",
       "discoveredAt": "2026-10-02T06:07:51.639Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2aee27e8219",
-      "title": "🌍 PROVEG ENGINEERING — ENCYCLOPEDIA OF BIOMASS PELLET PLANT MACHINERIES 🏆 AN UNBREAKABLE MILESTONE — 300+ BIOMASS PELLET PLANTS INSTALLED & SERVING From raw biomass to finished pellets, Proveg Engineering Grou - LinkedIn",
-      "summary": "🌍 PROVEG ENGINEERING — ENCYCLOPEDIA OF BIOMASS PELLET PLANT MACHINERIES 🏆 AN UNBREAKABLE MILESTONE — 300+ BIOMASS PELLET PLANTS INSTALLED & SERVING From raw biomass to finished pellets, Proveg Engineering Grou LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1lIVnBleUgxVV9BNFNTM3p2ekc3bDlWejl1VzVNb2U5M083d05FaFNjMjdtUkEzN1RHVDdKWloyRnl6Njl3dG1fNC0xejFZYURUc3gxSFdzQkQxZE1qdjBVcmRLVzFGRjh3UHF6RkZBV3N2VjJ5RFNFMHZKcXNIbVd0aGw3QUNHblo1c09BWHUySHU2Z3YzLXg2SWFsWGtNUllDNm1vRjJpaTVleGVNbE5ZbTN3SVVHX0VVd09QbVpxVzNldFdN?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-26T01:58:14.000Z",
-      "discoveredAt": "2026-09-27T20:21:58.555Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "632e1e3b21d",
-      "title": "🌍 PROVEG ENGINEERING — ENCYCLOPEDIA OF BIOMASS PELLET PLANT MACHINERIES 🏆 AN UNBREAKABLE MILESTONE — 300+ BIOMASS PELLET PLANTS INSTALLED & SERVING From raw biomass to finished pellets, Proveg Engineering Grou - linkedin.com",
-      "summary": "🌍 PROVEG ENGINEERING — ENCYCLOPEDIA OF BIOMASS PELLET PLANT MACHINERIES 🏆 AN UNBREAKABLE MILESTONE — 300+ BIOMASS PELLET PLANTS INSTALLED & SERVING From raw biomass to finished pellets, Proveg Engineering Grou linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1lIVnBleUgxVV9BNFNTM3p2ekc3bDlWejl1VzVNb2U5M083d05FaFNjMjdtUkEzN1RHVDdKWloyRnl6Njl3dG1fNC0xejFZYURUc3gxSFdzQkQxZE1qdjBVcmRLVzFGRjh3UHF6RkZBV3N2VjJ5RFNFMHZKcXNIbVd0aGw3QUNHblo1c09BWHUySHU2Z3YzLXg2SWFsWGtNUllDNm1vRjJpaTVleGVNbE5ZbTN3SVVHX0VVd09QbVpxVzNldFdN?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-26T01:58:14.000Z",
-      "discoveredAt": "2026-09-29T16:28:48.682Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5cf636ac237",
-      "title": "From biomass waste to high-value charcoal. Agro residues, forestry biomass and horticulture prunings can be transformed into a useful carbon-rich fuel through torrefaction. At Verda EnviroTech, our waste-to-charcoal solutions are designed to support resourc - linkedin.com",
-      "summary": "From biomass waste to high-value charcoal. Agro residues, forestry biomass and horticulture prunings can be transformed into a useful carbon-rich fuel through torrefaction. At Verda EnviroTech, our waste-to-charcoal solutions are designed to support resourc linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmFYUG9wTVFobVdQTzdXUlVSemZMS0M2RFNNLVljQXVsS01Sa3BOeXBDSUd4TjlfT3gta014ZURTa05nMXJpS2xrWkl1Vnc5Z0k3c3pqaVVXckJLaW94VGdCeVUwdWFDc1cwdjk2YjVJLTBjMGJudzliQWtPVHE4U0VuUElhUGZqZzJGb2RmX1hnN0JweU9sY294VVNVcWEySDRFWlpSWGZLYnFramR5TzlySS11VFot?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-25T07:50:24.000Z",
-      "discoveredAt": "2026-10-02T06:07:51.640Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "282e20d9233",
-      "title": "From biomass waste to high-value charcoal. Agro residues, forestry biomass and horticulture prunings can be transformed into a useful carbon-rich fuel through torrefaction. At Verda EnviroTech, our waste-to-charcoal solutions are designed to support resourc - LinkedIn",
-      "summary": "From biomass waste to high-value charcoal. Agro residues, forestry biomass and horticulture prunings can be transformed into a useful carbon-rich fuel through torrefaction. At Verda EnviroTech, our waste-to-charcoal solutions are designed to support resourc LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmFYUG9wTVFobVdQTzdXUlVSemZMS0M2RFNNLVljQXVsS01Sa3BOeXBDSUd4TjlfT3gta014ZURTa05nMXJpS2xrWkl1Vnc5Z0k3c3pqaVVXckJLaW94VGdCeVUwdWFDc1cwdjk2YjVJLTBjMGJudzliQWtPVHE4U0VuUElhUGZqZzJGb2RmX1hnN0JweU9sY294VVNVcWEySDRFWlpSWGZLYnFramR5TzlySS11VFot?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-25T07:50:24.000Z",
-      "discoveredAt": "2026-10-02T13:06:53.204Z",
       "channel": "linkedin",
       "isNew": false
     }
