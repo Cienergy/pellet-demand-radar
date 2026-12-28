@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T22:07:58.920Z",
-  "crawlDurationMs": 25057,
+  "updatedAt": "2026-12-28T02:21:18.551Z",
+  "crawlDurationMs": 25043,
   "stats": {
     "total": 500,
-    "tenders": 240,
+    "tenders": 241,
     "purchase": 133,
-    "news": 127,
-    "portals": 148,
-    "linkedin": 304,
-    "newThisCrawl": 37,
+    "news": 126,
+    "portals": 149,
+    "linkedin": 303,
+    "newThisCrawl": 39,
     "withCompany": 153
   },
   "sources": [
@@ -86,14 +86,14 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 22,
+      "count": 23,
       "error": null
     },
     {
       "ok": true,
       "label": "Bing · pellet tenders",
       "query": "\"biomass pellet\" (tender OR NIT OR \"notice inviting\" OR e-tender OR procurement) India",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -799,6 +799,21 @@
       "discoveredAt": "2026-12-27T18:00:00.576Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "549b924815e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31c78644df4feab241e01bee9985d8&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-28T02:20:54.780Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "342360ae171",
@@ -8039,21 +8054,6 @@
       "score": 70,
       "publishedAt": "2026-09-25T07:00:00.000Z",
       "discoveredAt": "2026-10-11T18:25:52.477Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2a5a7150278",
-      "title": "𝗙𝗿𝗼𝗺 𝗜𝗻𝗮𝘂𝗴𝘂𝗿𝗮𝘁𝗶𝗼𝗻 𝘁𝗼 𝗢𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻: 𝗔 𝗖𝗹𝗼𝘀𝗲𝗿 𝗟𝗼𝗼𝗸 𝗮𝘁 𝗢𝘂𝗿 𝟴𝟬 𝗧𝗣𝗗 𝗣𝗲𝗹𝗹𝗲𝘁 𝗣𝗹𝗮𝗻𝘁 𝗶𝗻 𝗥𝗲𝘄𝗮𝗿𝗶, 𝗛𝗮𝗿𝘆𝗮𝗻𝗮 We recently shared the inauguration of this 80 TPD biomass pellet plant in Rewari, Haryana. Now, here’s a closer l",
-      "summary": "𝗙𝗿𝗼𝗺 𝗜𝗻𝗮𝘂𝗴𝘂𝗿𝗮𝘁𝗶𝗼𝗻 𝘁𝗼 𝗢𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻: 𝗔 𝗖𝗹𝗼𝘀𝗲𝗿 𝗟𝗼𝗼𝗸 𝗮𝘁 𝗢𝘂𝗿 𝟴𝟬 𝗧𝗣𝗗 𝗣𝗲𝗹𝗹𝗲𝘁 𝗣𝗹𝗮𝗻𝘁 𝗶𝗻 𝗥𝗲𝘄𝗮𝗿𝗶, 𝗛𝗮𝗿𝘆𝗮𝗻𝗮 We recently shared the inauguration of this 80 TPD biomass pellet plant in Rewari, Haryana. Now, here’s a closer look at wha LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTUZmcm1kb3BLNWN3eERieTNxOFU2VjhsYXIxZVBndmF5OFhoMlJhYnlxem9Nc3J2RG93V1BLSzRqdGxoa2pCaWJuMWNBdUZQaHVVVUprcE15RXJkS285U2FKMzBkUnJkZ0dvSWljNG9sR0hfSGxxdWxOTktQYm8zMjIwRlhTUk5lV3pSckZRMzh6eEp5V0dhQUlJd3BEb1dmenBRbkxDdVlOS1lmZmNUc2E5ZkREaXV5X1hWdXJLMVoxMUNBamVmUFdZMVVRLWxYdTNj?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-25T07:00:00.000Z",
-      "discoveredAt": "2026-11-26T15:43:17.654Z",
       "channel": "linkedin",
       "isNew": false
     }
