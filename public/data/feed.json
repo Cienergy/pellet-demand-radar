@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T12:21:09.155Z",
-  "crawlDurationMs": 25058,
+  "updatedAt": "2026-12-29T20:25:19.532Z",
+  "crawlDurationMs": 17518,
   "stats": {
     "total": 500,
-    "tenders": 247,
+    "tenders": 248,
     "purchase": 133,
-    "news": 120,
-    "portals": 156,
-    "linkedin": 296,
+    "news": 119,
+    "portals": 157,
+    "linkedin": 295,
     "newThisCrawl": 40,
     "withCompany": 156
   },
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -128,14 +128,14 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 15,
+      "count": 13,
       "error": null
     },
     {
@@ -857,6 +857,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-29T12:20:45.206Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "56b50bee15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34171ffbac4f2b9706360f1d58f6de&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-29T20:25:03.211Z",
       "channel": "portal",
       "isNew": true
     },
@@ -8045,21 +8060,6 @@
       "score": 70,
       "publishedAt": "2026-09-27T07:00:00.000Z",
       "discoveredAt": "2026-10-19T22:17:34.528Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "7fb0ca3c261",
-      "title": "Day 3 | Types of Biomass Used for Pellet Production Biomass pellet quality starts with the right feedstock. Woody biomass, agricultural residues and dedicated energy crops each offer different characteristics for pellet production. Feedstock selection matters. 🌱 - LinkedIn",
-      "summary": "Day 3 | Types of Biomass Used for Pellet Production Biomass pellet quality starts with the right feedstock. Woody biomass, agricultural residues and dedicated energy crops each offer different characteristics for pellet production. Feedstock selection matters. 🌱 LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcVVXbXZRRm5QUjZTZXduUnB6dkNnTGhtS1VYY0NVMXFyb3lnbEg1VEZ4alBheFlVclluYVQzSnNmV0xrZ055c1pMX1lGME01S1RMRFNUb0l0S2hNX1VEZndJYl9GZDZUUVV2OGdGc2IwY1BKRUZ0YnRqRjE4cnFiczV6VFh2VHBrczFZZDQtU0FkQWFWaTNha1pvczAzZnN3dHdyWHBaajlHTVhkUmVncEdxVmFieGFVVUs2V1Y2Zm5QOEU2VzhGUDJTZklIMzk2TE5KekNR?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-27T07:00:00.000Z",
-      "discoveredAt": "2026-10-28T18:18:45.296Z",
       "channel": "linkedin",
       "isNew": false
     }
