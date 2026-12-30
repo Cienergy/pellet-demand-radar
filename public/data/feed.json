@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T16:57:21.353Z",
-  "crawlDurationMs": 23354,
+  "updatedAt": "2026-12-30T22:44:51.375Z",
+  "crawlDurationMs": 21974,
   "stats": {
     "total": 500,
-    "tenders": 251,
+    "tenders": 252,
     "purchase": 133,
-    "news": 116,
-    "portals": 160,
-    "linkedin": 292,
-    "newThisCrawl": 42,
+    "news": 115,
+    "portals": 161,
+    "linkedin": 291,
+    "newThisCrawl": 41,
     "withCompany": 156
   },
   "sources": [
@@ -16,7 +16,7 @@
       "ok": true,
       "label": "NTPC tender portal",
       "query": null,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 39,
+      "count": 37,
       "error": null
     },
     {
@@ -917,6 +917,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-30T16:56:58.675Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "0ed6ab3b15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35894ea1774e25863f78b5a2a35a7b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-30T22:44:30.316Z",
       "channel": "portal",
       "isNew": true
     },
@@ -8045,21 +8060,6 @@
       "score": 70,
       "publishedAt": "2026-09-28T07:00:00.000Z",
       "discoveredAt": "2026-09-29T21:01:08.637Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "30b9c07f23e",
-      "title": "Agricultural residues don’t always have to be treated as waste. With the right processing, materials such as crop residues, rice husk and other biomass can be converted into reliable fuels for industrial heat applications. At Biomass Energy, we’re focused on cre - LinkedIn",
-      "summary": "Agricultural residues don’t always have to be treated as waste. With the right processing, materials such as crop residues, rice husk and other biomass can be converted into reliable fuels for industrial heat applications. At Biomass Energy, we’re focused on cre LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2pzNGFrcWZSMzcwSDFTcG1XR3RQdXRpamFGWkNjMkJGSDV6R2otcmpBdzJRc29EaWlBd2FQZF8xUG1oVHFCc0U0RzYzLXJCanRaY1dxMUZFY2FocHFMckd0QjdCVGN0b3FpZGZvbWc4bHpvR2dFMHU0b1BOZlRBenlseG9vQTRfU21nenAzcHVHWWtYeHJWRVRHMS1yS0prR1VKa181VzFnNmdOaFIwYjJ0NU5iZzhUZkszWg?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "discoveredAt": "2026-10-07T15:30:41.676Z",
       "channel": "linkedin",
       "isNew": false
     }
