@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-31T12:10:05.529Z",
-  "crawlDurationMs": 25049,
+  "updatedAt": "2026-12-31T20:10:46.476Z",
+  "crawlDurationMs": 25330,
   "stats": {
     "total": 500,
-    "tenders": 254,
+    "tenders": 256,
     "purchase": 133,
-    "news": 113,
-    "portals": 163,
-    "linkedin": 289,
-    "newThisCrawl": 43,
-    "withCompany": 156
+    "news": 111,
+    "portals": 164,
+    "linkedin": 287,
+    "newThisCrawl": 44,
+    "withCompany": 157
   },
   "sources": [
     {
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -48,11 +48,11 @@
       "error": "fetch failed"
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "Tata Power tenders",
       "query": null,
       "count": 0,
-      "error": "fetch failed"
+      "error": null
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 21,
+      "count": 23,
       "error": null
     },
     {
@@ -142,28 +142,28 @@
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 40,
+      "count": 39,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "ok": true,
       "label": "Cofiring / NTPC",
       "query": "NTPC (\"biomass pellet\" OR torrefied OR \"agro residue\") (tender OR NIT OR EOI OR procurement OR GeM)",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "ok": true,
       "label": "State utilities",
       "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
@@ -962,6 +962,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-31T12:09:41.937Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "65b4501f15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36b6aec87a4d59b24c8ef71603f2b6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2026-12-31T20:10:22.299Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2787,6 +2802,24 @@
       "discoveredAt": "2026-09-19T22:49:50.239Z",
       "channel": "news",
       "isNew": false
+    },
+    {
+      "id": "bfdb9b323cc0126f",
+      "title": "NTPC invites bids for biomass pellet procurement - The Pioneer",
+      "summary": "NTPC invites bids for biomass pellet procurement The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWRYb2JxalZ3MXJwWUctS1M2RERvbWdyNkJOZl9nMzN3VFp3TDV4dVQ4bkdySDVXZHhYWnVmYjVDSXpFTmVzMGYyb0FjOWx6Tk0xWXFvRnhTT2xlNE9Sa29YWlhNVVVsZTc2Wmx0bmFOQkpqNWtyajZQbGR5LWpnWXpfc3RiRkI4cFHSAZcBQVVfeXFMUHhYY0JhVHpyd2FMTnBfMnBtZjBzVFZ0Rmd1dHc0NlNmbEozbzdzMUVZQlllQWk3b0xBbVJxWTZFUFBpaTl6MUZNNXJVUjdTOVYwbTd4MHVCT2hicDZOZXQxX2FBQk9CSUpVR0FUcXFib2hRNTFyb1RPRDU2NUU3ZmdEM1VNLUx3UTF1NHRkWU9qTWczbThUNA?oc=5",
+      "source": "google_news",
+      "sourceLabel": "State utilities",
+      "query": "(PSPCL OR Mahagenco OR HPGCL OR GSECL OR KPCL OR Haryana OR Punjab) (biomass pellet OR \"paddy straw pellet\") (tender OR enquiry OR procurement)",
+      "type": "tender",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 91,
+      "publishedAt": "2020-09-28T07:00:00.000Z",
+      "discoveredAt": "2026-12-31T20:10:21.572Z",
+      "channel": "news",
+      "isNew": true
     },
     {
       "id": "b05ddeaa6d031e48",
@@ -6902,7 +6935,7 @@
         "NTPC"
       ],
       "score": 70,
-      "publishedAt": "2018-10-21T07:00:00.000Z",
+      "publishedAt": "2018-10-22T07:00:00.000Z",
       "discoveredAt": "2026-09-24T00:51:22.211Z",
       "channel": "portal",
       "isNew": false
@@ -8030,36 +8063,6 @@
       "score": 70,
       "publishedAt": "2026-10-03T03:00:34.000Z",
       "discoveredAt": "2026-10-05T07:39:14.947Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "19d48bee22f",
-      "title": "Small refinery exemptions can undercut headline biofuel blending numbers with much of the burden falling on biomass-based diesel. Read more in ASA Chief Economist Dr. Scott Gerlt's latest 'Economist's Angle' -> https://ow.ly/6YwA50ZTEqu #AgEcon #AgPo - LinkedIn",
-      "summary": "Small refinery exemptions can undercut headline biofuel blending numbers with much of the burden falling on biomass-based diesel. Read more in ASA Chief Economist Dr. Scott Gerlt's latest 'Economist's Angle' -> https://ow.ly/6YwA50ZTEqu #AgEcon #AgPo LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHkyZUs2ZkwtajJVNW9iVW9jQVpqUzYtV21FMWRZYkRuN1BFcVE0elFqdU1uN3BlZkpKb0xhNGZRbzYtVkNVSGd3aUktVTVIY0l1Ny1tY2x6UlNmNTJoQTFIUVA5bmpWWnJKZVBuaHJzTXU3S0NheGpzTjJxV1oza2ZSYTJ4UFhiaklfVENNWDJBT3Z6TUpVRnE2UEJ1Y3NyaFBZblpsR3gzNGlOdm1VbEdVeUkyVE13V0E?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-01T07:00:00.000Z",
-      "discoveredAt": "2026-10-30T00:55:10.624Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "2c9be82926e",
-      "title": "𝐀 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐦𝐚𝐜𝐡𝐢𝐧𝐞𝐫𝐲. 𝐀 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞. We first shared the inauguration of the 80 TPD Biomass Pellet Plant in Rewari, Haryana. Then, we showed you the plant in oper",
-      "summary": "𝐀 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐦𝐚𝐜𝐡𝐢𝐧𝐞𝐫𝐲. 𝐀 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥 𝐩𝐥𝐚𝐧𝐭 𝐢𝐬 𝐛𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞. We first shared the inauguration of the 80 TPD Biomass Pellet Plant in Rewari, Haryana. Then, we showed you the plant in operation. LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOERUUDFjcUNMSzF4SXRZNnRfbU9vbE9fcC1EcUFkRVBOQmxDVFVCOWFLNUxFUGktQlVjaDM4VmV3b2laV3VhSEQ5N0hZNkI5N0ZvRVBzaWVyam90bkVkZjZPVGg1YmN4ZW01S25URDRCTVpxYklfelNUMGtxd3pyaFdGWFJuRFp3enk4dkY1dVd5aWFxNjV1LTlzaDZ0bXBOSEJTSjNnOEdPSlZMUGl0bklTd2lPeXRKUV9xQm5CZkpaXy1pWHU4a1hJeGlMdw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "discoveredAt": "2026-11-27T09:01:51.977Z",
       "channel": "linkedin",
       "isNew": false
     }
