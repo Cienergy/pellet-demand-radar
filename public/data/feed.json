@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T09:39:25.944Z",
-  "crawlDurationMs": 21976,
+  "updatedAt": "2027-01-01T18:07:27.562Z",
+  "crawlDurationMs": 25054,
   "stats": {
     "total": 500,
-    "tenders": 259,
-    "purchase": 133,
-    "news": 108,
-    "portals": 167,
-    "linkedin": 284,
-    "newThisCrawl": 43,
-    "withCompany": 158
+    "tenders": 260,
+    "purchase": 134,
+    "news": 106,
+    "portals": 169,
+    "linkedin": 282,
+    "newThisCrawl": 42,
+    "withCompany": 159
   },
   "sources": [
     {
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "HPGCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "ok": false,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 24,
+      "count": 25,
       "error": null
     },
     {
@@ -1008,6 +1008,21 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2027-01-01T09:39:05.216Z",
       "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "6c1aaf2c15e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37eb471e8c4d8984fe6f3ad0b92b53&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2027-01-01T18:07:03.744Z",
+      "channel": "portal",
       "isNew": true
     },
     {
@@ -1348,7 +1363,7 @@
       "publishedAt": "2020-09-28T07:00:00.000Z",
       "discoveredAt": "2027-01-01T09:39:05.431Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1376e8c01ad",
@@ -3441,6 +3456,23 @@
       "discoveredAt": "2026-10-19T22:17:33.639Z",
       "channel": "linkedin",
       "isNew": false
+    },
+    {
+      "id": "727e2c3018e",
+      "title": "NTPC places order for 9.3 lakh tonne biomass pellets for co-firing in power plants - Projects Today",
+      "summary": "NTPC places order for 9.3 lakh tonne biomass pellets for co-firing in power plants Projects Today",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeU1TajFXR1g5UE9nMTJsNDF0bExRTDJwM2JpSjZmT0VHX2FPZDRNcDRwMlRHQ0RYVDNwTkY4ampVa2UwNTN0QmtPd1RncnpXUkRnNkdPLXAzcWgwRDBtSFVhWXF4a3RsQ0hRSGZFLVBQa2lXOXRZTlIwTWREamttT0NJWGhYM1h0RzE0NkxKZlZRSE1FSEduUEUtazhXLTdBZ1NOQ0lweUNlVUtZU053eUpzYWp1S1dFZERR?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "purchase",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 76,
+      "publishedAt": "2026-11-05T19:54:16.000Z",
+      "discoveredAt": "2027-01-01T18:07:03.977Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "3a264e7dd7cbffa5",
@@ -8035,36 +8067,6 @@
       "score": 70,
       "publishedAt": "2026-10-06T07:00:00.000Z",
       "discoveredAt": "2026-10-25T01:34:08.692Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "6bb8d327184",
-      "title": "Why Does a Biomass Pellet Burner Produce Black Smoke - LinkedIn",
-      "summary": "Why Does a Biomass Pellet Burner Produce Black Smoke LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcUloNDVZQVF3eUotMm80eTYwZmhVZ1BVZVpVeWx5cTRJamZFbnhieEFRUVIyaWw0WG94S2hNeVFVQ2FBSFpHZVZKREJhUlhNQU5FSzZDbF9pOVdIYzhkVG1iTHlOb0RKaXhiZ3hVN0Njcmh6TzVpaV8wdDI5WjhuRVNyOGxPMjFCTGtoOURZbmFmU3lJQ2poUW1NV2IxVmNteEY4MjJsNVpPTWx3ak1ZY1JubWU4cHBadmRTWG4ySmtoTGpISV9kd1did1pHZw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-05T07:00:00.000Z",
-      "discoveredAt": "2026-11-04T02:12:44.575Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "00fb67bf229",
-      "title": "🌍 THE FUTURE OF BIOMASS IS NOT JUST ABOUT MAKING PELLETS. IT IS ABOUT ENGINEERING THE RIGHT PLANT. At PROVEG ENGINEERING, we believe a world-class biomass pellet plant should deliver more than capacity. It should deliver VERSAT - LinkedIn",
-      "summary": "🌍 THE FUTURE OF BIOMASS IS NOT JUST ABOUT MAKING PELLETS. IT IS ABOUT ENGINEERING THE RIGHT PLANT. At PROVEG ENGINEERING, we believe a world-class biomass pellet plant should deliver more than capacity. It should deliver VERSAT LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRXVZX3liUDM4Q2c0QmtoUXpuaGZzbk9iRkVwSlVlNl9sa2lOb05FaWh3X0s0TVhKZ0ZZMTlKWjN3Nkl2MFpycTExRTgzaG1mWWtTWGp3RlVVdXF2RkNacVNyV2RoOGdZMWNiTmZWb0J2X19qM2ZTWGRXZHl2Ujl0bnozMERseDRZZGZuNGZXZkZDcU5hcjlwaU1oQ0RvZmRwaFo2NkFXMHZaZExhN1NxTFJtZDJ6cFdBMHJKS0hmXzRhX1I1bmc?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-04T07:00:00.000Z",
-      "discoveredAt": "2026-10-13T17:06:51.157Z",
       "channel": "linkedin",
       "isNew": false
     }
