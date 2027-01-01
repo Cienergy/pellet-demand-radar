@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T01:37:27.103Z",
-  "crawlDurationMs": 25050,
+  "updatedAt": "2027-01-01T09:39:25.944Z",
+  "crawlDurationMs": 21976,
   "stats": {
     "total": 500,
-    "tenders": 257,
+    "tenders": 259,
     "purchase": 133,
-    "news": 110,
-    "portals": 165,
-    "linkedin": 286,
+    "news": 108,
+    "portals": 167,
+    "linkedin": 284,
     "newThisCrawl": 43,
-    "withCompany": 157
+    "withCompany": 158
   },
   "sources": [
     {
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "count": 3,
+      "error": null
     },
     {
       "ok": true,
@@ -86,7 +86,7 @@
       "ok": true,
       "label": "Google · utility buys",
       "query": "(NTPC OR PSPCL OR Mahagenco OR HPGCL OR GSECL OR \"Tata Power\" OR \"Adani Power\") (pellet) (tender OR procurement OR \"invite bids\" OR EOI)",
-      "count": 23,
+      "count": 24,
       "error": null
     },
     {
@@ -135,21 +135,21 @@
       "ok": true,
       "label": "LinkedIn news · utilities",
       "query": "site:linkedin.com (NTPC OR PSPCL OR Mahagenco OR \"Tata Power\" OR \"Adani Power\" OR UltraTech OR Dalmia) (pellet OR \"biomass co-firing\" OR \"agro residue\") (tender OR buy OR procure OR requirement) OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
       "ok": true,
       "label": "LinkedIn news · sellers seeking buyers",
       "query": "site:linkedin.com (\"biomass pellets\" OR \"paddy straw pellets\") (available OR supply OR \"can supply\" OR \"seeking buyers\" OR \"invite enquiry\") India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 39,
+      "count": 40,
       "error": null
     },
     {
       "ok": true,
       "label": "Pellet NITs IN",
       "query": "(\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\") (tender OR NIT OR \"e-tender\" OR EOI OR procurement) India -forecast -\"market size\"",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -993,6 +993,21 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2027-01-01T01:37:02.821Z",
       "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "54d65ad415e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3774396af546108bbf22358172d79f&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2027-01-01T09:39:05.216Z",
+      "channel": "portal",
       "isNew": true
     },
     {
@@ -1317,6 +1332,23 @@
       "discoveredAt": "2026-09-19T22:49:51.646Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "0fe513461f7",
+      "title": "NTPC invites bids for biomass pellet procurement - The Pioneer",
+      "summary": "NTPC invites bids for biomass pellet procurement The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWRYb2JxalZ3MXJwWUctS1M2RERvbWdyNkJOZl9nMzN3VFp3TDV4dVQ4bkdySDVXZHhYWnVmYjVDSXpFTmVzMGYyb0FjOWx6Tk0xWXFvRnhTT2xlNE9Sa29YWlhNVVVsZTc2Wmx0bmFOQkpqNWtyajZQbGR5LWpnWXpfc3RiRkI4cFHSAZcBQVVfeXFMUHhYY0JhVHpyd2FMTnBfMnBtZjBzVFZ0Rmd1dHc0NlNmbEozbzdzMUVZQlllQWk3b0xBbVJxWTZFUFBpaTl6MUZNNXJVUjdTOVYwbTd4MHVCT2hicDZOZXQxX2FBQk9CSUpVR0FUcXFib2hRNTFyb1RPRDU2NUU3ZmdEM1VNLUx3UTF1NHRkWU9qTWczbThUNA?oc=5",
+      "source": "google_tender_news",
+      "sourceLabel": "Google · utility buys",
+      "type": "tender",
+      "companies": [
+        "NTPC"
+      ],
+      "score": 84,
+      "publishedAt": "2020-09-28T07:00:00.000Z",
+      "discoveredAt": "2027-01-01T09:39:05.431Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "1376e8c01ad",
@@ -8033,36 +8065,6 @@
       "score": 70,
       "publishedAt": "2026-10-04T07:00:00.000Z",
       "discoveredAt": "2026-10-13T17:06:51.157Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "32b114b4248",
-      "title": "🌱 Don’t Overlook the Screening Stage in a Biomass Pellet Plant When setting up a biomass pellet plant, pelletizing is only part of the process. Effective screening is also important for separating unwanted fines and oversized particles before the final product is - LinkedIn",
-      "summary": "🌱 Don’t Overlook the Screening Stage in a Biomass Pellet Plant When setting up a biomass pellet plant, pelletizing is only part of the process. Effective screening is also important for separating unwanted fines and oversized particles before the final product is LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkRuXzQ3ZUZ1SGI5c1dVUWV4V2dnLTFCQnF2M2NkcEtPMGhibC1uYUd2OVdXUkozcEo4NUpPTFZXOVFLYWpMdGMtbDJ6dVdULUFZLVczUjFpX3Uya1VwVW1sZERKN0lUdUZUdG83N1gxVGptZ2FlczZuTDJiMm15eE9UNGd0UEJaamVJUERtcFc1NUxMdnFOWE4tc2xYYjVndTRkLTdBT1NRZklJLVY4SHIycVFBMmpoa1Rua05GbkJiQQ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-03T07:00:00.000Z",
-      "discoveredAt": "2026-10-18T13:32:51.528Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "5e35f017223",
-      "title": "🌍 FROM INDIAN BIOMASS TO GLOBAL CLEAN ENERGY — PROVEG IS ENGINEERING THE TRANSFORMATION. What others see as agricultural residue, we see as an industrial energy resource waiting to be engineered. 🌾 Paddy Straw 🌾 Rice Husk 🌿 Mu - LinkedIn",
-      "summary": "🌍 FROM INDIAN BIOMASS TO GLOBAL CLEAN ENERGY — PROVEG IS ENGINEERING THE TRANSFORMATION. What others see as agricultural residue, we see as an industrial energy resource waiting to be engineered. 🌾 Paddy Straw 🌾 Rice Husk 🌿 Mu LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmRWaEFzOEZFaVNScjFpeE5LRjR0eHRBZE02X0dLZWV5OEJaYXhBZkllVDNBc3hlSl85SGRlWmtKYXYwcFNfU09EYmxFZTFxMzZ5NEVUdmFCanFWRXcwZlRSWU5VWTVwU2FiWDh5aHZWUm5rOVFQbkxNcUt4LXZuWV9hN2VqZ2dodVZUUkNfcWVUam1CRHZoMnlQbWxmdGRLWlkzaGVYQTEzUmZTQVhfWUxXakNmNTNZUGFSS2t4dmI?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-03T03:00:34.000Z",
-      "discoveredAt": "2026-10-04T15:18:49.724Z",
       "channel": "linkedin",
       "isNew": false
     }
