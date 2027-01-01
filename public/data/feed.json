@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T20:10:46.476Z",
-  "crawlDurationMs": 25330,
+  "updatedAt": "2027-01-01T01:37:27.103Z",
+  "crawlDurationMs": 25050,
   "stats": {
     "total": 500,
-    "tenders": 256,
+    "tenders": 257,
     "purchase": 133,
-    "news": 111,
-    "portals": 164,
-    "linkedin": 287,
-    "newThisCrawl": 44,
+    "news": 110,
+    "portals": 165,
+    "linkedin": 286,
+    "newThisCrawl": 43,
     "withCompany": 157
   },
   "sources": [
@@ -20,11 +20,11 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "label": "PSPCL tenders",
       "query": null,
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "ok": true,
@@ -977,6 +977,21 @@
       "score": 100,
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2026-12-31T20:10:22.299Z",
+      "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "4e0496f915e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37033e6934432fa695fde4845a7e18&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2027-01-01T01:37:02.821Z",
       "channel": "portal",
       "isNew": true
     },
@@ -2819,7 +2834,7 @@
       "publishedAt": "2020-09-28T07:00:00.000Z",
       "discoveredAt": "2026-12-31T20:10:21.572Z",
       "channel": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b05ddeaa6d031e48",
@@ -8048,21 +8063,6 @@
       "score": 70,
       "publishedAt": "2026-10-03T03:00:34.000Z",
       "discoveredAt": "2026-10-04T15:18:49.724Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "461be244227",
-      "title": "🌍 FROM INDIAN BIOMASS TO GLOBAL CLEAN ENERGY — PROVEG IS ENGINEERING THE TRANSFORMATION. What others see as agricultural residue, we see as an industrial energy resource waiting to be engineered. 🌾 Paddy Straw 🌾 Rice Husk 🌿 Mu - linkedin.com",
-      "summary": "🌍 FROM INDIAN BIOMASS TO GLOBAL CLEAN ENERGY — PROVEG IS ENGINEERING THE TRANSFORMATION. What others see as agricultural residue, we see as an industrial energy resource waiting to be engineered. 🌾 Paddy Straw 🌾 Rice Husk 🌿 Mu linkedin.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmRWaEFzOEZFaVNScjFpeE5LRjR0eHRBZE02X0dLZWV5OEJaYXhBZkllVDNBc3hlSl85SGRlWmtKYXYwcFNfU09EYmxFZTFxMzZ5NEVUdmFCanFWRXcwZlRSWU5VWTVwU2FiWDh5aHZWUm5rOVFQbkxNcUt4LXZuWV9hN2VqZ2dodVZUUkNfcWVUam1CRHZoMnlQbWxmdGRLWlkzaGVYQTEzUmZTQVhfWUxXakNmNTNZUGFSS2t4dmI?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-03T03:00:34.000Z",
-      "discoveredAt": "2026-10-05T07:39:14.947Z",
       "channel": "linkedin",
       "isNew": false
     }
