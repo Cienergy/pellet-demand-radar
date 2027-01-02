@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T18:07:27.562Z",
+  "updatedAt": "2027-01-02T00:04:40.977Z",
   "crawlDurationMs": 25054,
   "stats": {
     "total": 500,
-    "tenders": 260,
+    "tenders": 262,
     "purchase": 134,
-    "news": 106,
-    "portals": 169,
-    "linkedin": 282,
-    "newThisCrawl": 42,
-    "withCompany": 159
+    "news": 104,
+    "portals": 171,
+    "linkedin": 280,
+    "newThisCrawl": 40,
+    "withCompany": 160
   },
   "sources": [
     {
@@ -34,11 +34,11 @@
       "error": null
     },
     {
-      "ok": false,
+      "ok": true,
       "label": "HPGCL tenders",
       "query": null,
-      "count": 0,
-      "error": "fetch failed"
+      "count": 4,
+      "error": null
     },
     {
       "ok": false,
@@ -128,7 +128,7 @@
       "ok": true,
       "label": "LinkedIn news · pellet demand",
       "query": "site:linkedin.com (\"biomass pellet\" OR \"agro residue pellet\" OR \"torrefied pellet\" OR \"wood pellet\") (tender OR procurement OR purchase OR requirement OR offtake OR \"looking for\" OR supplier) India OR (linkedin.com (\"biomass pellet\" OR \"agro residue pellet\"))",
-      "count": 11,
+      "count": 0,
       "error": null
     },
     {
@@ -1023,6 +1023,21 @@
       "publishedAt": "2026-12-18T06:21:18.000Z",
       "discoveredAt": "2027-01-01T18:07:03.744Z",
       "channel": "portal",
+      "isNew": false
+    },
+    {
+      "id": "47ed647315e",
+      "title": "India's biomass opportunity could unlock a 45–50 mn tonne annual market: Report",
+      "summary": "New Delhi: India's biomass pellet market could generate annual demand of 45-50 million tonnes following full implementation of thermal power co-firing requirements, creating significant opportunities ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b383f006fef45cd81906b9ae9c242a6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2findias-biomass-opportunity-could-unlock-a-45-50-mn-tonne-annual-market-report%2far-AA2jS0BJ&c=8379964762430074462&mkt=en-us",
+      "source": "bing_tender_news",
+      "sourceLabel": "Bing · pellet tenders",
+      "type": "tender",
+      "companies": [],
+      "score": 100,
+      "publishedAt": "2026-12-18T06:21:18.000Z",
+      "discoveredAt": "2027-01-02T00:04:16.956Z",
+      "channel": "portal",
       "isNew": true
     },
     {
@@ -1177,6 +1192,23 @@
       "discoveredAt": "2026-09-19T06:08:28.583Z",
       "channel": "portal",
       "isNew": false
+    },
+    {
+      "id": "6b274aca70",
+      "title": "41/CE/PLG/BiomassPellets/417 Date 01.01.2027 Tender ID 2027 HBC 569809 1",
+      "summary": "Listed on HPGCL tenders",
+      "url": "https://hpgcl.org.in/tenderdetails/2795",
+      "source": "company_portal",
+      "sourceLabel": "HPGCL tenders",
+      "type": "tender",
+      "companies": [
+        "HPGCL"
+      ],
+      "score": 88,
+      "publishedAt": null,
+      "discoveredAt": "2027-01-02T00:04:18.283Z",
+      "channel": "portal",
+      "isNew": true
     },
     {
       "id": "06a2e3d24d",
@@ -3472,7 +3504,7 @@
       "publishedAt": "2026-11-05T19:54:16.000Z",
       "discoveredAt": "2027-01-01T18:07:03.977Z",
       "channel": "portal",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3a264e7dd7cbffa5",
@@ -8037,36 +8069,6 @@
       "score": 70,
       "publishedAt": "2026-10-06T07:00:00.000Z",
       "discoveredAt": "2026-10-16T16:33:02.285Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "3027316a18a",
-      "title": "5 Questions to Ask Before Setting a Biomass Pellet Plant - LinkedIn",
-      "summary": "5 Questions to Ask Before Setting a Biomass Pellet Plant LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXZ1S1Z1YnFuWTg4MFJkRDhoSWttNENJcEZEd1dmb05EVUJxbjFtU1ljWmpGdHFRMEpNenJOWkl5LUM4OVRMcXdLNjVPcVM4clFFSVA5VE5oYk5Bdk5Udl9KMk9jVmR4Smgybmd3V3NqRWcwXzRQT1JWckY1SDJIS3lQYnVRMVo4UU5GWTlHZjJUY2F2ZUQ0bURFODNNZE85blVKTGtVMzlWblRlWGE5VWxyalBMbnNLNjhwQUxNME50V0pyWFVMY2hkdWFvLWFZ?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · sellers seeking buyers",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-06T07:00:00.000Z",
-      "discoveredAt": "2026-10-16T22:46:55.076Z",
-      "channel": "linkedin",
-      "isNew": false
-    },
-    {
-      "id": "73a4fec725d",
-      "title": "Turning Biomass into Value. 🌱 A reliable pellet production process begins with the right technology. At Yulong Gattuwala Energy Solutions Pvt. Ltd., we are focused on advancing biomass pellet machine technology and developing solutions that support efficie - LinkedIn",
-      "summary": "Turning Biomass into Value. 🌱 A reliable pellet production process begins with the right technology. At Yulong Gattuwala Energy Solutions Pvt. Ltd., we are focused on advancing biomass pellet machine technology and developing solutions that support efficie LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbkI1Y29Na0c3Mzd3VXZkQ3p5cnFZQmFkNjJZUXVJZV9BY2NCVXVkTGlidUdreUg3azBSMDNZMWJhZWtNQW5lX2lYWmxKRVZUd3JzS25sc20wcHFsdTNXTFhmbTRvVzJ6TWs3ZU90ZjRaVFBERzA5aXlUbTdzM3F5YmU0bzdNa2pyWGphOW5BbElVbnk3QmF3U0dvdjBHVGd0c3h6RmNHX2d1XzBlTjhxMklYZ2dpeGNFRXRrYlBIUTFKekZxOGRqakdXdW0wLTloTm5SX21kZw?oc=5",
-      "source": "linkedin",
-      "sourceLabel": "LinkedIn news · pellet demand",
-      "type": "news",
-      "companies": [],
-      "score": 70,
-      "publishedAt": "2026-10-06T07:00:00.000Z",
-      "discoveredAt": "2026-10-25T01:34:08.692Z",
       "channel": "linkedin",
       "isNew": false
     }
